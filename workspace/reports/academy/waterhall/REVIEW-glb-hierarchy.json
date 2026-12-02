@@ -1,0 +1,133 @@
+{
+  "glb": "versions\\academy-continuous\\assets\\models\\waterhall.glb",
+  "nodes": [
+    {
+      "index": 129,
+      "name": "Gallery_North",
+      "parent": null,
+      "translation": null,
+      "rotation": null,
+      "scale": null,
+      "children": [
+        {
+          "name": "Gallery_North__pump_cut",
+          "mesh": 98,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Gallery_North__pump_iron",
+          "mesh": 99,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Gallery_North__stone_dark",
+          "mesh": 100,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Gallery_North__wood_dark",
+          "mesh": 101,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "name": "WheelSocketBearing",
+      "parent": null,
+      "translation": null,
+      "rotation": null,
+      "scale": null,
+      "children": [
+        {
+          "name": "WheelSocketBearing__pump_cut",
+          "mesh": 112,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        }
+      ]
+    },
+    {
+      "index": 228,
+      "name": "Stair_S2",
+      "parent": null,
+      "translation": null,
+      "rotation": null,
+      "scale": null,
+      "children": [
+        {
+          "name": "Stair_S2__pump_cut",
+          "mesh": 164,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Stair_S2__pump_iron",
+          "mesh": 165,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Stair_S2__pump_stone",
+          "mesh": 166,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "Stair_S2__stone_dark",
+          "mesh": 167,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        }
+      ]
+    },
+    {
+      "index": 242,
+      "name": "BridgeDeck",
+      "parent": null,
+      "translation": [
+        14,
+        0.03999999910593033,
+        24.5
+      ],
+      "rotation": null,
+      "scale": null,
+      "children": [
+        {
+          "name": "BridgeDeck__pump_iron",
+          "mesh": 175,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "BridgeDeck__wood",
+          "mesh": 176,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        },
+        {
+          "name": "BridgeDeck__wood_dark",
+          "mesh": 177,
+          "translation": null,
+          "rotation": null,
+          "scale": null
+        }
+      ]
+    }
+  ]
+}

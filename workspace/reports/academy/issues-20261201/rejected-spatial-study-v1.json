@@ -1,0 +1,147 @@
+{
+  "status": "architectural study, not implemented in game",
+  "units": "metres; envelopes are NOT spell-physics scale transforms",
+  "reject": "two columns of four isolated puzzle rooms",
+  "volumes": [
+    {
+      "id": "cistern",
+      "name": "高位蓄水厅",
+      "bounds": [
+        34,
+        -42,
+        22,
+        14
+      ],
+      "level": 2.4,
+      "program": [
+        "w1"
+      ],
+      "intent": "水源与入口远景；大跨拱顶，不再是一间教室"
+    },
+    {
+      "id": "gatehouse",
+      "name": "进水闸楼",
+      "bounds": [
+        20,
+        -31,
+        18,
+        9
+      ],
+      "level": 1.2,
+      "program": [
+        "w2"
+      ],
+      "intent": "闸与进水渠真正控制向下游的流向"
+    },
+    {
+      "id": "workshop",
+      "name": "维修工坊",
+      "bounds": [
+        20,
+        -22,
+        18,
+        12
+      ],
+      "level": 0,
+      "program": [
+        "w3"
+      ],
+      "intent": "与主机房共墙共轴的工作翼"
+    },
+    {
+      "id": "machine_house",
+      "name": "主机房",
+      "bounds": [
+        38,
+        -28,
+        18,
+        18
+      ],
+      "level": 0,
+      "program": [
+        "w7"
+      ],
+      "intent": "主要体量、贯通层高、动力轴线；上方检修廊先让玩家看到终点"
+    },
+    {
+      "id": "sluice",
+      "name": "主闸与配重井",
+      "bounds": [
+        56,
+        -22,
+        18,
+        12
+      ],
+      "level": -0.6,
+      "program": [
+        "w5"
+      ],
+      "intent": "与主水道相连的厚重构筑物，不是旁置的方房"
+    },
+    {
+      "id": "service_gallery",
+      "name": "跨渠检修廊",
+      "bounds": [
+        38,
+        -10,
+        20,
+        8
+      ],
+      "level": 1.2,
+      "program": [
+        "w4"
+      ],
+      "intent": "桥是建筑交通构件；落桥打开明确回程"
+    },
+    {
+      "id": "old_mill",
+      "name": "旧磨坊",
+      "bounds": [
+        52,
+        0,
+        18,
+        10
+      ],
+      "level": -1.2,
+      "program": [
+        "w0"
+      ],
+      "intent": "先看到、暂时无解；从主机房带回 fluens 后收束"
+    },
+    {
+      "id": "cellar",
+      "name": "工坊下的旧库房",
+      "bounds": [
+        20,
+        -10,
+        18,
+        8
+      ],
+      "level": -1.5,
+      "program": [
+        "w6"
+      ],
+      "intent": "藏在既有体量下的可选支路；不占一格主楼"
+    }
+  ],
+  "routes": [
+    "学院东翼 → 前院 → 旧磨坊调查（待回访）",
+    "前院 → 西侧上水梯廊 → 高位蓄水厅 → 进水闸楼",
+    "闸楼 → 维修工坊 / 跨渠检修廊（两支并行） → 主闸",
+    "维修工坊 → 下层旧库房（可选） → 回到工坊或前院",
+    "主闸 → 主机房 → 工坊侧维修门 → 前院 → 旧磨坊"
+  ],
+  "flow": [
+    "高位蓄水厅 +2.4m",
+    "闸楼 +1.2m",
+    "主机房动力渠 0m",
+    "主闸 -0.6m",
+    "旧磨坊尾水 -1.2m"
+  ],
+  "physics_guardrails": [
+    "原始机关测试以实体、落点和语义状态识别，不依赖旧房号矩形位置",
+    "所有关键距离按1:1重建；建筑体量大于玩法区域时扩展附属空间，不整体拉伸咒语距离",
+    "先验证工坊—主机房—检修廊这一组连续空间，再迁移其余课题",
+    "建筑全墙/梁/门洞完整建模；相机遮挡按朝向和视线处理，不预切成半截墙"
+  ]
+}

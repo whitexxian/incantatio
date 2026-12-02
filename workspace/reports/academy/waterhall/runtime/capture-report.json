@@ -1,0 +1,65 @@
+{
+	"architecture_revision": "v3",
+	"checks": [],
+	"model_sha256": "92acfbaf1c127821a7df3197d8c0a1ec36e431e51688ceccdbbb249de8f8c10a",
+	"screens": [
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (2.8, 12.4, 20.40249)]",
+			"error": 0,
+			"id": "west-entry",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/west-entry.png"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (12.0, 12.4, 13.65249)]",
+			"error": 0,
+			"id": "machine-floor",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/machine-floor.png"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (10.0, 14.8, 9.402491)]",
+			"error": 0,
+			"id": "gallery",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/gallery.png"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (-2.0, 13.6, 15.20249)]",
+			"error": 0,
+			"id": "S2-stair",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/S2-stair.png"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (7.65, 12.4, 17.40249)]",
+			"error": 0,
+			"id": "column-occlusion",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/column-occlusion.png"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (-2.0, 12.4, 21.05249)]",
+			"error": 0,
+			"id": "S2-lower",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/S2-lower.png"
+		},
+		{
+			"camera": "[X: (1.0, 0.0, 0.0), Y: (0.0, 0.573576, -0.819152), Z: (0.0, 0.819152, 0.573576), O: (14.0, 12.4, 34.40249)]",
+			"error": 0,
+			"id": "south-bank",
+			"ortho_size": 11.1999998092651,
+			"path": "res://../../reports/academy/waterhall/runtime/south-bank.png"
+		},
+		{
+			"camera": "[X: (0.996546, 0.0, -0.083045), Y: (-0.063888, 0.638877, -0.766652), Z: (0.053056, 0.769309, 0.63667), O: (13.0, 30.0, 37.0)]",
+			"error": 0,
+			"id": "exterior-diagnostic",
+			"ortho_size": 38.0,
+			"path": "res://../../reports/academy/waterhall/runtime/exterior-diagnostic.png"
+		}
+	],
+	"status": "integration in progress",
+	"view_sha256": "ddc580c398ebedcf2751cde4276b6e4dab9dc01f3ae7cad005e77d2e600c5671"
+}

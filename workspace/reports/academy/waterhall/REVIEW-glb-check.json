@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "method": "Actual exported GLB reimported; vertical mesh raycasts in Blender, not Godot gameplay",
+  "asset": "D:\\ma_less\\versions\\academy-continuous\\assets\\models\\waterhall.glb",
+  "checks": [
+    {
+      "id": "stair_upper_landing",
+      "point_xz_m": [
+        -2,
+        2.5
+      ],
+      "expected_top_m": 2.4,
+      "exported_mesh_top_m": 2.4000000953674316,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "stair_first_step_not_under_platform",
+      "point_xz_m": [
+        -2,
+        3.2
+      ],
+      "expected_top_m": 2.25,
+      "exported_mesh_top_m": 2.250000238418579,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "stair_last_upper_flight_step",
+      "point_xz_m": [
+        -2,
+        6.0
+      ],
+      "expected_top_m": 1.2,
+      "exported_mesh_top_m": 1.1999993324279785,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "stair_middle_landing",
+      "point_xz_m": [
+        -2,
+        6.8
+      ],
+      "expected_top_m": 1.2,
+      "exported_mesh_top_m": 1.200000286102295,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "stair_first_lower_flight_step",
+      "point_xz_m": [
+        -2,
+        7.6
+      ],
+      "expected_top_m": 1.05,
+      "exported_mesh_top_m": 1.0500001907348633,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "stair_last_lower_flight_step",
+      "point_xz_m": [
+        -2,
+        10.4
+      ],
+      "expected_top_m": 0,
+      "exported_mesh_top_m": -4.76837158203125e-07,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "stair_bottom_landing",
+      "point_xz_m": [
+        -2,
+        11.8
+      ],
+      "expected_top_m": 0,
+      "exported_mesh_top_m": 4.76837158203125e-07,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "upper_door_east_apron",
+      "point_xz_m": [
+        -0.25,
+        3.5
+      ],
+      "expected_top_m": 2.4,
+      "exported_mesh_top_m": 2.3999998569488525,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "upper_door_interior_corner",
+      "point_xz_m": [
+        0.75,
+        3.5
+      ],
+      "expected_top_m": 2.4,
+      "exported_mesh_top_m": 2.4000003337860107,
+      "status": "pass_geometry_only"
+    },
+    {
+      "id": "wheel_socket_real_top",
+      "point_xz_m": [
+        20.25,
+        3.25
+      ],
+      "expected_top_m": 0,
+      "exported_mesh_top_m": 0.0,
+      "status": "pass_geometry_only"
+    }
+  ],
+  "structural_acceptance": "not_a_runtime_pass",
+  "visual_acceptance": "not_evaluated_here"
+}

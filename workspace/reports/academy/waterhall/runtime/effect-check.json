@@ -1,0 +1,7 @@
+{
+	"actual_hit": true,
+	"actual_steam_signal": true,
+	"hp_after": 2.0,
+	"hp_before": 3.0,
+	"simulation": "original begin_cast, physical projectile, real golem signal"
+}

@@ -1,0 +1,8897 @@
+{
+	"current": "l1",
+	"layout_version": "academy-rooms-v2",
+	"learned": {
+		"ab": true,
+		"ad": true,
+		"arca": true,
+		"ardens": true,
+		"charta": true,
+		"crea": true,
+		"cubus": true,
+		"ego": true,
+		"et": true,
+		"ferrum": true,
+		"gelidus": true,
+		"glacies": true,
+		"gravis": true,
+		"hic": true,
+		"hostis": true,
+		"iace": true,
+		"in": true,
+		"lapis": true,
+		"leva": true,
+		"levis": true,
+		"liber": true,
+		"lignum": true,
+		"lucerna": true,
+		"magnes": true,
+		"muta": true,
+		"non": true,
+		"omnis": true,
+		"prope": true,
+		"res": true,
+		"solve": true,
+		"sphaera": true,
+		"super": true,
+		"trahe": true
+	},
+	"player": {
+		"alive": true,
+		"anim_t": 422.0499999999448,
+		"burn_tick": 0.08333333333333333,
+		"cast_recovery": 0.0,
+		"chant": {},
+		"chant_dmg": 0.0,
+		"display_name": "洛恩",
+		"ext_force": {
+			"__academy_type": "Vector2",
+			"value": [
+				0.0,
+				0.0
+			]
+		},
+		"flash": 0.0,
+		"glide_goal": {
+			"__academy_type": "Vector2",
+			"value": [
+				0.0,
+				0.0
+			]
+		},
+		"glide_height": 0.0,
+		"glide_strength": 1.0,
+		"glide_time": 0.0,
+		"heading": {
+			"__academy_type": "Vector2",
+			"value": [
+				0.0,
+				1.0
+			]
+		},
+		"height": 0.0,
+		"hp": 95.0,
+		"hurt_flash": 0.0,
+		"impact_cd": 0.0,
+		"invincible": true,
+		"is_player": true,
+		"launch_height": 29.0,
+		"launch_velocity": {
+			"__academy_type": "Vector2",
+			"value": [
+				-715.0601806640625,
+				-226.2498016357422
+			]
+		},
+		"lev_goal": {
+			"__academy_type": "Vector2",
+			"value": [
+				46.6501350402832,
+				578.6927490234375
+			]
+		},
+		"lev_guided": false,
+		"lev_height": 59.0,
+		"lev_strength": 0.8333333333333334,
+		"lev_time": 0.0,
+		"mana": 100.0,
+		"mana_regen": 30.0,
+		"mat_time": 0.0,
+		"max_hp": 100.0,
+		"max_mana": 100.0,
+		"position": {
+			"__academy_type": "Vector2",
+			"value": [
+				520.0,
+				508.9166564941406
+			]
+		},
+		"quals": {},
+		"spawn_pos": {
+			"__academy_type": "Vector2",
+			"value": [
+				520.0,
+				508.0
+			]
+		},
+		"substance": "caro",
+		"thrown_time": 0.0,
+		"velocity": {
+			"__academy_type": "Vector2",
+			"value": [
+				0.0,
+				0.0
+			]
+		},
+		"vertical_speed": 0.0,
+		"walk_phase": 2704.635874944756
+	},
+	"progress": {
+		"done": {
+			"d1": true,
+			"d2": true,
+			"d3": true,
+			"l1": true,
+			"l10": true,
+			"l11": true,
+			"l12": true,
+			"l2": true,
+			"l3": true,
+			"l4": true,
+			"l5": true,
+			"l6": true,
+			"l7": true,
+			"l8": true,
+			"l9": true
+		},
+		"records": {
+			"d1": {
+				"casts": 48,
+				"mana": 709.5000000000001,
+				"spells": [
+					"muta hostis in gravis",
+					"iace hic ad hostis"
+				],
+				"time": 125.71666666666081
+			},
+			"d2": {
+				"casts": 13,
+				"mana": 199.83333333333334,
+				"spells": [
+					"muta hostis in ardens",
+					"iace hic ad hostis"
+				],
+				"time": 23.283333333333292
+			},
+			"d3": {
+				"casts": 33,
+				"mana": 585.5,
+				"spells": [
+					"iace hic ad hostis",
+					"muta hostis in ardens",
+					"muta hostis in gravis",
+					"muta ego in gelidus"
+				],
+				"time": 42.5333333333322
+			},
+			"l1": {
+				"casts": 1,
+				"mana": 9.16,
+				"spells": [
+					"trahe liber ad hic"
+				],
+				"time": 2.9999999999999942
+			},
+			"l10": {
+				"casts": 2,
+				"mana": 55.760000000000005,
+				"spells": [
+					"trahe omnis ferrum ad hic",
+					"trahe omnis non ferrum sphaera ad hic"
+				],
+				"time": 8.31666666666666
+			},
+			"l11": {
+				"casts": 1,
+				"mana": 15.5,
+				"spells": [
+					"muta ego in magnes"
+				],
+				"time": 8.216666666666654
+			},
+			"l12": {
+				"casts": 2,
+				"mana": 29.0,
+				"spells": [
+					"iace ego ad hic",
+					"solve omnis cubus"
+				],
+				"time": 4.099999999999991
+			},
+			"l2": {
+				"casts": 1,
+				"mana": 18.200000000000003,
+				"spells": [
+					"leva ego"
+				],
+				"time": 6.683333333333315
+			},
+			"l3": {
+				"casts": 1,
+				"mana": 25.8,
+				"spells": [
+					"trahe omnis liber ad hic"
+				],
+				"time": 3.3333333333333264
+			},
+			"l4": {
+				"casts": 2,
+				"mana": 21.299999999999997,
+				"spells": [
+					"muta liber in ferrum",
+					"trahe liber ad hic"
+				],
+				"time": 7.183333333333313
+			},
+			"l5": {
+				"casts": 2,
+				"mana": 27.28,
+				"spells": [
+					"muta arca in lignum",
+					"trahe arca ad hic"
+				],
+				"time": 5.716666666666652
+			},
+			"l6": {
+				"casts": 3,
+				"mana": 38.66666666666667,
+				"spells": [
+					"iace liber ad hic",
+					"iace lapis sphaera ad hic",
+					"iace lignum sphaera ad hic"
+				],
+				"time": 5.166666666666654
+			},
+			"l7": {
+				"casts": 2,
+				"mana": 20.4,
+				"spells": [
+					"muta hic in ardens",
+					"muta omnis glacies in ardens"
+				],
+				"time": 10.200000000000086
+			},
+			"l8": {
+				"casts": 1,
+				"mana": 18.200000000000003,
+				"spells": [
+					"leva ego"
+				],
+				"time": 4.183333333333324
+			},
+			"l9": {
+				"casts": 1,
+				"mana": 9.02,
+				"spells": [
+					"muta hic in ardens"
+				],
+				"time": 6.9999999999999805
+			}
+		},
+		"seals": {
+			"d1": [
+				"used_pred_on_foe"
+			],
+			"d2": [
+				"hp_above:50"
+			],
+			"d3": [
+				"hp_above:50"
+			],
+			"l1": [
+				"max_casts:1"
+			],
+			"l10": [
+				"max_casts:2"
+			],
+			"l11": [
+				"used_pred:magnes"
+			],
+			"l12": [
+				"max_casts:3",
+				"target_ego"
+			],
+			"l2": [
+				"no_target_kind:arca"
+			],
+			"l3": [
+				"max_casts:1"
+			],
+			"l4": [
+				"used_pred:ferrum"
+			],
+			"l5": [
+				"used_pred:lignum"
+			],
+			"l6": [
+				"max_casts:3"
+			],
+			"l7": [
+				"max_casts:2"
+			],
+			"l8": [],
+			"l9": []
+		},
+		"slots": [
+			"trahe liber ad hic",
+			"leva liber",
+			"leva hic",
+			""
+		],
+		"spells": {
+			"iace ego ad hic": {
+				"n": 1,
+				"zh": "把自己掷向光标处"
+			},
+			"iace hic ad hostis": {
+				"n": 47,
+				"zh": "把光标所指之物掷向对手"
+			},
+			"iace lapis sphaera ad hic": {
+				"n": 1,
+				"zh": "把最近的石质的球掷向光标处"
+			},
+			"iace liber ad hic": {
+				"n": 1,
+				"zh": "把最近的书掷向光标处"
+			},
+			"iace lignum sphaera ad hic": {
+				"n": 1,
+				"zh": "把最近的木质的球掷向光标处"
+			},
+			"leva ego": {
+				"n": 2,
+				"zh": "使自己悬浮升起"
+			},
+			"leva liber": {
+				"n": 0,
+				"zh": "使最近的书悬浮升起"
+			},
+			"muta arca in lignum": {
+				"n": 1,
+				"zh": "使最近的箱子变成木"
+			},
+			"muta ego in gelidus": {
+				"n": 6,
+				"zh": "使自己被冻结"
+			},
+			"muta ego in magnes": {
+				"n": 1,
+				"zh": "使自己带上磁性"
+			},
+			"muta hic in ardens": {
+				"n": 2,
+				"zh": "使光标所指之物燃烧起来"
+			},
+			"muta hostis in ardens": {
+				"n": 13,
+				"zh": "使对手燃烧起来"
+			},
+			"muta hostis in gravis": {
+				"n": 28,
+				"zh": "使对手变得沉重"
+			},
+			"muta liber in ferrum": {
+				"n": 1,
+				"zh": "使最近的书变成铁"
+			},
+			"muta omnis glacies in ardens": {
+				"n": 1,
+				"zh": "使所有冰质的物体燃烧起来"
+			},
+			"solve omnis cubus": {
+				"n": 1,
+				"zh": "解除所有方块身上的一切魔法"
+			},
+			"trahe arca ad hic": {
+				"n": 1,
+				"zh": "把最近的箱子牵引到光标处"
+			},
+			"trahe liber ad hic": {
+				"n": 2,
+				"zh": "把最近的书牵引到光标处"
+			},
+			"trahe omnis ferrum ad hic": {
+				"n": 1,
+				"zh": "把所有铁质的物体牵引到光标处"
+			},
+			"trahe omnis liber ad hic": {
+				"n": 1,
+				"zh": "把所有书牵引到光标处"
+			},
+			"trahe omnis non ferrum sphaera ad hic": {
+				"n": 1,
+				"zh": "把所有非铁质的球牵引到光标处"
+			}
+		}
+	},
+	"rooms": {
+		"d1": {
+			"braziers": [],
+			"enemy": {
+				"alive": false,
+				"anim_t": 125.19999999999418,
+				"burn_tick": 0.0,
+				"cast_recovery": 0.0,
+				"chant": {},
+				"chant_dmg": 0.0,
+				"display_name": "学徒皮普",
+				"ext_force": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"flash": 0.0,
+				"glide_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"glide_height": 0.0,
+				"glide_strength": 1.0,
+				"glide_time": 0.0,
+				"heading": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						1.0
+					]
+				},
+				"height": 0.0,
+				"hp": 0.0,
+				"hurt_flash": 0.4,
+				"impact_cd": 0.3,
+				"invincible": false,
+				"is_player": false,
+				"launch_height": 0.0,
+				"launch_velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_guided": false,
+				"lev_height": 0.0,
+				"lev_strength": 1.0,
+				"lev_time": 0.0,
+				"mana": 81.916666666647,
+				"mana_regen": 7.0,
+				"mat_time": 0.0,
+				"max_hp": 80.0,
+				"max_mana": 100.0,
+				"position": {
+					"__academy_type": "Vector2",
+					"value": [
+						730.480224609375,
+						81.84297943115234
+					]
+				},
+				"quals": {},
+				"spawn_pos": {
+					"__academy_type": "Vector2",
+					"value": [
+						927.5,
+						320.0
+					]
+				},
+				"substance": "caro",
+				"thrown_time": 0.0,
+				"velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						-251.74081420898438,
+						-52.43105697631836
+					]
+				},
+				"vertical_speed": 0.0,
+				"walk_phase": 839.0444926124063
+			},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 12,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 137.19976413250097,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 227.00000000007714,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							1068.9991455078125,
+							251.44683837890625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 128.02915042219087,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 3.1499999999999937,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-881.0928344726563,
+							-183.5087127685547
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							755.6403198242188,
+							87.08320617675781
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 129.50952711700916,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 227.00000000007714,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							477.1868591308594,
+							485.8148193359375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 135.3566734790801,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 49.24999999999849,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000003",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-875.3493041992188,
+							209.1974334716797
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							181.61614990234375,
+							334.9326171875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": -0.009332004123264358,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 130.94387191533679,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 45.53333333333203,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-781.25390625,
+							446.8135986328125
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							320.9061279296875,
+							530.0108032226563
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 133.16123592853359,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.849999999999977,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000005",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							896.6971435546875,
+							77.03390502929688
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							1055.72265625,
+							216.73851013183594
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 121.9868857329034,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 220.98333333340568,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000006",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							683.7745971679688,
+							555.180908203125
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 117.91990506449794,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 112.11666666666159,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000007",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							618.2745971679688,
+							654.0156860351563
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							573.4757080078125,
+							348.6326904296875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 118.59060938357761,
+					"base_kind": "sphaera",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 3.9999999999999907,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000008",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							898.2725830078125,
+							-55.734527587890625
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							891.6380615234375,
+							350.59698486328125
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 107.03219192822296,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 202.93333333339132,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000009",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							217.22805786132813,
+							360.46148681640625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 102.11982915798373,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 10.183333333333419,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000010",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							877.7821655273438,
+							198.74244689941406
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							1057.3988037109375,
+							185.77166748046875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": -0.004113701714410122,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 101.14277305602577,
+					"base_kind": "sphaera",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 47.21666666666527,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000011",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-886.4208984375,
+							155.74969482421875
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							262.7347106933594,
+							488.2532653808594
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "d1",
+			"schema": 1,
+			"spawn_timer": 5.3833333333333195,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"arca"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"arca"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"arca"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 709.5000000000001,
+				"time": 125.71666666666081
+			},
+			"world_time": 127.99999999999402
+		},
+		"d2": {
+			"braziers": [],
+			"enemy": {
+				"alive": false,
+				"anim_t": 22.78333333333332,
+				"burn_tick": 0.0,
+				"cast_recovery": 0.16,
+				"chant": {},
+				"chant_dmg": 2.5,
+				"display_name": "火系学徒恩珀",
+				"ext_force": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"flash": 0.0,
+				"glide_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"glide_height": 0.0,
+				"glide_strength": 1.0,
+				"glide_time": 0.0,
+				"heading": {
+					"__academy_type": "Vector2",
+					"value": [
+						-1.0,
+						0.0
+					]
+				},
+				"height": 0.0,
+				"hp": 0.0,
+				"hurt_flash": 0.4,
+				"impact_cd": 0.0,
+				"invincible": false,
+				"is_player": false,
+				"launch_height": 0.0,
+				"launch_velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_guided": false,
+				"lev_height": 0.0,
+				"lev_strength": 1.0,
+				"lev_time": 0.0,
+				"mana": 37.133333333336196,
+				"mana_regen": 8.0,
+				"mat_time": 0.0,
+				"max_hp": 100.0,
+				"max_mana": 100.0,
+				"position": {
+					"__academy_type": "Vector2",
+					"value": [
+						624.52001953125,
+						383.6639404296875
+					]
+				},
+				"quals": {
+					"ardens": 2.383333333333339
+				},
+				"spawn_pos": {
+					"__academy_type": "Vector2",
+					"value": [
+						927.5,
+						320.0
+					]
+				},
+				"substance": "caro",
+				"thrown_time": 0.0,
+				"velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"vertical_speed": 0.0,
+				"walk_phase": 249.02744681994156
+			},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 13,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 31.77236074606527,
+					"base_kind": "lucerna",
+					"base_material": "ferrum",
+					"base_quals": [
+						"ardens"
+					],
+					"burn_t": 0.0,
+					"cast_age": 23.516666666666612,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "lucerna",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-811.4921875,
+							389.2047119140625
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							265.0899353027344,
+							475.2917175292969
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {
+						"ardens": true
+					},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 29.06089508930806,
+					"base_kind": "lucerna",
+					"base_material": "ferrum",
+					"base_quals": [
+						"ardens"
+					],
+					"burn_t": 0.0,
+					"cast_age": 3.049999999999994,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "lucerna",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-847.642822265625,
+							-302.492431640625
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							791.6714477539063,
+							417.7054748535156
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {
+						"ardens": true
+					},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 33.97091740767097,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 2.7833333333333283,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000003",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-513.2979125976563,
+							739.2733764648438
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							215.14178466796875,
+							392.18963623046875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 33.89810020128822,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 124.56666666666521,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.09999999999999999,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							378.24188232421875,
+							256.65771484375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 27.700523231426587,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.999999999999977,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000006",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							810.20703125,
+							-391.8731994628906
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							995.5712280273438,
+							224.61585998535156
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": -0.013370191786024232,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 28.333052043119746,
+					"base_kind": "arca",
+					"base_material": "glacies",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 124.56666666666521,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000008",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.3833333333333333,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							331.7452392578125,
+							444.1574401855469
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "glacies",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 34.64458758036224,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 124.56666666666521,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000009",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							437.5,
+							418.4615478515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 25.8797522068022,
+					"base_kind": "arca",
+					"base_material": "glacies",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 118.54999999999889,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000011",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							169.28482055664063,
+							213.64906311035156
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "glacies",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 16.45929397741986,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 106.51666666666624,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.31666666666666665,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000012",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							653.4486083984375,
+							344.4405822753906
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "d2",
+			"schema": 1,
+			"spawn_timer": 5.23333333333332,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"lucerna"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					}
+				],
+				"destroyed": [
+					{
+						"kind": "liber",
+						"targeted": false
+					},
+					{
+						"kind": "liber",
+						"targeted": false
+					},
+					{
+						"kind": "sphaera",
+						"targeted": false
+					},
+					{
+						"kind": "arca",
+						"targeted": false
+					}
+				],
+				"mana": 199.83333333333334,
+				"time": 23.283333333333292
+			},
+			"world_time": 25.566666666666496
+		},
+		"d3": {
+			"braziers": [],
+			"enemy": {
+				"alive": false,
+				"anim_t": 42.03333333333223,
+				"burn_tick": 0.0,
+				"cast_recovery": 0.0,
+				"chant": {},
+				"chant_dmg": 0.0,
+				"display_name": "首席生维克丝",
+				"ext_force": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"flash": 0.7333333333333334,
+				"glide_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"glide_height": 0.0,
+				"glide_strength": 1.0,
+				"glide_time": 0.0,
+				"heading": {
+					"__academy_type": "Vector2",
+					"value": [
+						-1.0,
+						0.0
+					]
+				},
+				"height": 0.0,
+				"hp": 0.0,
+				"hurt_flash": 0.4,
+				"impact_cd": 0.0,
+				"invincible": false,
+				"is_player": false,
+				"launch_height": 0.0,
+				"launch_velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_guided": false,
+				"lev_height": 0.0,
+				"lev_strength": 1.0,
+				"lev_time": 0.0,
+				"mana": 20.724999999999888,
+				"mana_regen": 8.5,
+				"mat_time": 0.0,
+				"max_hp": 120.0,
+				"max_mana": 100.0,
+				"position": {
+					"__academy_type": "Vector2",
+					"value": [
+						-166.30838012695313,
+						1225.6295166015625
+					]
+				},
+				"quals": {
+					"ardens": 3.866666666666667
+				},
+				"spawn_pos": {
+					"__academy_type": "Vector2",
+					"value": [
+						927.5,
+						320.0
+					]
+				},
+				"substance": "caro",
+				"thrown_time": 0.0,
+				"velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"vertical_speed": 0.0,
+				"walk_phase": 461.84531685265154
+			},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 13,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 45.21214076528818,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 39.46666666666571,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							547.0105590820313,
+							513.1077270507813
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							146.2022247314453,
+							498.71826171875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": -0.016666666666666646,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 46.56463724771999,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 143.8166666666776,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							857.5,
+							221.53846740722656
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 48.390909258523116,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 26.349999999999785,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							305.1151428222656,
+							685.1311645507813
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							161.84649658203125,
+							534.0970458984375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 46.96733546654245,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 143.8166666666776,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000003",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							752.5,
+							270.76922607421875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 53.71733230749587,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 38.74999999999908,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							899.19140625,
+							-38.141056060791016
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							280.05487060546875,
+							337.04364013671875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 51.58935708204742,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.6833333333333338,
+					"cast_age": 14.133333333333615,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.35,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000005",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							625.3695068359375,
+							-647.23486328125
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							104.52259063720703,
+							542.7815551757813
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {
+						"ardens": true
+					},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 47.666644577183895,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 39.46666666666571,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000006",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-269.2178649902344,
+							-700.0155029296875
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							125.81814575195313,
+							519.5406494140625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 51.83012408415313,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 41.51666666666559,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000007",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							-899.974609375,
+							-6.761643409729004
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							49.812225341796875,
+							337.2276611328125
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "enemy"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": -0.013200310601128373,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 52.68712503115167,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 36.133333333332565,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000008",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							714.9378662109375,
+							226.63563537597656
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							589.7626953125,
+							574.2933959960938
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": -0.011858235677083228,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 48.12649619976535,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 143.8166666666776,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000009",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							437.5,
+							418.4615478515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 51.554233256974186,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 143.8166666666776,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000010",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							857.5,
+							418.4615478515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 41.15095471143618,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 137.80000000000615,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000011",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							637.1737670898438,
+							203.92864990234375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 10.556624183058842,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 108.39999999999947,
+					"conjured": true,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000012",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": 20.600000000000534,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							89.01140594482422,
+							448.7466125488281
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "enemy",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "d3",
+			"schema": 1,
+			"spawn_timer": 0.41666666666666663,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace hic ad hostis",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"hic",
+							"ad",
+							"hostis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gelidus"
+						],
+						"text": "muta ego in gelidus",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"gelidus"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gelidus"
+						],
+						"text": "muta ego in gelidus",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"gelidus"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gelidus"
+						],
+						"text": "muta ego in gelidus",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"gelidus"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gelidus"
+						],
+						"text": "muta ego in gelidus",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"gelidus"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gravis"
+						],
+						"text": "muta hostis in gravis",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"gravis"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gelidus"
+						],
+						"text": "muta ego in gelidus",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"gelidus"
+						]
+					},
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"gelidus"
+						],
+						"text": "muta ego in gelidus",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"gelidus"
+						]
+					},
+					{
+						"ego": false,
+						"foe": true,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hostis in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hostis",
+							"in",
+							"ardens"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 585.5,
+				"time": 42.5333333333322
+			},
+			"world_time": 44.816666666665405
+		},
+		"l1": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 3,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 24.016074705123835,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 14.466666666666965,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							384.0,
+							176.0
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							376.4648742675781,
+							174.7245330810547
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 25.609081554412604,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 114.7999999999991,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							245.9276123046875,
+							414.5351867675781
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": true,
+					"anim_t": 21.923675107955987,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 114.7999999999991,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							230.0,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": false,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l1",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "object_00000002",
+				"practice_stone": "object_00000001"
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"liber"
+						],
+						"preds": [],
+						"text": "trahe liber ad hic",
+						"verb": "trahe",
+						"words": [
+							"trahe",
+							"liber",
+							"ad",
+							"hic"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 9.16,
+				"time": 2.9999999999999942
+			},
+			"world_time": 15.800000000000365
+		},
+		"l10": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 7,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 21.538052058219993,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 13.133333333333566,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							170.79762268066406,
+							282.9250183105469
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 0.8333333333333334,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							167.0332794189453,
+							284.25146484375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 15.117562210560175,
+					"base_kind": "sphaera",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.6333333333333115,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							841.8055419921875,
+							370.87640380859375
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							847.2225341796875,
+							376.0451354980469
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 20.22315094470993,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.6333333333333115,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							820.6018676757813,
+							336.95880126953125
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							847.6904296875,
+							347.9396057128906
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 16.695374345779758,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 13.133333333333566,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							150.75,
+							317.5384826660156
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 0.8333333333333334,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000003",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							146.33045959472656,
+							317.5003967285156
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 20.77829728126538,
+					"base_kind": "sphaera",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.6333333333333115,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							799.3981323242188,
+							303.04119873046875
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							804.8657836914063,
+							301.4410400390625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 18.93057773113273,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 13.133333333333566,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							130.70237731933594,
+							352.1519470214844
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 0.8333333333333334,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000005",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							126.578857421875,
+							355.8490295410156
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 20.31893501281753,
+					"base_kind": "sphaera",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.6333333333333115,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							778.1944580078125,
+							269.12359619140625
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000006",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							781.93115234375,
+							263.55255126953125
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l10",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera",
+							"sphaera",
+							"sphaera"
+						],
+						"preds": [],
+						"text": "trahe omnis ferrum ad hic",
+						"verb": "trahe",
+						"words": [
+							"trahe",
+							"omnis",
+							"ferrum",
+							"ad",
+							"hic"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera",
+							"sphaera",
+							"sphaera",
+							"sphaera"
+						],
+						"preds": [],
+						"text": "trahe omnis non ferrum sphaera ad hic",
+						"verb": "trahe",
+						"words": [
+							"trahe",
+							"omnis",
+							"non",
+							"ferrum",
+							"sphaera",
+							"ad",
+							"hic"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 55.760000000000005,
+				"time": 8.31666666666666
+			},
+			"world_time": 13.850000000000268
+		},
+		"l11": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 3,
+			"objects": [
+				{
+					"anchored": true,
+					"anim_t": 15.595974834760398,
+					"base_kind": "cubus",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 109.53333333333273,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 51.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "cubus",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							705.0,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": false,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 10.543009576977644,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 109.53333333333273,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							615.0,
+							418.4615478515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 15.347322138150886,
+					"base_kind": "sphaera",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 109.53333333333273,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							646.2885131835938,
+							346.881103515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l11",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [
+							"magnes"
+						],
+						"text": "muta ego in magnes",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"ego",
+							"in",
+							"magnes"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 15.5,
+				"time": 8.216666666666654
+			},
+			"world_time": 10.533333333333436
+		},
+		"l12": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 2,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 14.200260154406537,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 105.3666666666663,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							255.0,
+							418.4615478515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l12",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [],
+						"text": "iace ego ad hic",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"ego",
+							"ad",
+							"hic"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"cubus"
+						],
+						"preds": [],
+						"text": "solve omnis cubus",
+						"verb": "solve",
+						"words": [
+							"solve",
+							"omnis",
+							"cubus"
+						]
+					}
+				],
+				"destroyed": [
+					{
+						"kind": "cubus",
+						"targeted": true
+					}
+				],
+				"mana": 29.0,
+				"time": 4.099999999999991
+			},
+			"world_time": 6.366666666666649
+		},
+		"l2": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 1,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 28.498205669720576,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 117.88333333333226,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							405.0,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l2",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [],
+						"text": "leva ego",
+						"verb": "leva",
+						"words": [
+							"leva",
+							"ego"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 18.200000000000003,
+				"time": 6.683333333333315
+			},
+			"world_time": 18.883333333333542
+		},
+		"l3": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 5,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 21.138398591677444,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 14.483333333333633,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							559.8984985351563,
+							211.35577392578125
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							560.5911254882813,
+							209.12191772460938
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 17.854906711976007,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 14.483333333333633,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							519.94921875,
+							213.37020874023438
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							642.8788452148438,
+							219.84776306152344
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 23.18273836771646,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 14.483333333333633,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							480.0,
+							215.38462829589844
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							613.0845336914063,
+							215.88653564453125
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 23.299376908938072,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 14.483333333333633,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							440.0507507324219,
+							217.3990478515625
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000003",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							434.93017578125,
+							200.78350830078125
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 19.991616849104723,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 14.483333333333633,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							400.10150146484375,
+							219.41348266601563
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							397.255126953125,
+							221.5350799560547
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l3",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"liber",
+							"liber",
+							"liber",
+							"liber",
+							"liber"
+						],
+						"preds": [],
+						"text": "trahe omnis liber ad hic",
+						"verb": "trahe",
+						"words": [
+							"trahe",
+							"omnis",
+							"liber",
+							"ad",
+							"hic"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 25.8,
+				"time": 3.3333333333333264
+			},
+			"world_time": 15.56666666666702
+		},
+		"l4": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [
+				{
+					"open": 1.0,
+					"rect": {
+						"__academy_type": "Rect2",
+						"value": [
+							664.5,
+							246.1538543701172,
+							21.0,
+							147.6923065185547
+						]
+					},
+					"timer": 0.6
+				}
+			],
+			"object_sequence": 1,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 13.163428362210833,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 8.11666666666665,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							330.0,
+							320.0
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							333.9728698730469,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [
+				{
+					"need": 15.0,
+					"pressed": true,
+					"rect": {
+						"__academy_type": "Rect2",
+						"value": [
+							301.5,
+							297.8461608886719,
+							57.0,
+							44.30769348144531
+						]
+					},
+					"weight": 20.0
+				}
+			],
+			"room_id": "l4",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"liber"
+						],
+						"preds": [
+							"ferrum"
+						],
+						"text": "muta liber in ferrum",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"liber",
+							"in",
+							"ferrum"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"liber"
+						],
+						"preds": [],
+						"text": "trahe liber ad hic",
+						"verb": "trahe",
+						"words": [
+							"trahe",
+							"liber",
+							"ad",
+							"hic"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 21.299999999999997,
+				"time": 7.183333333333313
+			},
+			"world_time": 9.433333333333382
+		},
+		"l5": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 1,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 13.895430445671368,
+					"base_kind": "arca",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 6.683333333333315,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							353.125,
+							400.0
+						]
+					},
+					"glide_height": 9.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							354.6213073730469,
+							405.37994384765625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l5",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"arca"
+						],
+						"preds": [
+							"lignum"
+						],
+						"text": "muta arca in lignum",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"arca",
+							"in",
+							"lignum"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"arca"
+						],
+						"preds": [],
+						"text": "trahe arca ad hic",
+						"verb": "trahe",
+						"words": [
+							"trahe",
+							"arca",
+							"ad",
+							"hic"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 27.28,
+				"time": 5.716666666666652
+			},
+			"world_time": 7.999999999999977
+		},
+		"l6": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 6,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 14.30146113236776,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 7.6333333333333115,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							900.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							836.2551879882813,
+							172.3076934814453
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 14.11027983029713,
+					"base_kind": "sphaera",
+					"base_material": "lapis",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 5.899999999999984,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							900.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							837.05517578125,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lapis",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 17.456273587545017,
+					"base_kind": "sphaera",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 4.149999999999991,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "sphaera",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							900.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							837.0899658203125,
+							467.69232177734375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": "player"
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l6",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"liber"
+						],
+						"preds": [],
+						"text": "iace liber ad hic",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"liber",
+							"ad",
+							"hic"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace lapis sphaera ad hic",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"lapis",
+							"sphaera",
+							"ad",
+							"hic"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"sphaera"
+						],
+						"preds": [],
+						"text": "iace lignum sphaera ad hic",
+						"verb": "iace",
+						"words": [
+							"iace",
+							"lignum",
+							"sphaera",
+							"ad",
+							"hic"
+						]
+					}
+				],
+				"destroyed": [
+					{
+						"kind": "simulacrum",
+						"targeted": false
+					},
+					{
+						"kind": "simulacrum",
+						"targeted": false
+					},
+					{
+						"kind": "simulacrum",
+						"targeted": false
+					}
+				],
+				"mana": 38.66666666666667,
+				"time": 5.166666666666654
+			},
+			"world_time": 8.283333333333324
+		},
+		"l7": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 5,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 20.815066695213428,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 111.49999999999929,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							285.0,
+							221.53846740722656
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 20.41367113590255,
+					"base_kind": "lucerna",
+					"base_material": "ferrum",
+					"base_quals": [
+						"ardens"
+					],
+					"burn_t": 0.0,
+					"cast_age": 111.49999999999929,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "lucerna",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							345.0,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {
+						"ardens": true
+					},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 14.486095011234585,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 111.49999999999929,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000004",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							225.0,
+							467.69232177734375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l7",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"obex"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hic in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hic",
+							"in",
+							"ardens"
+						]
+					},
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"cubus"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta omnis glacies in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"omnis",
+							"glacies",
+							"in",
+							"ardens"
+						]
+					}
+				],
+				"destroyed": [
+					{
+						"kind": "cubus",
+						"targeted": true
+					},
+					{
+						"kind": "obex",
+						"targeted": true
+					}
+				],
+				"mana": 20.4,
+				"time": 10.200000000000086
+			},
+			"world_time": 12.5000000000002
+		},
+		"l8": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [],
+			"object_sequence": 3,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 12.897730708122491,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 105.49999999999963,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							332.5,
+							270.76922607421875
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 11.192200720310359,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 105.49999999999963,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000001",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							367.5,
+							418.4615478515625
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 8.675446003675473,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 105.49999999999963,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							227.5,
+							467.69232177734375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [],
+			"room_id": "l8",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": true,
+						"foe": false,
+						"kinds": [
+							"wizard"
+						],
+						"preds": [],
+						"text": "leva ego",
+						"verb": "leva",
+						"words": [
+							"leva",
+							"ego"
+						]
+					}
+				],
+				"destroyed": [],
+				"mana": 18.200000000000003,
+				"time": 4.183333333333324
+			},
+			"world_time": 6.499999999999982
+		},
+		"l9": {
+			"braziers": [],
+			"enemy": {},
+			"finished": true,
+			"gates": [
+				{
+					"open": 1.0,
+					"rect": {
+						"__academy_type": "Rect2",
+						"value": [
+							694.5,
+							246.1538543701172,
+							21.0,
+							147.6923065185547
+						]
+					},
+					"timer": 0.6
+				}
+			],
+			"object_sequence": 4,
+			"objects": [
+				{
+					"anchored": false,
+					"anim_t": 10.501205030083756,
+					"base_kind": "arca",
+					"base_material": "lignum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 108.29999999999947,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000000",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							345.0,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "lignum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 16.589497256279355,
+					"base_kind": "arca",
+					"base_material": "ferrum",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 108.29999999999947,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000002",
+					"kind": "arca",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							495.0,
+							320.0
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "ferrum",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				},
+				{
+					"anchored": false,
+					"anim_t": 16.902415084839213,
+					"base_kind": "liber",
+					"base_material": "charta",
+					"base_quals": [],
+					"burn_t": 0.0,
+					"cast_age": 108.29999999999947,
+					"conjured": false,
+					"facing": 1,
+					"falling_spell": false,
+					"flash": 0.0,
+					"glide_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"glide_height": 0.0,
+					"glide_speed": 1.0,
+					"glide_time": 0.0,
+					"harmless": 0.0,
+					"has_way": false,
+					"heat": 0.0,
+					"height": 0.0,
+					"hit_cd": {},
+					"hp_threshold": 0.0,
+					"id": "object_00000003",
+					"kind": "liber",
+					"launch_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_goal": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"lev_height": 0.0,
+					"lev_speed": 1.0,
+					"lev_time": 0.0,
+					"life": -1.0,
+					"linear_velocity": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"melt": 0.0,
+					"path": [],
+					"position": {
+						"__academy_type": "Vector2",
+						"value": [
+							285.0,
+							467.69232177734375
+						]
+					},
+					"prev_vel": {
+						"__academy_type": "Vector2",
+						"value": [
+							0.0,
+							0.0
+						]
+					},
+					"quals": {},
+					"references": {
+						"conj_owner": "",
+						"held_by": "",
+						"holds": "",
+						"last_caster": ""
+					},
+					"sleeping": true,
+					"stuck_t": 0.0,
+					"substance": "charta",
+					"thaw": 0.0,
+					"thrown_time": 0.0,
+					"vertical_speed": 0.0
+				}
+			],
+			"plates": [
+				{
+					"need": 40.0,
+					"pressed": true,
+					"rect": {
+						"__academy_type": "Rect2",
+						"value": [
+							465.75,
+							285.5384826660156,
+							58.5,
+							68.92308044433594
+						]
+					},
+					"weight": 80.0
+				}
+			],
+			"room_id": "l9",
+			"schema": 1,
+			"spawn_timer": 0.0,
+			"special": {
+				"mounted_stone": "",
+				"practice_stone": ""
+			},
+			"stats": {
+				"casts": [
+					{
+						"ego": false,
+						"foe": false,
+						"kinds": [
+							"funis"
+						],
+						"preds": [
+							"ardens"
+						],
+						"text": "muta hic in ardens",
+						"verb": "muta",
+						"words": [
+							"muta",
+							"hic",
+							"in",
+							"ardens"
+						]
+					}
+				],
+				"destroyed": [
+					{
+						"kind": "funis",
+						"targeted": true
+					}
+				],
+				"mana": 9.02,
+				"time": 6.9999999999999805
+			},
+			"world_time": 9.300000000000042
+		}
+	},
+	"schema": 3,
+	"slot": 0,
+	"story": {},
+	"wand": false
+}

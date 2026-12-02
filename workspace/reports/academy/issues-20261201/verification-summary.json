@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "automated_only": true,
+  "results": {
+    "prologue": {
+      "records": 358,
+      "failures": 0
+    },
+    "restore": {
+      "records": 5,
+      "failures": 0
+    },
+    "chapter": {
+      "records": 114,
+      "failures": 0
+    },
+    "issues": {
+      "records": 72,
+      "failures": 0
+    },
+    "development_snapshot": {
+      "records": 7,
+      "failures": 0
+    }
+  },
+  "original_files_checked": 396,
+  "changed_protected_files": [],
+  "human_playthrough": "not performed",
+  "architecture_visual_acceptance": "FAILED; current grid and V1 rejected; V2 unimplemented"
+}

@@ -1,0 +1,28 @@
+{
+  "revision": "v3",
+  "screens": [
+    {
+      "can_cross_at_centre": true,
+      "id": "under-gallery",
+      "interaction_prompt": "",
+      "path": "D:/ma_less/reports/academy/waterhall/REVIEW-v3-3f143f9a-probe-under-gallery.png",
+      "position": "(12.0, 0.0, 1.0)"
+    },
+    {
+      "can_cross_at_centre": true,
+      "id": "S2-bottom",
+      "interaction_prompt": "",
+      "path": "D:/ma_less/reports/academy/waterhall/REVIEW-v3-3f143f9a-probe-S2-bottom.png",
+      "position": "(-2.0, 0.0, 12.65)"
+    },
+    {
+      "can_cross_at_centre": true,
+      "id": "pier-near",
+      "interaction_prompt": "",
+      "path": "D:/ma_less/reports/academy/waterhall/REVIEW-v3-3f143f9a-probe-pier-near.png",
+      "position": "(7.45, 0.0, 9.4)"
+    }
+  ],
+  "type": "Independent actual-GPU stationary review, not movement tests",
+  "view_sha256": "3f143f9a33e2f2960bef15f92dd4f6ed331c9e7624c5a199b0a76376e8da4091"
+}

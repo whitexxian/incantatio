@@ -1,0 +1,461 @@
+{
+  "checks": [
+    {
+      "check": "development chapter entry keeps prologue unlock and resident completion states consistent",
+      "pass": true
+    },
+    {
+      "check": "flooded sluice is sealed before the greenhouse is done",
+      "pass": true
+    },
+    {
+      "check": "golem hall is sealed at the start",
+      "pass": true
+    },
+    {
+      "check": "spine gate holds before the greenhouse is done",
+      "pass": true
+    },
+    {
+      "check": "walking into the east passage opens the chapter",
+      "pass": true
+    },
+    {
+      "check": "a waterworks room narrates itself on first entry",
+      "pass": true
+    },
+    {
+      "check": "enter w0",
+      "pass": true
+    },
+    {
+      "check": "aqua is not yet a known word in the mill",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in ardens",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in ardens",
+      "pass": true
+    },
+    {
+      "check": "fire thaws ice but never sets water alight",
+      "pass": true
+    },
+    {
+      "check": "dead mill stays shut without a word for flowing",
+      "pass": true
+    },
+    {
+      "check": "fluens is refused before it is learned",
+      "pass": true
+    },
+    {
+      "check": "enter w1",
+      "pass": true
+    },
+    {
+      "check": "greenhouse teaches aqua",
+      "pass": true
+    },
+    {
+      "check": "open water turns a walker back at the bank",
+      "pass": true
+    },
+    {
+      "check": "freezing the whole pool costs more than a full reserve",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: leva aqua",
+      "pass": true
+    },
+    {
+      "check": "water cannot be lifted",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "frozen cells become ground",
+      "pass": true
+    },
+    {
+      "check": "only the named cells freeze",
+      "pass": true
+    },
+    {
+      "check": "greenhouse crossed on ice",
+      "pass": true
+    },
+    {
+      "check": "spine gate opens once the greenhouse is done",
+      "pass": true
+    },
+    {
+      "check": "enter w2",
+      "pass": true
+    },
+    {
+      "check": "sluice teaches rota; its wheel stands still behind the ice",
+      "pass": true
+    },
+    {
+      "check": "water runs only as far as the ice dam",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe lucerna super hic",
+      "pass": true
+    },
+    {
+      "check": "thawed dam lets the stream turn the wheel",
+      "pass": true
+    },
+    {
+      "check": "lamp that sank into the water is put out",
+      "pass": true
+    },
+    {
+      "check": "sluice passed",
+      "pass": true
+    },
+    {
+      "check": "both branches open together, main sluice still sealed",
+      "pass": true
+    },
+    {
+      "check": "bridge rope is out of reach from the near bank",
+      "pass": true
+    },
+    {
+      "check": "channel across the spine cannot be walked",
+      "pass": true
+    },
+    {
+      "check": "east gallery leads round to the branch rooms",
+      "pass": true
+    },
+    {
+      "check": "enter w3",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta arca in rota",
+      "pass": true
+    },
+    {
+      "check": "crate becomes a wooden wheel",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe rota ad hic",
+      "pass": true
+    },
+    {
+      "check": "wheel seated beside running water turns",
+      "pass": true
+    },
+    {
+      "check": "west sluice passed",
+      "pass": true
+    },
+    {
+      "check": "enter w4",
+      "pass": true
+    },
+    {
+      "check": "drawbridge room teaches funis",
+      "pass": true
+    },
+    {
+      "check": "a fall in the waterworks wakes him outside that room's door",
+      "pass": true
+    },
+    {
+      "check": "enter w4",
+      "pass": true
+    },
+    {
+      "check": "rope is out of range from the door",
+      "pass": true
+    },
+    {
+      "check": "raised bridge leaves the pit open",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta funis in ardens",
+      "pass": true
+    },
+    {
+      "check": "burnt rope drops the bridge over the pit",
+      "pass": true
+    },
+    {
+      "check": "drawbridge crossed",
+      "pass": true
+    },
+    {
+      "check": "main sluice and store room open after both branches",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta funis in ardens",
+      "pass": true
+    },
+    {
+      "check": "spine drawbridge lowered from the inside",
+      "pass": true
+    },
+    {
+      "check": "lowered bridge is a walkable shortcut",
+      "pass": true
+    },
+    {
+      "check": "enter w5",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe liber ad hic",
+      "pass": true
+    },
+    {
+      "check": "a paper book does not press the scale",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta liber in ferrum et gravis",
+      "pass": true
+    },
+    {
+      "check": "iron and heavy on the island presses the scale",
+      "pass": true
+    },
+    {
+      "check": "main sluice passed",
+      "pass": true
+    },
+    {
+      "check": "enter w6",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta omnis gelidus et funis in ardens",
+      "pass": true
+    },
+    {
+      "check": "one sentence thaws the dam and drops the weight",
+      "pass": true
+    },
+    {
+      "check": "snapshot restores water, wheel, fallen weight and the missing rope",
+      "pass": true
+    },
+    {
+      "check": "store room passed",
+      "pass": true
+    },
+    {
+      "check": "golem hall opens after the main sluice",
+      "pass": true
+    },
+    {
+      "check": "enter w7",
+      "pass": true
+    },
+    {
+      "check": "the golem hall can hurt",
+      "pass": true
+    },
+    {
+      "check": "golem is driven by the turning wheel",
+      "pass": true
+    },
+    {
+      "check": "running golem hurls a stone at the intruder",
+      "pass": true
+    },
+    {
+      "check": "the stone hurts",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "frozen channel stops the wheel (round 1)",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in charta",
+      "pass": true
+    },
+    {
+      "check": "golem shell is not rewritten by muta",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "stopped golem takes the blow (round 1)",
+      "pass": true
+    },
+    {
+      "check": "steam thaws the channel and the golem runs again (round 1)",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "a blow glances off the running golem",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "frozen channel stops the wheel (round 2)",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "stopped golem takes the blow (round 2)",
+      "pass": true
+    },
+    {
+      "check": "steam thaws the channel and the golem runs again (round 2)",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "frozen channel stops the wheel (round 3)",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "stopped golem takes the blow (round 3)",
+      "pass": true
+    },
+    {
+      "check": "golem stopped",
+      "pass": true
+    },
+    {
+      "check": "the golem's rune teaches fluens",
+      "pass": true
+    },
+    {
+      "check": "enter w0",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: solve omnis aqua",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: muta aqua in fluens",
+      "pass": true
+    },
+    {
+      "check": "water told to flow turns the mill wheel",
+      "pass": true
+    },
+    {
+      "check": "dead mill opened on the return visit",
+      "pass": true
+    },
+    {
+      "check": "all eight chapter rooms completed",
+      "pass": true
+    },
+    {
+      "check": "save keeps the bridge, the rooms and the new words",
+      "pass": true
+    },
+    {
+      "check": "every chapter room has entry and completion narration that opens as dialogue",
+      "pass": true
+    },
+    {
+      "check": "guide lists the eight waterworks rooms with the academy",
+      "pass": true
+    },
+    {
+      "check": "grimoire opens with the chapter's words and water laws",
+      "pass": true
+    },
+    {
+      "check": "only rota and fluens can be a result: aqua",
+      "pass": true
+    },
+    {
+      "check": "only rota and fluens can be a result: rota",
+      "pass": true
+    },
+    {
+      "check": "only rota and fluens can be a result: funis",
+      "pass": true
+    },
+    {
+      "check": "only rota and fluens can be a result: fluens",
+      "pass": true
+    },
+    {
+      "check": "water and rope cannot be conjured, a wheel can",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

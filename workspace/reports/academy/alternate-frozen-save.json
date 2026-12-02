@@ -1,0 +1,354 @@
+{
+	"room": {
+		"braziers": [],
+		"enemy": {},
+		"finished": false,
+		"gates": [],
+		"object_sequence": 3,
+		"objects": [
+			{
+				"anchored": false,
+				"anim_t": 10.816305559190727,
+				"base_kind": "arca",
+				"base_material": "lignum",
+				"base_quals": [],
+				"burn_t": 0.0,
+				"cast_age": 7.733333333333311,
+				"conjured": false,
+				"facing": 1,
+				"falling_spell": false,
+				"flash": 0.0,
+				"glide_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"glide_height": 0.0,
+				"glide_speed": 1.0,
+				"glide_time": 0.0,
+				"harmless": 0.0,
+				"has_way": false,
+				"heat": 0.0,
+				"height": 13.0,
+				"hit_cd": {},
+				"hp_threshold": 0.0,
+				"id": "object_00000000",
+				"kind": "arca",
+				"launch_vel": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						468.125,
+						306.4615478515625
+					]
+				},
+				"lev_height": 13.0,
+				"lev_speed": 1.0,
+				"lev_time": 0.0,
+				"life": -1.0,
+				"linear_velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"melt": 0.0,
+				"path": [],
+				"position": {
+					"__academy_type": "Vector2",
+					"value": [
+						467.9837951660156,
+						306.4244079589844
+					]
+				},
+				"prev_vel": {
+					"__academy_type": "Vector2",
+					"value": [
+						-0.40619874000549316,
+						-0.1069345623254776
+					]
+				},
+				"quals": {
+					"gelidus": true
+				},
+				"references": {
+					"conj_owner": "",
+					"held_by": "",
+					"holds": "",
+					"last_caster": "player"
+				},
+				"sleeping": false,
+				"stuck_t": 0.0,
+				"substance": "lignum",
+				"thaw": 0.0,
+				"thrown_time": 0.0,
+				"vertical_speed": 0.0
+			},
+			{
+				"anchored": false,
+				"anim_t": 12.866840646664523,
+				"base_kind": "arca",
+				"base_material": "lignum",
+				"base_quals": [],
+				"burn_t": 0.0,
+				"cast_age": 4.233333333333324,
+				"conjured": false,
+				"facing": 1,
+				"falling_spell": false,
+				"flash": 0.0,
+				"glide_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"glide_height": 0.0,
+				"glide_speed": 1.0,
+				"glide_time": 0.0,
+				"harmless": 0.0,
+				"has_way": false,
+				"heat": 0.0,
+				"height": 13.0,
+				"hit_cd": {},
+				"hp_threshold": 0.0,
+				"id": "object_00000001",
+				"kind": "arca",
+				"launch_vel": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						558.25,
+						306.4615478515625
+					]
+				},
+				"lev_height": 13.0,
+				"lev_speed": 1.0,
+				"lev_time": 0.0,
+				"life": -1.0,
+				"linear_velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"melt": 0.0,
+				"path": [],
+				"position": {
+					"__academy_type": "Vector2",
+					"value": [
+						557.8533325195313,
+						306.8019104003906
+					]
+				},
+				"prev_vel": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.4336506128311157,
+						0.7772378325462341
+					]
+				},
+				"quals": {
+					"gelidus": true
+				},
+				"references": {
+					"conj_owner": "",
+					"held_by": "",
+					"holds": "",
+					"last_caster": "player"
+				},
+				"sleeping": false,
+				"stuck_t": 0.0,
+				"substance": "lignum",
+				"thaw": 0.0,
+				"thrown_time": 0.0,
+				"vertical_speed": 0.0
+			},
+			{
+				"anchored": false,
+				"anim_t": 17.508281604449262,
+				"base_kind": "liber",
+				"base_material": "charta",
+				"base_quals": [],
+				"burn_t": 0.0,
+				"cast_age": 109.76666666666605,
+				"conjured": false,
+				"facing": 1,
+				"falling_spell": false,
+				"flash": 0.0,
+				"glide_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"glide_height": 0.0,
+				"glide_speed": 1.0,
+				"glide_time": 0.0,
+				"harmless": 0.0,
+				"has_way": false,
+				"heat": 0.0,
+				"height": 0.0,
+				"hit_cd": {},
+				"hp_threshold": 0.0,
+				"id": "object_00000002",
+				"kind": "liber",
+				"launch_vel": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_goal": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"lev_height": 0.0,
+				"lev_speed": 1.0,
+				"lev_time": 0.0,
+				"life": -1.0,
+				"linear_velocity": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"melt": 0.0,
+				"path": [],
+				"position": {
+					"__academy_type": "Vector2",
+					"value": [
+						227.5,
+						467.69232177734375
+					]
+				},
+				"prev_vel": {
+					"__academy_type": "Vector2",
+					"value": [
+						0.0,
+						0.0
+					]
+				},
+				"quals": {},
+				"references": {
+					"conj_owner": "",
+					"held_by": "",
+					"holds": "",
+					"last_caster": ""
+				},
+				"sleeping": true,
+				"stuck_t": 0.0,
+				"substance": "charta",
+				"thaw": 0.0,
+				"thrown_time": 0.0,
+				"vertical_speed": 0.0
+			}
+		],
+		"plates": [],
+		"room_id": "l8",
+		"schema": 1,
+		"spawn_timer": 0.0,
+		"special": {
+			"mounted_stone": "",
+			"practice_stone": ""
+		},
+		"stats": {
+			"casts": [
+				{
+					"ego": false,
+					"foe": false,
+					"kinds": [
+						"arca"
+					],
+					"preds": [],
+					"text": "leva arca ad hic",
+					"verb": "leva",
+					"words": [
+						"leva",
+						"arca",
+						"ad",
+						"hic"
+					]
+				},
+				{
+					"ego": false,
+					"foe": false,
+					"kinds": [
+						"arca"
+					],
+					"preds": [
+						"gelidus"
+					],
+					"text": "muta hic in gelidus",
+					"verb": "muta",
+					"words": [
+						"muta",
+						"hic",
+						"in",
+						"gelidus"
+					]
+				},
+				{
+					"ego": false,
+					"foe": false,
+					"kinds": [
+						"arca"
+					],
+					"preds": [],
+					"text": "leva arca ad hic",
+					"verb": "leva",
+					"words": [
+						"leva",
+						"arca",
+						"ad",
+						"hic"
+					]
+				},
+				{
+					"ego": false,
+					"foe": false,
+					"kinds": [
+						"arca"
+					],
+					"preds": [
+						"gelidus"
+					],
+					"text": "muta hic in gelidus",
+					"verb": "muta",
+					"words": [
+						"muta",
+						"hic",
+						"in",
+						"gelidus"
+					]
+				}
+			],
+			"destroyed": [],
+			"mana": 0.0,
+			"time": 0.0
+		},
+		"world_time": 10.766666666666781
+	}
+}

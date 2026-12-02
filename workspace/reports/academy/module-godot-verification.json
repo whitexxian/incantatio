@@ -1,0 +1,115 @@
+{
+	"checks": [
+		{
+			"expected_mesh_count": 19.0,
+			"found_identity": true,
+			"mesh_count": 19,
+			"module": "RoomShell"
+		},
+		{
+			"expected_mesh_count": 20.0,
+			"found_identity": true,
+			"mesh_count": 20,
+			"module": "RoomShellNorthDoor"
+		},
+		{
+			"expected_mesh_count": 17.0,
+			"found_identity": true,
+			"mesh_count": 17,
+			"module": "RoomShell16"
+		},
+		{
+			"expected_mesh_count": 17.0,
+			"found_identity": true,
+			"mesh_count": 17,
+			"module": "RoomShell16x65"
+		},
+		{
+			"expected_mesh_count": 2.0,
+			"found_identity": true,
+			"mesh_count": 2,
+			"module": "SouthWall2"
+		},
+		{
+			"expected_mesh_count": 6.0,
+			"found_identity": true,
+			"mesh_count": 6,
+			"module": "FullWall2"
+		},
+		{
+			"expected_mesh_count": 2.0,
+			"found_identity": true,
+			"mesh_count": 2,
+			"module": "SouthWall4"
+		},
+		{
+			"expected_mesh_count": 6.0,
+			"found_identity": true,
+			"mesh_count": 6,
+			"module": "FullWall4"
+		},
+		{
+			"expected_mesh_count": 11.0,
+			"found_identity": true,
+			"mesh_count": 11,
+			"module": "Corridor"
+		},
+		{
+			"expected_mesh_count": 7.0,
+			"found_identity": true,
+			"mesh_count": 7,
+			"module": "Crossing"
+		},
+		{
+			"expected_mesh_count": 9.0,
+			"found_identity": true,
+			"mesh_count": 9,
+			"module": "Entrance"
+		},
+		{
+			"expected_mesh_count": 3.0,
+			"found_identity": true,
+			"mesh_count": 3,
+			"module": "DoorFrame"
+		},
+		{
+			"expected_mesh_count": 6.0,
+			"found_identity": true,
+			"mesh_count": 6,
+			"module": "StairPlatform"
+		},
+		{
+			"expected_mesh_count": 5.0,
+			"found_identity": true,
+			"mesh_count": 5,
+			"module": "BridgeSpan"
+		},
+		{
+			"expected_mesh_count": 5.0,
+			"found_identity": true,
+			"mesh_count": 5,
+			"module": "GapBay"
+		},
+		{
+			"expected_mesh_count": 2.0,
+			"found_identity": true,
+			"mesh_count": 2,
+			"module": "FloorTileHalf"
+		},
+		{
+			"expected_mesh_count": 2.0,
+			"found_identity": true,
+			"mesh_count": 2,
+			"module": "PitEdgeHalf"
+		}
+	],
+	"modules": 17,
+	"passed": true,
+	"room16x65_layers": [
+		"EastWall",
+		"Floor",
+		"NorthWall",
+		"WestWall"
+	],
+	"runtime_import": "GLTFDocument.append_from_file + generate_scene, actual Godot4.7.2"
+}

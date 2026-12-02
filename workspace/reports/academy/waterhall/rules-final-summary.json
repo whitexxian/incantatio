@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "status": "independent rule checkpoint verified; visual acceptance remains open",
+  "project": "versions/academy-continuous",
+  "test": {
+    "checks": 63,
+    "failures": 0,
+    "script_errors": 0,
+    "physics_fixed_fps": 60,
+    "output": "reports/academy/waterhall/rules-final-out.log",
+    "errors": "reports/academy/waterhall/rules-final-err.log",
+    "command": "Godot_v4.7.2-stable_win64_console.exe --headless --fixed-fps 60 --path D:/ma_less/versions/academy-continuous res://academy/waterhall_rule_tests.tscn --quit-after 6000",
+    "environment": "APPDATA=D:/ma_less/.runtime/appdata",
+    "environment_messages": [
+      "Windows Failed to read the root certificate store; no script errors or leaked-resource warning in the final rule run"
+    ]
+  },
+  "verified": [
+    "One World2D, original w3 26 objects + w7 36 objects; group-specific gate/power inputs",
+    "312 actual static tailrace unda cells, no invented flow source; actual freeze/thaw and manifest -1.8m support bed",
+    "Same XZ ground/gallery players and objects keep their own floor; picked upper floor creation; actual gallery underside blocks original 1.10m capsule",
+    "Actual S2 ascent/descent with original player; explicit negative-height respawn; both directions across bridge .04m lip",
+    "Shared 420px Magic.plan for previews and execution including opt-in creation; distant creation refused and nearby creation actually spawned on upper floor",
+    "Actual w3 crate transform and pull seats wheel and opens original gate",
+    "Steam affects foreign-origin wheels geometrically, excludes outside/covered upper objects without event immunity",
+    "Actual original golem projectile launch, three freeze/pull/throw impact cycles, one armour removed each hit, steam thaws wheel, third impact destroys golem",
+    "Paper wheel actually transforms, burns, is destroyed permanently; steam does not recreate it; power loss alone does not fabricate victory"
+  ],
+  "api": {
+    "build": "build_study(manifest, sharedWizard), after adding world to independent World2D",
+    "active": "set_active(bool) exclusively; do not enable automatic Wizard/MagicObject physics ticks",
+    "coordinates": "World-local pixels = (global metres - [36,0,-30]) *80; manifest remains original local metres",
+    "normalized_geometry": "world.surfaces/stairs/holes use pixels; world.manifest retains raw metres",
+    "anchors": [
+      "spawn_upper",
+      "spawn_ground",
+      "boss_spawn",
+      "encounter_start"
+    ],
+    "progress": "event_points plus event_done(w3/w7/return_bridge); never calls Game.complete",
+    "aiming": "set_aim_surface(point_px,height_px) for empty real floor; clear_aim_surface() when selecting entity/invalid floor",
+    "respawn": "set_respawn(point_px,height_px), upper192px/ground0",
+    "steam_signal": "steam_released(Rect2 in local pixels)"
+  },
+  "adaptations": [
+    "Actual manifest geometry replaces ASCII walls, supplies support and height-filtered collision",
+    "Only S2 permits14px local stair step and lowered bridge permits4px real lip; original global2px step/jump/speed/cost unchanged",
+    "Approved w7 equipment steam volume local Rect2(8,1.5,16,6.5)m with actual gallery cover, not event filtering",
+    "Root-owned opt-in Magic.plan uniform_cast_range branch; flag enabled only in this independent study"
+  ],
+  "known_limitations": [
+    "Visual quality and whole-building camera/occlusion acceptance remain open; do not promote to the default chapter",
+    "Root entry/UI/View and full human playthrough/performance are separate from these headless rule checks",
+    "Dynamic pathfinding uses bounded40px AStar with original segment clearance; no independent multilayer AI path planner",
+    "Generic Store does not save arbitrary event/original_id metadata; entry must rebind stable identity on restore",
+    "Ceiling evidence checks existing1.10m physical capsule; billboard visual clipping still needs GPU review",
+    "Original w3 endpoint reach/UI progression not included in the63 assertions; real wheel seating and gate opening are covered"
+  ],
+  "source_sha256": {
+    "academy/waterhall_world.gd": "999D8D786AE9FC49979CBA490B62C6F37B97D4960B7E155794ABD886CB0BE93F",
+    "academy/waterhall_rule_tests.gd": "0DED604E3C305BB2DDEF13F49783430C11229F00A268864BD2CB9D47FEB8636D",
+    "academy/waterhall_rule_tests.tscn": "993539B25E95AB647D4F172A0FE99C164E09ED5AB0DEA5DD12CABF3A255700C3",
+    "art/waterhall_manifest.json": "F32D961F6CC25FB91C81CB5B390A29E562109F727D5AEC34705F2A21C1886129",
+    "scripts/magic/magic.gd": "B49842F4DEFB29F91D41561D6372669509AECF4C630975B8A31892C56D104C19",
+    "scripts/world/wizard.gd": "7CC76983639C289D8CC026192F7CA7A58DC2C5401A0131EFFA7FCE56992DCCC4",
+    "scripts/world/magic_object.gd": "D536E50D22256A97555802800A052F8CCA20FF65E7885E8DD0C58623086E2EDB",
+    "academy/model_world.gd": "734EC0D27DE45BF3803830BD858088943E9C3D40BE00DEB4118653221BEC80EE"
+  }
+}

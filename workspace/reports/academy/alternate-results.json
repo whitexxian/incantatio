@@ -1,0 +1,185 @@
+{
+  "checks": [
+    {
+      "check": "l2 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "l2 parse trahe arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l2 cast accepted trahe arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l2 cast resolves trahe arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l2 alternate route satisfies original objectives at real door",
+      "pass": true
+    },
+    {
+      "check": "l2 uses crate without targeting ego",
+      "pass": true
+    },
+    {
+      "check": "l2 physically lands on crate and elevated platform",
+      "pass": true
+    },
+    {
+      "check": "l7 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "l7 parse trahe lucerna ad hic",
+      "pass": true
+    },
+    {
+      "check": "l7 cast accepted trahe lucerna ad hic",
+      "pass": true
+    },
+    {
+      "check": "l7 cast resolves trahe lucerna ad hic",
+      "pass": true
+    },
+    {
+      "check": "l7 parse trahe lucerna ad hic",
+      "pass": true
+    },
+    {
+      "check": "l7 cast accepted trahe lucerna ad hic",
+      "pass": true
+    },
+    {
+      "check": "l7 cast resolves trahe lucerna ad hic",
+      "pass": true
+    },
+    {
+      "check": "l7 alternate route satisfies original objectives at real door",
+      "pass": true
+    },
+    {
+      "check": "l7 moving lamp burns untargeted wood screen",
+      "pass": true
+    },
+    {
+      "check": "l7 only moves lamp; no direct ignition spell",
+      "pass": true
+    },
+    {
+      "check": "l8 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "l8 parse leva arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l8 cast accepted leva arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l8 cast resolves leva arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l8 parse muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "l8 cast accepted muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "l8 cast resolves muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "l8 parse leva arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l8 cast accepted leva arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l8 cast resolves leva arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "l8 parse muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "l8 cast accepted muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "l8 cast resolves muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "l8 alternate route satisfies original objectives at real door",
+      "pass": true
+    },
+    {
+      "check": "l8 freezes bridge without targeting ego",
+      "pass": true
+    },
+    {
+      "check": "l8 physically lands on two distinct frozen bridge crates",
+      "pass": true
+    },
+    {
+      "check": "l8 creates two frozen crate instances",
+      "pass": true
+    },
+    {
+      "check": "frozen fixture snapshot writes and reloads independent file",
+      "pass": true
+    },
+    {
+      "check": "frozen snapshot restores fresh frozen instances at original bridge positions",
+      "pass": true
+    },
+    {
+      "check": "l11 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "l11 parse muta ego in levis",
+      "pass": true
+    },
+    {
+      "check": "l11 cast accepted muta ego in levis",
+      "pass": true
+    },
+    {
+      "check": "l11 cast resolves muta ego in levis",
+      "pass": true
+    },
+    {
+      "check": "l11 alternate route satisfies original objectives at real door",
+      "pass": true
+    },
+    {
+      "check": "l11 uses lightness without magnetism",
+      "pass": true
+    },
+    {
+      "check": "l11 physically uses crate to reach platform",
+      "pass": true
+    },
+    {
+      "check": "alternate fixtures preserve the unique academy player",
+      "pass": true
+    },
+    {
+      "check": "alternate fixtures do not change progress or resident snapshots",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

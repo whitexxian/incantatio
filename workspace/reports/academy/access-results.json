@@ -1,0 +1,805 @@
+{
+  "checks": [
+    {
+      "check": "l1 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l1 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l1 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l1 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l1 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l1 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l1 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l1 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l1 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l1 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l1 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l1 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l1 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l2 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l2 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l2 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l2 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l2 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l2 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l2 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l2 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l2 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l2 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l2 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l2 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l2 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l3 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l3 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l3 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l3 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l3 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l3 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l3 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l3 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l3 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l3 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l3 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l3 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l3 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l4 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l4 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l4 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l4 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l4 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l4 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l4 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l4 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l4 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l4 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l4 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l4 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l4 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l5 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l5 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l5 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l5 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l5 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l5 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l5 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l5 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l5 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l5 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l5 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l5 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l5 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l6 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l6 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l6 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l6 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l6 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l6 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l6 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l6 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l6 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l6 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l6 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l6 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l6 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "d1 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "d1 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "d1 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "d1 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "d1 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "d1 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "d1 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "d1 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "d1 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "d1 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "d1 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "d1 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "d1 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l7 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l7 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l7 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l7 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l7 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l7 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l7 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l7 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l7 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l7 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l7 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l7 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l7 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l8 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l8 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l8 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l8 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l8 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l8 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l8 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l8 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l8 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l8 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l8 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l8 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l8 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l9 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l9 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l9 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l9 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l9 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l9 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l9 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l9 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l9 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l9 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l9 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l9 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l9 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "d2 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "d2 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "d2 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "d2 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "d2 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "d2 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "d2 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "d2 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "d2 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "d2 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "d2 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "d2 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "d2 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l10 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l10 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l10 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l10 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l10 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l10 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l10 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l10 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l10 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l10 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l10 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l10 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l10 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l11 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l11 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l11 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l11 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l11 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l11 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l11 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l11 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l11 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l11 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l11 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l11 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l11 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "l12 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "l12 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "l12 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "l12 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "l12 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "l12 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "l12 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "l12 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "l12 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "l12 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "l12 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "l12 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "l12 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "d3 access fixture starts one metre outside door",
+      "pass": true
+    },
+    {
+      "check": "d3 walk inward across south door (first entry)",
+      "pass": true
+    },
+    {
+      "check": "d3 first entry reparents same player into resident world",
+      "pass": true
+    },
+    {
+      "check": "d3 doorstep connects to interior walking space",
+      "pass": true
+    },
+    {
+      "check": "d3 walk outward through south door (first exit)",
+      "pass": true
+    },
+    {
+      "check": "d3 first exit returns same player to shared hall",
+      "pass": true
+    },
+    {
+      "check": "d3 inactive resident preserves objects, mechanisms and completion",
+      "pass": true
+    },
+    {
+      "check": "d3 walk inward across same door (revisit)",
+      "pass": true
+    },
+    {
+      "check": "d3 revisit retains resident world and course controller",
+      "pass": true
+    },
+    {
+      "check": "d3 revisit retains actual completion flag without completing course",
+      "pass": true
+    },
+    {
+      "check": "d3 revisit retains persistent player identities",
+      "pass": true
+    },
+    {
+      "check": "d3 walk outward through same door (second exit)",
+      "pass": true
+    },
+    {
+      "check": "d3 roundtrip retains persistent player",
+      "pass": true
+    },
+    {
+      "check": "access covers all 15 teaching/duel doors",
+      "pass": true
+    },
+    {
+      "check": "access fixture never marks any course completed",
+      "pass": true
+    },
+    {
+      "check": "access walks preserve journal, seals, equipment and records",
+      "pass": true
+    },
+    {
+      "check": "temporary access unlocks restored before normal save",
+      "pass": true
+    },
+    {
+      "check": "access all doors retain one model player and one visible player",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

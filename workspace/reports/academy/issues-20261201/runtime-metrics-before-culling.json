@@ -1,0 +1,47 @@
+{
+  "note": "Hidden Forward+ forced draw + GPU image readback. These costs are NOT visible-window FPS, and include readback synchronization.",
+  "resolution": "1280x720",
+  "rooms": [
+    {
+      "draw_calls": 1761.0,
+      "forced_draw_readback_median_ms": 29.507,
+      "forced_draw_readback_p95_ms": 30.364,
+      "primitives": 1572976.0,
+      "room": "l1",
+      "visible_tree_lights_including_offscreen": 121
+    },
+    {
+      "draw_calls": 1305.0,
+      "forced_draw_readback_median_ms": 22.743,
+      "forced_draw_readback_p95_ms": 23.109,
+      "primitives": 727068.0,
+      "room": "l5",
+      "visible_tree_lights_including_offscreen": 162
+    },
+    {
+      "draw_calls": 1403.0,
+      "forced_draw_readback_median_ms": 21.973,
+      "forced_draw_readback_p95_ms": 22.478,
+      "primitives": 616216.0,
+      "room": "l10",
+      "visible_tree_lights_including_offscreen": 177
+    },
+    {
+      "draw_calls": 1183.0,
+      "forced_draw_readback_median_ms": 21.763,
+      "forced_draw_readback_p95_ms": 27.506,
+      "primitives": 477376.0,
+      "room": "w1",
+      "visible_tree_lights_including_offscreen": 88
+    },
+    {
+      "draw_calls": 1170.0,
+      "forced_draw_readback_median_ms": 22.824,
+      "forced_draw_readback_p95_ms": 27.878,
+      "primitives": 818428.0,
+      "room": "w7",
+      "visible_tree_lights_including_offscreen": 118
+    }
+  ],
+  "samples": 24
+}

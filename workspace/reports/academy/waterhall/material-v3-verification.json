@@ -1,0 +1,175 @@
+{
+  "checks": {
+    "surfaces_equal": true,
+    "stairs_equal": true,
+    "collider_geometry_equal": true,
+    "holes_equal": true,
+    "anchors_equal": true,
+    "S2_south_separate_foreground": true,
+    "new_materials_all_exported_colour_normal_factor": true,
+    "all_embedded_images_identical_to_existing_png": true
+  },
+  "materials": [
+    {
+      "name": "waterhall_floor_mortar",
+      "base_colour_texture": {
+        "index": 1
+      },
+      "base_colour_factor": [
+        0.6800000071525574,
+        0.7400000095367432,
+        0.800000011920929,
+        1
+      ],
+      "normal": {
+        "index": 0,
+        "scale": 0.05000000074505806
+      },
+      "roughness": 1
+    },
+    {
+      "name": "waterhall_floor_stone",
+      "base_colour_texture": {
+        "index": 3
+      },
+      "base_colour_factor": [
+        0.75,
+        0.800000011920929,
+        0.8600000143051147,
+        1
+      ],
+      "normal": {
+        "index": 2,
+        "scale": 0.11999999731779099
+      },
+      "roughness": 0.949999988079071
+    },
+    {
+      "name": "waterhall_foundation",
+      "base_colour_texture": {
+        "index": 5
+      },
+      "base_colour_factor": [
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421,
+        1
+      ],
+      "normal": {
+        "index": 4,
+        "scale": 0.18000000715255737
+      },
+      "roughness": 0.9700000286102295
+    },
+    {
+      "name": "waterhall_wall_stone",
+      "base_colour_texture": {
+        "index": 7
+      },
+      "base_colour_factor": [
+        0.7400000095367432,
+        0.8299999833106995,
+        0.8899999856948853,
+        1
+      ],
+      "normal": {
+        "index": 6,
+        "scale": 0.2199999988079071
+      },
+      "roughness": 0.949999988079071
+    },
+    {
+      "name": "waterhall_cut_stone",
+      "base_colour_texture": {
+        "index": 9
+      },
+      "base_colour_factor": [
+        0.5299999713897705,
+        0.5799999833106995,
+        0.6700000166893005,
+        1
+      ],
+      "normal": {
+        "index": 8,
+        "scale": 0.15000000596046448
+      },
+      "roughness": 0.9300000071525574
+    },
+    {
+      "name": "waterhall_roof_slate",
+      "base_colour_texture": {
+        "index": 15
+      },
+      "base_colour_factor": [
+        0.4000000059604645,
+        0.47999998927116394,
+        0.550000011920929,
+        1
+      ],
+      "normal": {
+        "index": 14,
+        "scale": 0.10000000149011612
+      },
+      "roughness": 0.8999999761581421
+    }
+  ],
+  "image_checks": [
+    {
+      "name": "stone_normal",
+      "sha256": "5c40b1b9b7f912a846439ab095107d60220f76cd60a796d67b734961dd87466d",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "stone",
+      "sha256": "cae3783b82897774105810123a97eec6c127cdd36b33233dc4ccfc3d7c40546e",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "stone_dark_normal",
+      "sha256": "5c40b1b9b7f912a846439ab095107d60220f76cd60a796d67b734961dd87466d",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "stone_dark",
+      "sha256": "09d265caca438ecb50240030d12cb15202ee75af11183f749094af7e231678a6",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "stone_light_normal",
+      "sha256": "5c40b1b9b7f912a846439ab095107d60220f76cd60a796d67b734961dd87466d",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "stone_light",
+      "sha256": "b120980147c9b700e55a0688a8cf5eab5d78012d0d0caf49e9a75b65896b8d61",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "wood_normal",
+      "sha256": "27d3ba763eded525d09fbe10de13ce6a1132cb1fb973f23df1103cfe85954a5b",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "wood",
+      "sha256": "c2694b3109b6d185a54fa03c6df4e79eff77109eeab8445d2a027180b0934cda",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "wood_dark_normal",
+      "sha256": "27d3ba763eded525d09fbe10de13ce6a1132cb1fb973f23df1103cfe85954a5b",
+      "identical_to_existing_png": true
+    },
+    {
+      "name": "wood_dark",
+      "sha256": "588d972722616a36877fd73d8ea72a51c1d4de8176d91e616448b591d9fdc46f",
+      "identical_to_existing_png": true
+    }
+  ],
+  "counts": {
+    "groups": 68,
+    "triangles": 185290,
+    "colliders": 244,
+    "surfaces": 22
+  },
+  "notes": "Only material/UV, permitted coplanar cap rendering and S2 occlusion grouping changed. All full collider geometry, surfaces, stair paths, holes and anchors equal v2."
+}

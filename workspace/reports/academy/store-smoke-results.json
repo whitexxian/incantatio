@@ -1,0 +1,85 @@
+{
+	"checks": [
+		{
+			"name": "Original autoload available",
+			"pass": true
+		},
+		{
+			"name": "Module compiled",
+			"pass": true
+		},
+		{
+			"name": "Atomic first save",
+			"pass": true
+		},
+		{
+			"name": "Double preserved",
+			"pass": true
+		},
+		{
+			"name": "Vector2 roundtrip",
+			"pass": true
+		},
+		{
+			"name": "Rect2 roundtrip",
+			"pass": true
+		},
+		{
+			"name": "Color roundtrip",
+			"pass": true
+		},
+		{
+			"name": "Second save + backup",
+			"pass": true
+		},
+		{
+			"name": "Corrupt primary falls back",
+			"pass": true
+		},
+		{
+			"name": "Save over corrupt primary",
+			"pass": true
+		},
+		{
+			"name": "Valid backup survives corrupted primary",
+			"pass": true
+		},
+		{
+			"name": "Live object population restored",
+			"pass": true
+		},
+		{
+			"name": "Two way rope links restored",
+			"pass": true
+		},
+		{
+			"name": "Object qualifiers/timer",
+			"pass": true
+		},
+		{
+			"name": "Last caster + contact references",
+			"pass": true
+		},
+		{
+			"name": "Permanent conjure ownership",
+			"pass": true
+		},
+		{
+			"name": "Wizard resources restored",
+			"pass": true
+		},
+		{
+			"name": "Wizard height/status restored",
+			"pass": true
+		},
+		{
+			"name": "Destroyed rope does not respawn",
+			"pass": true
+		},
+		{
+			"name": "Released weight remains released",
+			"pass": true
+		}
+	],
+	"failures": 0
+}

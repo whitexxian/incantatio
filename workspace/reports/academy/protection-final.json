@@ -1,0 +1,9 @@
+{
+  "original_files_checked": 396,
+  "changed_originals": [],
+  "core_identical": {
+    "scripts/magic/magic.gd": true,
+    "scripts/magic/parser.gd": true,
+    "scripts/magic/lex.gd": true
+  }
+}

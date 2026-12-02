@@ -1,0 +1,293 @@
+{
+  "checks": [
+    {
+      "check": "w7 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "w7 starts with a working water wheel",
+      "pass": true
+    },
+    {
+      "check": "w7 parse muta rota in charta",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted muta rota in charta",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves muta rota in charta",
+      "pass": true
+    },
+    {
+      "check": "w7 parse muta rota in ardens",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted muta rota in ardens",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves muta rota in ardens",
+      "pass": true
+    },
+    {
+      "check": "paper wheel genuinely burns and is destroyed",
+      "pass": true
+    },
+    {
+      "check": "destroyed wheel permanently cuts golem power",
+      "pass": true
+    },
+    {
+      "check": "w7 parse trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 parse iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "golem steam does not resurrect a destroyed wheel 1",
+      "pass": true
+    },
+    {
+      "check": "w7 parse trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 parse iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "golem steam does not resurrect a destroyed wheel 2",
+      "pass": true
+    },
+    {
+      "check": "w7 parse trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves trahe sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 parse iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast accepted iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w7 cast resolves iace sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "golem steam does not resurrect a destroyed wheel 3",
+      "pass": true
+    },
+    {
+      "check": "permanent power-cut solution defeats golem through real impacts",
+      "pass": true
+    },
+    {
+      "check": "w1 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "w1 parse muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "w1 cast accepted muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "w1 cast resolves muta hic in gelidus",
+      "pass": true
+    },
+    {
+      "check": "standing on ice selects the closest already-frozen water",
+      "pass": true
+    },
+    {
+      "check": "preview explains explicit unfrozen-water selection without changing rules",
+      "pass": true
+    },
+    {
+      "check": "w1 parse muta non gelidus aqua in gelidus",
+      "pass": true
+    },
+    {
+      "check": "w1 cast accepted muta non gelidus aqua in gelidus",
+      "pass": true
+    },
+    {
+      "check": "w1 cast resolves muta non gelidus aqua in gelidus",
+      "pass": true
+    },
+    {
+      "check": "explicit non gelidus selection freezes another water cell",
+      "pass": true
+    },
+    {
+      "check": "w2 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "w2 parse muta hic in ardens",
+      "pass": true
+    },
+    {
+      "check": "w2 cast accepted muta hic in ardens",
+      "pass": true
+    },
+    {
+      "check": "w2 cast resolves muta hic in ardens",
+      "pass": true
+    },
+    {
+      "check": "initial ice dam can be thawed with a real spell",
+      "pass": true
+    },
+    {
+      "check": "solve preview warns about restored initial ice",
+      "pass": true
+    },
+    {
+      "check": "w2 parse solve hic",
+      "pass": true
+    },
+    {
+      "check": "w2 cast accepted solve hic",
+      "pass": true
+    },
+    {
+      "check": "w2 cast resolves solve hic",
+      "pass": true
+    },
+    {
+      "check": "solve really restores the initial frozen state",
+      "pass": true
+    },
+    {
+      "check": "w4 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "w4 parse leva ego",
+      "pass": true
+    },
+    {
+      "check": "w4 cast accepted leva ego",
+      "pass": true
+    },
+    {
+      "check": "w4 cast resolves leva ego",
+      "pass": true
+    },
+    {
+      "check": "w4 levitation crosses the open gap without lowering the bridge",
+      "pass": true
+    },
+    {
+      "check": "w4 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "w4 parse trahe lucerna super hic",
+      "pass": true
+    },
+    {
+      "check": "w4 cast accepted trahe lucerna super hic",
+      "pass": true
+    },
+    {
+      "check": "w4 cast resolves trahe lucerna super hic",
+      "pass": true
+    },
+    {
+      "check": "w4 borrowed flame destroys an untargeted rope and lowers bridge",
+      "pass": true
+    },
+    {
+      "check": "w4 borrowed-fire route crosses bridge and walks around the real lamp",
+      "pass": true
+    },
+    {
+      "check": "w5 fixture owns isolated physics and wizard",
+      "pass": true
+    },
+    {
+      "check": "w5 parse trahe lapis arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "w5 cast accepted trahe lapis arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "w5 cast resolves trahe lapis arca ad hic",
+      "pass": true
+    },
+    {
+      "check": "w5 parse trahe ferrum sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w5 cast accepted trahe ferrum sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w5 cast resolves trahe ferrum sphaera ad hic",
+      "pass": true
+    },
+    {
+      "check": "w5 stone crate plus iron sphere presses scale without transformation",
+      "pass": true
+    },
+    {
+      "check": "w5 two original props and two casts complete the room via dry north aisle",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "check": "room 2 initially locked",
+      "pass": true
+    },
+    {
+      "check": "walk from entrance enters archive without scene restart",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe liber ad hic",
+      "pass": true
+    },
+    {
+      "check": "original book return objective in approved sample layout",
+      "pass": true
+    },
+    {
+      "check": "research opens with original language editor",
+      "pass": true
+    },
+    {
+      "check": "research returns to exploration",
+      "pass": true
+    },
+    {
+      "check": "physical south doorway exit l1",
+      "pass": true
+    },
+    {
+      "check": "archive exit returns to shared corridor",
+      "pass": true
+    },
+    {
+      "check": "walk across hall enters second room",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: leva ego",
+      "pass": true
+    },
+    {
+      "check": "original objectives completed l2",
+      "pass": true
+    },
+    {
+      "check": "north book door joins next public gallery",
+      "pass": true
+    },
+    {
+      "check": "north gallery ramp permits revisiting completed room",
+      "pass": true
+    },
+    {
+      "check": "north book door joins next public gallery",
+      "pass": true
+    },
+    {
+      "check": "walk along spine reaches third room",
+      "pass": true
+    },
+    {
+      "check": "cast accepted: trahe omnis liber ad hic",
+      "pass": true
+    },
+    {
+      "check": "original objectives completed l3",
+      "pass": true
+    },
+    {
+      "check": "physical south doorway exit l3",
+      "pass": true
+    },
+    {
+      "check": "one persistent player across first three rooms",
+      "pass": true
+    },
+    {
+      "check": "inactive archive retains solved book state",
+      "pass": true
+    },
+    {
+      "check": "returning to completed archive retains completion",
+      "pass": true
+    },
+    {
+      "check": "revisiting first room does not forget learned words",
+      "pass": true
+    },
+    {
+      "check": "versioned independent save written",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

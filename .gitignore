@@ -8,11 +8,13 @@
 *.tmp
 *.blend
 *.blend1
+# 可编辑的建模源文件入库；art/rooms 下的是导出产物
+!/art/*.blend
 *.bak
 dist/
 build/
 release/
-reports/
+/reports/
 saves/
 .runtime/
 .music-*/

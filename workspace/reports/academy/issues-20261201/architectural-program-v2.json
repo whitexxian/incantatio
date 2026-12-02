@@ -1,0 +1,1962 @@
+{
+  "schema": 2,
+  "status": "draft_program_unverified_not_approved",
+  "implemented": false,
+  "accepted_as_architecture": false,
+  "purpose": "可核对的四体量建筑程序及空间连接研究，不是完成平面，不是现有玩法整体拉伸目标",
+  "coordinates": {
+    "units": "metres",
+    "system": "Godot [X right,Y up,Z south]; plan polygons [X,Z]",
+    "datum": "主机房工作地坪 Y=0",
+    "camera": {
+      "elevation_degrees": 55,
+      "yaw_degrees": 0,
+      "note": "当前主干；-14°仅较早样板，不用作本轮默认验收镜头"
+    }
+  },
+  "authority": {
+    "architecture_source_of_truth": [
+      "真实建筑模型",
+      "物理碰撞",
+      "门/轮座/水槽/落点/梯段锚点"
+    ],
+    "events": "w号仅事件/档案ID，不强制对应独立房间或World2D",
+    "prohibited": [
+      "由32x13 ASCII推导正式墙/屋顶/建筑轮廓",
+      "从event_bounds自动生成矩形房",
+      "为避免跨事件施法而添加不可见规则边界",
+      "扩大施法距离/改重量或胜利条件来适配体量"
+    ]
+  },
+  "primary_masses": [
+    {
+      "id": "A_headworks",
+      "plan_polygon": [
+        [
+          36,
+          -46
+        ],
+        [
+          60,
+          -46
+        ],
+        [
+          60,
+          -30
+        ],
+        [
+          36,
+          -30
+        ]
+      ],
+      "bank_floor_m": 2.4,
+      "roof_eave_m": 7.2,
+      "roof_ridge_m": 9,
+      "events": [
+        "w1",
+        "w2"
+      ],
+      "program": "共用上水构筑：蓄水/巡检岸/出水喉道，事件跨结构开间，不各封一间房",
+      "structure": "池壁依地形承压；较窄砖券结构间共同托屋面，不以24m无支撑平板罩住水池"
+    },
+    {
+      "id": "B_machine_house_and_work_bay",
+      "plan_polygon": [
+        [
+          36,
+          -30
+        ],
+        [
+          62,
+          -30
+        ],
+        [
+          62,
+          -10
+        ],
+        [
+          36,
+          -10
+        ]
+      ],
+      "work_floor_m": 0,
+      "gallery_floor_m": 2.4,
+      "gallery_underside_m": 2.1,
+      "roof_eave_m": 6.6,
+      "roof_ridge_m": 9.2,
+      "events": [
+        "w3",
+        "w7",
+        "w6"
+      ],
+      "program": "主机房与西工作跨共屋面/承重节奏；w6在西跨下部；西跨低屋面可与主高屋面咬合，不另生成一个w3盒子；东侧留2m服务岸，工坊出路经北/东岸，不穿未上场boss台",
+      "structure": "暂拟6m结构开间、真实轴承墙、吊装梁和轮坑；支柱位置须避开原关键路线，未做结构/碰撞验证"
+    },
+    {
+      "id": "C_sluice_and_race_court",
+      "plan_polygon": [
+        [
+          62,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -4
+        ],
+        [
+          36,
+          -4
+        ],
+        [
+          36,
+          -10
+        ],
+        [
+          62,
+          -10
+        ]
+      ],
+      "operating_floor_m": 0,
+      "primary_tailwater_surface_m": -1.2,
+      "primary_tailwater_invert_m": -1.8,
+      "events": [
+        "w4",
+        "w5"
+      ],
+      "program": "L形开敞水闸院：东渠检修桥w4、主闸秤岛w5、南侧公共吊桥/尾水岸路；桥和秤不各占独立房",
+      "structure": "厚闸墩和局部设备雨棚；大部分为开敞水工院，不能把L形轮廓全铺成空大厅"
+    },
+    {
+      "id": "D_old_mill",
+      "plan_polygon": [
+        [
+          30,
+          2
+        ],
+        [
+          48,
+          2
+        ],
+        [
+          48,
+          12
+        ],
+        [
+          30,
+          12
+        ]
+      ],
+      "approach_floor_m": 0,
+      "operating_floor_m": -1.2,
+      "roof_eave_m": 3.4,
+      "roof_ridge_m": 5,
+      "events": [
+        "w0"
+      ],
+      "program": "早期旧磨坊及独立死水循环池；首见后回访；独立低体量形成年代层",
+      "structure": "旧厚墙/独立矮屋面；死水池无进水口，不串到已恢复的主尾水"
+    }
+  ],
+  "external_and_shared_walk_surfaces": [
+    {
+      "id": "academy_approach",
+      "polygon": [
+        [
+          18,
+          0
+        ],
+        [
+          26,
+          0
+        ],
+        [
+          26,
+          3
+        ],
+        [
+          18,
+          3
+        ]
+      ],
+      "floor_m": 0
+    },
+    {
+      "id": "forecourt",
+      "polygon": [
+        [
+          26,
+          -4
+        ],
+        [
+          60,
+          -4
+        ],
+        [
+          60,
+          2
+        ],
+        [
+          26,
+          2
+        ]
+      ],
+      "floor_m": 0
+    },
+    {
+      "id": "S1_upper_supply_walk",
+      "polygon": [
+        [
+          28.8,
+          -33.2
+        ],
+        [
+          31.2,
+          -33.2
+        ],
+        [
+          31.2,
+          -11.600000000000001
+        ],
+        [
+          28.8,
+          -11.600000000000001
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "A_entry_crosswalk",
+      "polygon": [
+        [
+          30,
+          -33.2
+        ],
+        [
+          36,
+          -33.2
+        ],
+        [
+          36,
+          -30.800000000000004
+        ],
+        [
+          30,
+          -30.800000000000004
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "B_upper_north",
+      "polygon": [
+        [
+          36,
+          -30
+        ],
+        [
+          62,
+          -30
+        ],
+        [
+          62,
+          -28
+        ],
+        [
+          36,
+          -28
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "B_upper_east",
+      "polygon": [
+        [
+          60,
+          -30
+        ],
+        [
+          62,
+          -30
+        ],
+        [
+          62,
+          -12
+        ],
+        [
+          60,
+          -12
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "B_upper_south",
+      "polygon": [
+        [
+          36,
+          -14
+        ],
+        [
+          62,
+          -14
+        ],
+        [
+          62,
+          -12
+        ],
+        [
+          36,
+          -12
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "B_upper_west_return",
+      "polygon": [
+        [
+          36,
+          -30
+        ],
+        [
+          38,
+          -30
+        ],
+        [
+          38,
+          -26
+        ],
+        [
+          36,
+          -26
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "S2_upper_landing",
+      "polygon": [
+        [
+          33,
+          -28
+        ],
+        [
+          38,
+          -28
+        ],
+        [
+          38,
+          -26
+        ],
+        [
+          33,
+          -26
+        ]
+      ],
+      "floor_m": 2.4
+    },
+    {
+      "id": "S2_lower_landing",
+      "polygon": [
+        [
+          33,
+          -19.4
+        ],
+        [
+          36,
+          -19.4
+        ],
+        [
+          36,
+          -17
+        ],
+        [
+          33,
+          -17
+        ]
+      ],
+      "floor_m": 0,
+      "enclosure": "三边实体围合，不能从这里沿西外墙直接走回小院绕过吊桥"
+    },
+    {
+      "id": "C_inner_bank",
+      "polygon": [
+        [
+          62,
+          -30
+        ],
+        [
+          77.75,
+          -30
+        ],
+        [
+          77.75,
+          -8.5
+        ],
+        [
+          62,
+          -8.5
+        ]
+      ],
+      "floor_m": 0,
+      "note": "需扣除w5实际池岛/机关碰撞；原事件锚点决定这些孔洞"
+    },
+    {
+      "id": "C_outer_blind_quay",
+      "polygon": [
+        [
+          80.75,
+          -30
+        ],
+        [
+          88,
+          -30
+        ],
+        [
+          88,
+          -6.800000000000001
+        ],
+        [
+          80.75,
+          -6.800000000000001
+        ]
+      ],
+      "floor_m": 0,
+      "enclosure": "z=-6.8处实体盲端，不能绕渠弯直接回小院，也不能从小院抵达w4终点"
+    },
+    {
+      "id": "C_north_tailrace_bank",
+      "polygon": [
+        [
+          36,
+          -10
+        ],
+        [
+          77.75,
+          -10
+        ],
+        [
+          77.75,
+          -8.5
+        ],
+        [
+          36,
+          -8.5
+        ]
+      ],
+      "floor_m": 0
+    },
+    {
+      "id": "C_south_tailrace_bank",
+      "polygon": [
+        [
+          36,
+          -5.5
+        ],
+        [
+          60,
+          -5.5
+        ],
+        [
+          60,
+          -4
+        ],
+        [
+          36,
+          -4
+        ]
+      ],
+      "floor_m": 0
+    },
+    {
+      "id": "cellar",
+      "polygon": [
+        [
+          36.5,
+          -28
+        ],
+        [
+          45.5,
+          -28
+        ],
+        [
+          45.5,
+          -12
+        ],
+        [
+          36.5,
+          -12
+        ]
+      ],
+      "floor_m": -2.4,
+      "ceiling_underside_m": -0.3,
+      "clear_height_m": 2.1,
+      "status": "unverified_drainage; not approved",
+      "note": "确实在B西跨正下方；西侧服务排水能否重力排出尚未证明，若地形不支持，不应为w6硬挖可玩地下室"
+    },
+    {
+      "id": "cellar_exit_tunnel",
+      "polygon": [
+        [
+          26,
+          -27.25
+        ],
+        [
+          36.5,
+          -27.25
+        ],
+        [
+          36.5,
+          -25.25
+        ],
+        [
+          26,
+          -25.25
+        ]
+      ],
+      "floor_m": -2.4,
+      "ceiling_underside_m": -0.3
+    },
+    {
+      "id": "cellar_west_return_tunnel",
+      "polygon": [
+        [
+          26,
+          -27.25
+        ],
+        [
+          28,
+          -27.25
+        ],
+        [
+          28,
+          -12.8
+        ],
+        [
+          26,
+          -12.8
+        ]
+      ],
+      "floor_m": -2.4,
+      "ceiling_underside_m": -0.3
+    },
+    {
+      "id": "B_ground_north_service_aisle",
+      "polygon": [
+        [
+          36,
+          -30
+        ],
+        [
+          62,
+          -30
+        ],
+        [
+          62,
+          -28.5
+        ],
+        [
+          36,
+          -28.5
+        ]
+      ],
+      "floor_m": 0,
+      "note": "位于boss台北侧，不能把路线画穿战斗区"
+    },
+    {
+      "id": "B_ground_east_service_aisle",
+      "polygon": [
+        [
+          60,
+          -30
+        ],
+        [
+          62,
+          -30
+        ],
+        [
+          62,
+          -10
+        ],
+        [
+          60,
+          -10
+        ]
+      ],
+      "floor_m": 0,
+      "note": "对应上层廊下净高2.1m，实际碰撞仍待实机"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "S1_entry_to_headworks",
+      "width_m": 2.4,
+      "path_xyz": [
+        [
+          30,
+          0,
+          -4
+        ],
+        [
+          30,
+          1.2,
+          -7.2
+        ],
+        [
+          30,
+          1.2,
+          -8.4
+        ],
+        [
+          30,
+          2.4,
+          -11.6
+        ],
+        [
+          30,
+          2.4,
+          -12.8
+        ]
+      ],
+      "riser_target_m": 0.15,
+      "tread_target_m": 0.4,
+      "landings_min_m": 1.2,
+      "structural_note": "独立真实梯段及平台，建筑碰撞由模型生成；不是跨层传送点"
+    },
+    {
+      "id": "S2_gallery_to_work_floor",
+      "width_m": 2,
+      "path_xyz": [
+        [
+          34,
+          2.4,
+          -27
+        ],
+        [
+          34,
+          1.2,
+          -23.8
+        ],
+        [
+          34,
+          1.2,
+          -22.6
+        ],
+        [
+          34,
+          0,
+          -19.4
+        ],
+        [
+          34,
+          0,
+          -18.2
+        ]
+      ],
+      "riser_target_m": 0.15,
+      "tread_target_m": 0.4,
+      "landings_min_m": 1.2,
+      "structural_note": "独立真实梯段及平台，建筑碰撞由模型生成；不是跨层传送点"
+    },
+    {
+      "id": "S3_work_floor_to_cellar",
+      "width_m": 2,
+      "path_xyz": [
+        [
+          44.25,
+          0,
+          -21.5
+        ],
+        [
+          44.25,
+          -1.2,
+          -18.3
+        ],
+        [
+          44.25,
+          -1.2,
+          -17.1
+        ],
+        [
+          44.25,
+          -2.4,
+          -13.9
+        ],
+        [
+          44.25,
+          -2.4,
+          -12.7
+        ]
+      ],
+      "riser_target_m": 0.15,
+      "tread_target_m": 0.4,
+      "landings_min_m": 1.2,
+      "structural_note": "独立真实梯段及平台，建筑碰撞由模型生成；不是跨层传送点"
+    },
+    {
+      "id": "S4_cellar_return_to_forecourt",
+      "width_m": 2.4,
+      "path_xyz": [
+        [
+          27,
+          -2.4,
+          -12.8
+        ],
+        [
+          27,
+          -1.2,
+          -9.6
+        ],
+        [
+          27,
+          -1.2,
+          -8.4
+        ],
+        [
+          27,
+          0,
+          -5.2
+        ],
+        [
+          27,
+          0,
+          -4
+        ]
+      ],
+      "riser_target_m": 0.15,
+      "tread_target_m": 0.4,
+      "landings_min_m": 1.2,
+      "structural_note": "独立真实梯段及平台，建筑碰撞由模型生成；不是跨层传送点"
+    },
+    {
+      "id": "S5_old_mill_entry",
+      "width_m": 2.4,
+      "path_xyz": [
+        [
+          32,
+          0,
+          2
+        ],
+        [
+          32,
+          -1.2,
+          5.2
+        ],
+        [
+          32,
+          -1.2,
+          6.4
+        ]
+      ],
+      "riser_target_m": 0.15,
+      "tread_target_m": 0.4,
+      "landings_min_m": 1.2,
+      "structural_note": "独立真实梯段及平台，建筑碰撞由模型生成；不是跨层传送点"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D_entry",
+      "xyz": [
+        18,
+        0,
+        1.5
+      ],
+      "width_m": 3,
+      "condition": "d3 completed",
+      "role": "保留学院毕业后开放条件"
+    },
+    {
+      "id": "D_A_in",
+      "xyz": [
+        36,
+        2.4,
+        -32
+      ],
+      "width_m": 1.8,
+      "condition": "after entrance access",
+      "role": "上水厅真实西门"
+    },
+    {
+      "id": "D_A_w1_to_w2",
+      "xyz": [
+        50,
+        2.4,
+        -37.25
+      ],
+      "width_m": 1.8,
+      "condition": "w1 completed",
+      "role": "公共池岸上的闸喉检修门，不为w1/w2各围一间屋"
+    },
+    {
+      "id": "D_A_out",
+      "xyz": [
+        58,
+        2.4,
+        -30
+      ],
+      "width_m": 1.8,
+      "condition": "w2 completed",
+      "role": "接主机房上层检修廊；保留后续工坊/桥区开放条件"
+    },
+    {
+      "id": "D_B_west_work",
+      "xyz": [
+        36,
+        0,
+        -18
+      ],
+      "width_m": 2,
+      "condition": "via S2 after w2",
+      "role": "梯脚实体门，面对维修装卸路线"
+    },
+    {
+      "id": "D_B_south",
+      "xyz": [
+        46,
+        0,
+        -10
+      ],
+      "width_m": 2,
+      "condition": "w3 mechanism passage remains original",
+      "role": "工作跨进入尾水北岸"
+    },
+    {
+      "id": "D_C_w5_access",
+      "xyz": [
+        65,
+        0,
+        -14
+      ],
+      "width_m": 1.8,
+      "condition": "w3 AND w4 completed",
+      "role": "沿北侧设备岸的真实安全门；同原进度输入"
+    },
+    {
+      "id": "D_B_east_service",
+      "xyz": [
+        62,
+        0,
+        -18
+      ],
+      "width_m": 1.8,
+      "condition": "w5 completed",
+      "role": "主闸后回到主机房工作层，未完成时有实体门，不能提前从B进入w5北区"
+    },
+    {
+      "id": "D_B_boss_deck",
+      "xyz": [
+        46.25,
+        0,
+        -22
+      ],
+      "width_m": 1.8,
+      "condition": "w5 completed",
+      "role": "轮机工作台安全门；上层可先见下层，但不能靠隐形事件边界阻止进入"
+    },
+    {
+      "id": "D_cellar_in",
+      "xyz": [
+        44.25,
+        0,
+        -21.5
+      ],
+      "width_m": 1.8,
+      "condition": "w3 AND w4 completed",
+      "role": "S3梯口，保留可选支路开放条件"
+    },
+    {
+      "id": "D_cellar_out",
+      "xyz": [
+        36.5,
+        -2.4,
+        -26.25
+      ],
+      "width_m": 1.8,
+      "condition": "behind original w6 mechanism gate",
+      "role": "同w6原两组输入控制的出口，不另造条件"
+    },
+    {
+      "id": "D_mill_in",
+      "xyz": [
+        32,
+        0,
+        2
+      ],
+      "width_m": 1.8,
+      "condition": "available after d3",
+      "role": "从小院经S5下到独立磨坊"
+    },
+    {
+      "id": "D_mill_below",
+      "xyz": [
+        44.75,
+        -1.2,
+        8.25
+      ],
+      "width_m": 1.8,
+      "condition": "original w0 dead-water/wheel/gate relation; fluens learned after w7",
+      "role": "末尾向下通道；本程序不承诺下一章可行走区域"
+    },
+    {
+      "id": "D_w3_postgate_to_north_aisle",
+      "xyz": [
+        40,
+        0,
+        -28
+      ],
+      "width_m": 1.8,
+      "condition": "位于原w3水轮控制门之后；不另加完成条件",
+      "role": "真实维修出口到北服务岸，不能靠穿boss台或无墙绕过w3原闸"
+    }
+  ],
+  "event_anchor_reference_frames": [
+    {
+      "id": "w1",
+      "mass": "A_headworks",
+      "origin_xyz": [
+        37,
+        2.4,
+        -44
+      ],
+      "x_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "z_axis_xyz": [
+        0,
+        0,
+        1
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "仅用于原关键物件等距刚体定位，不是房间/碰撞生成框"
+    },
+    {
+      "id": "w2",
+      "mass": "A_headworks",
+      "origin_xyz": [
+        43,
+        2.4,
+        -37
+      ],
+      "x_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "z_axis_xyz": [
+        0,
+        0,
+        1
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "与w1共一构筑；保留本支路冰坝—水轮—门的输入关系"
+    },
+    {
+      "id": "w3",
+      "mass": "B_machine_house_and_work_bay",
+      "origin_xyz": [
+        36.5,
+        0,
+        -12
+      ],
+      "x_axis_xyz": [
+        0,
+        0,
+        -1
+      ],
+      "z_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "原群组旋转90度，刚体等距，位于西工作跨；原闸挡关系必须由真实设备隔断兑现，不能从东侧无代价绕过"
+    },
+    {
+      "id": "w7",
+      "mass": "B_machine_house_and_work_bay",
+      "origin_xyz": [
+        44,
+        0,
+        -28.5
+      ],
+      "x_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "z_axis_xyz": [
+        0,
+        0,
+        1
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "与w3共主要空间；敌人参数/石球/停水破防保留，额外建筑面积不自动成为AI可活动地面"
+    },
+    {
+      "id": "w4",
+      "mass": "C_sluice_and_race_court",
+      "origin_xyz": [
+        71.5,
+        0,
+        -13.25
+      ],
+      "x_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "z_axis_xyz": [
+        0,
+        0,
+        1
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "东渠小检修桥，不与公共回程吊桥合并，保留两套原funis输入"
+    },
+    {
+      "id": "w5",
+      "mass": "C_sluice_and_race_court",
+      "origin_xyz": [
+        62,
+        0,
+        -21
+      ],
+      "x_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "z_axis_xyz": [
+        0,
+        0,
+        1
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "秤岛与主闸设备同院；保留60重量门槛、原书/箱/球与原门输入"
+    },
+    {
+      "id": "w6",
+      "mass": "B_machine_house_and_work_bay",
+      "origin_xyz": [
+        36.5,
+        -2.4,
+        -12
+      ],
+      "x_axis_xyz": [
+        0,
+        0,
+        -1
+      ],
+      "z_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "与w3在平面真正上下覆盖；若地下排水不成立，暂不实施本支路，不能先宣布地下建筑通过"
+    },
+    {
+      "id": "w0",
+      "mass": "D_old_mill",
+      "origin_xyz": [
+        31,
+        -1.2,
+        5
+      ],
+      "x_axis_xyz": [
+        1,
+        0,
+        0
+      ],
+      "z_axis_xyz": [
+        0,
+        0,
+        1
+      ],
+      "critical_reference_extent_m": [
+        16,
+        6.5
+      ],
+      "note": "独立无进水口的死水循环池；不能被主尾水自动激活，回访因果保留"
+    }
+  ],
+  "water_network": {
+    "surface_levels_are_not_floor_levels": true,
+    "main_trunk": [
+      [
+        48,
+        2.15,
+        -31
+      ],
+      [
+        48,
+        1.8,
+        -29.5
+      ],
+      [
+        56.25,
+        1.8,
+        -29.5
+      ],
+      [
+        56.25,
+        0,
+        -27.5
+      ],
+      [
+        60.5,
+        -1.2,
+        -26.5
+      ],
+      [
+        79.25,
+        -1.2,
+        -26.5
+      ],
+      [
+        79.25,
+        -1.2,
+        -7
+      ],
+      [
+        50,
+        -1.2,
+        -7
+      ],
+      [
+        34,
+        -1.35,
+        -7
+      ]
+    ],
+    "widths_m": {
+      "headrace": 1,
+      "east_tailrace": 2.5,
+      "south_collector": 3
+    },
+    "interfaces": [
+      {
+        "id": "header_wall_A_B",
+        "xyz": [
+          48,
+          1.8,
+          -30
+        ],
+        "type": "真实穿墙水槽口，有托座与检修净空"
+      },
+      {
+        "id": "boss_wheel_race",
+        "xyz": [
+          56.25,
+          0,
+          -27.5
+        ],
+        "type": "对齐w7原北水带与轮座；水接触关系仍由原实体规则决定"
+      },
+      {
+        "id": "B_C_tail_culvert",
+        "xyz": [
+          62,
+          -1.2,
+          -26.5
+        ],
+        "type": "主机房轮坑尾水穿厚墙到闸院，不能到墙边消失"
+      },
+      {
+        "id": "collector_elbow",
+        "xyz": [
+          79.25,
+          -1.2,
+          -7
+        ],
+        "type": "90度集水转折，水道侧壁/消能凹槽实际建模"
+      },
+      {
+        "id": "west_outfall",
+        "xyz": [
+          34,
+          -1.35,
+          -7
+        ],
+        "type": "向场地外低处排出；真实地形去向未验证"
+      }
+    ],
+    "local_circuits": [
+      {
+        "id": "w2_isolation_branch",
+        "header_xyz": [
+          48,
+          2.15,
+          -31
+        ],
+        "return_to_collector": true,
+        "note": "独立分支，不把冻结w2的新全局停水因果强加给w7",
+        "feed_path_xyz": [
+          [
+            48,
+            2.15,
+            -31
+          ],
+          [
+            45.75,
+            2,
+            -31
+          ],
+          [
+            45.75,
+            2,
+            -35.25
+          ]
+        ]
+      },
+      {
+        "id": "w3_repair_branch",
+        "header_xyz": [
+          48,
+          2.15,
+          -31
+        ],
+        "return_to_collector": true,
+        "note": "为原空轮座提供独立支路；管与支墩须避开原物件运动路线",
+        "feed_path_xyz": [
+          [
+            48,
+            2.15,
+            -31
+          ],
+          [
+            39,
+            1.8,
+            -31
+          ],
+          [
+            39,
+            0,
+            -15
+          ]
+        ]
+      },
+      {
+        "id": "w5_operating_basin",
+        "plan_polygon": [
+          [
+            66,
+            -20
+          ],
+          [
+            71,
+            -20
+          ],
+          [
+            71,
+            -15.5
+          ],
+          [
+            66,
+            -15.5
+          ]
+        ],
+        "floor_m": 0,
+        "water_surface_target_m": -0.15,
+        "note": "水面与冻结支撑是否可保持原解法未验证；不能仅用渲染面改高程。原G仍由60重量输入控制，不新增水压/水位胜利条件"
+      },
+      {
+        "id": "w0_dead_closed_loop",
+        "plan_polygon": [
+          [
+            33.5,
+            6.5
+          ],
+          [
+            34.5,
+            6.5
+          ],
+          [
+            34.5,
+            10
+          ],
+          [
+            33.5,
+            10
+          ]
+        ],
+        "operating_floor_m": -1.2,
+        "connected_to_main_inlet": false,
+        "note": "废旧封闭循环池，无进水口；fluens按原语义激活，主尾水不进入"
+      }
+    ],
+    "hydraulic_status": "平面路径与单调高程意向可校验，流体/冻结支撑/真实实体接触均未验证；不是新增水力模拟",
+    "semantic_guardrail": "共用供水集箱可有真实可隔离支路；不得把原局部机关改成未经授权的全库串联水压系统。所有可见可交互水体必须服从原Magic，不能用不可施法蓝色装饰水掩盖事件边界"
+  },
+  "bridges": [
+    {
+      "id": "public_return_drawbridge",
+      "deck_plan": [
+        [
+          48,
+          -8.5
+        ],
+        [
+          52,
+          -8.5
+        ],
+        [
+          52,
+          -5.5
+        ],
+        [
+          48,
+          -5.5
+        ]
+      ],
+      "deck_floor_m": 0.04,
+      "pivot_xyz": [
+        50,
+        0.04,
+        -5.5
+      ],
+      "rope_xyz": [
+        50,
+        1.025,
+        -11.3
+      ],
+      "input": "原公共hall funis被毁 → bridge_down；不与w4 funis合并",
+      "before_route": "小院至北岸必须绕S1/A/B/S2",
+      "after_route": "主机房南门/闸院北岸 → 此桥 → 小院/旧磨坊",
+      "range_check": "从南岸可站点z=-5.35到rope平面距离5.95m，大于420px/80=5.25m；原较短hall范围也不能提前烧绳"
+    },
+    {
+      "id": "w4_east_inspection_bridge",
+      "deck_plan": [
+        [
+          78,
+          -10.75
+        ],
+        [
+          80.5,
+          -10.75
+        ],
+        [
+          80.5,
+          -9.25
+        ],
+        [
+          78,
+          -9.25
+        ]
+      ],
+      "deck_floor_m": 0,
+      "rope_xyz": [
+        81.25,
+        1.025,
+        -10
+      ],
+      "input": "原w4 funis与落桥关系，cast_range=420px不变",
+      "goal_xyz": [
+        85.25,
+        0,
+        -10
+      ],
+      "note": "东外岸是维修盲端，不能从小院绕过渠弯走到goal"
+    }
+  ],
+  "routes": [
+    {
+      "id": "initial",
+      "points_xyz": [
+        [
+          18,
+          0,
+          1.5
+        ],
+        [
+          27,
+          0,
+          1.5
+        ],
+        [
+          30,
+          0,
+          -4
+        ]
+      ],
+      "then": "S1"
+    },
+    {
+      "id": "headworks_approach",
+      "points_xyz": [
+        [
+          30,
+          2.4,
+          -12.8
+        ],
+        [
+          30,
+          2.4,
+          -32
+        ],
+        [
+          36,
+          2.4,
+          -32
+        ],
+        [
+          40.25,
+          2.4,
+          -40.25
+        ]
+      ],
+      "then": "w1 original anchors → D_A_w1_to_w2 → w2 original anchors"
+    },
+    {
+      "id": "overlook_before_workfloor",
+      "points_xyz": [
+        [
+          58,
+          2.4,
+          -30
+        ],
+        [
+          58,
+          2.4,
+          -29
+        ],
+        [
+          37,
+          2.4,
+          -29
+        ],
+        [
+          37,
+          2.4,
+          -27
+        ],
+        [
+          34,
+          2.4,
+          -27
+        ]
+      ],
+      "then": "S2；沿真实高廊先见主机房，不进入boss工作层"
+    },
+    {
+      "id": "work_bay_entry",
+      "points_xyz": [
+        [
+          34,
+          0,
+          -18.2
+        ],
+        [
+          36,
+          0,
+          -18
+        ],
+        [
+          41.75,
+          0,
+          -19.25
+        ]
+      ],
+      "then": "w3 original gate/goal → actual service aisle"
+    },
+    {
+      "id": "working_bank_to_w4",
+      "points_xyz": [
+        [
+          39.75,
+          0,
+          -25.75
+        ],
+        [
+          40,
+          0,
+          -29.1
+        ],
+        [
+          61,
+          0,
+          -29.1
+        ],
+        [
+          61,
+          0,
+          -12
+        ],
+        [
+          46,
+          0,
+          -11
+        ],
+        [
+          46,
+          0,
+          -10
+        ],
+        [
+          50,
+          0,
+          -9.25
+        ],
+        [
+          63,
+          0,
+          -9.25
+        ],
+        [
+          74.75,
+          0,
+          -9.5
+        ]
+      ],
+      "then": "w4 2.5m inspection bridge → goal [85.25,0,-10] → return same bridge"
+    },
+    {
+      "id": "w5_after_two_branches",
+      "points_xyz": [
+        [
+          74.75,
+          0,
+          -9.5
+        ],
+        [
+          65,
+          0,
+          -9.25
+        ],
+        [
+          65,
+          0,
+          -14
+        ],
+        [
+          64.75,
+          0,
+          -17.25
+        ]
+      ],
+      "then": "w5 original weight/gate/goal"
+    },
+    {
+      "id": "boss_after_sluice",
+      "points_xyz": [
+        [
+          76.25,
+          0,
+          -17.75
+        ],
+        [
+          64,
+          0,
+          -18
+        ],
+        [
+          62,
+          0,
+          -18
+        ],
+        [
+          54,
+          0,
+          -18
+        ],
+        [
+          46.25,
+          0,
+          -22
+        ]
+      ],
+      "then": "w7 original arena; real D_B_boss_deck"
+    },
+    {
+      "id": "short_return",
+      "points_xyz": [
+        [
+          46.25,
+          0,
+          -22
+        ],
+        [
+          46,
+          0,
+          -18
+        ],
+        [
+          46,
+          0,
+          -10
+        ],
+        [
+          50,
+          0,
+          -9.25
+        ],
+        [
+          50,
+          0,
+          -4
+        ],
+        [
+          32,
+          0,
+          2
+        ]
+      ],
+      "then": "public_return_drawbridge must be down; S5 → old mill; no teleport"
+    },
+    {
+      "id": "optional_cellar",
+      "points_xyz": [
+        [
+          44.25,
+          0,
+          -21.5
+        ]
+      ],
+      "then": "S3 → w6 original anchors → D_cellar_out → cellar_exit_tunnel/west_return_tunnel → S4"
+    },
+    {
+      "id": "cellar_tunnel_return",
+      "points_xyz": [
+        [
+          36.5,
+          -2.4,
+          -26.25
+        ],
+        [
+          27,
+          -2.4,
+          -26.25
+        ],
+        [
+          27,
+          -2.4,
+          -12.8
+        ]
+      ],
+      "then": "S4；不从尾水下方以不足净高穿越"
+    },
+    {
+      "id": "mill_revisit",
+      "points_xyz": [
+        [
+          32,
+          0,
+          2
+        ]
+      ],
+      "then": "S5 → [32,-1.2,6.4] → [32,-1.2,6.0] → [36,-1.2,6.0]（从死水池北岸绕行，不踏水） → original w0 anchors → fluens/wheel/gate → D_mill_below"
+    }
+  ],
+  "first_real_time_sample": {
+    "scope": [
+      "B完整共享屋面/西工作跨/主机房工作台",
+      "B上层廊与S2真实可走梯",
+      "C南侧尾水北岸/原4×3m公共吊桥/小院一侧"
+    ],
+    "events": [
+      "w3",
+      "w7"
+    ],
+    "other_events": "不强行迁完w0-w6；只保留实际可达的样段边界与远景，未做处不得伪装成可玩",
+    "must_prove": [
+      "建筑模型和锚点生成碰撞，ASCII不是正式墙源",
+      "同一连续规则空间中的物件可见/可选/施法范围一致",
+      "上层廊2.1m净高，完整楼梯实际走通",
+      "w3原输入解法、w7原停水破防与距离成立",
+      "公共桥放下缩短真实回路",
+      "55°/0°完整建筑与局部切墙都成立",
+      "实玩55°/0°、10.5–11.8跟随保持角色尺度，不用整厅fit",
+      "w3工坊/检修廊/服务岸未参战时无屏外boss攻击；实际入场激活仍保留原命中规则"
+    ],
+    "acceptance": "not_run_not_approved"
+  },
+  "unresolved_blockers": [
+    "本JSON只验证纸面程序，未有实际建筑碰撞/门洞/楼梯Godot证据",
+    "关键参考框的建筑包容不是自动允许区域，完整原墙/机关需逐个转为建筑锚点",
+    "合并连续规则世界后omnis/hic、目标范围、物件跨区与代价仍需原Magic回归，不用不可见事件边界修补",
+    "水面/渠底/冻结站立高度与模型支撑尚未验证，尤其w1与w5",
+    "地下w6干排水与场地西侧地形必须先证实；否则不实施地下分支",
+    "屋面承重、支柱与检修通道尚未完成三维结构/镜头评审",
+    "上述路线仅做粗几何核对，真实承重墙、门净宽、梯段碰撞、动态冻结/施法与遭遇激活尚未运行；严禁把纸面算术改标为通过"
+  ],
+  "program_checks": {
+    "method": "exact JSON coordinate arithmetic; no physics/render acceptance",
+    "stairs": [
+      {
+        "check": "S1_entry_to_headworks",
+        "net_height_m": 2.4,
+        "total_abs_rise_m": 2.4,
+        "plan_run_m": 8.8,
+        "max_flight_rise_to_run": 0.375,
+        "width_m": 2.4,
+        "status": "paper_geometry_only"
+      },
+      {
+        "check": "S2_gallery_to_work_floor",
+        "net_height_m": -2.4,
+        "total_abs_rise_m": 2.4,
+        "plan_run_m": 8.8,
+        "max_flight_rise_to_run": 0.375,
+        "width_m": 2,
+        "status": "paper_geometry_only"
+      },
+      {
+        "check": "S3_work_floor_to_cellar",
+        "net_height_m": -2.4,
+        "total_abs_rise_m": 2.4,
+        "plan_run_m": 8.8,
+        "max_flight_rise_to_run": 0.375,
+        "width_m": 2,
+        "status": "paper_geometry_only"
+      },
+      {
+        "check": "S4_cellar_return_to_forecourt",
+        "net_height_m": 2.4,
+        "total_abs_rise_m": 2.4,
+        "plan_run_m": 8.8,
+        "max_flight_rise_to_run": 0.375,
+        "width_m": 2.4,
+        "status": "paper_geometry_only"
+      },
+      {
+        "check": "S5_old_mill_entry",
+        "net_height_m": -1.2,
+        "total_abs_rise_m": 1.2,
+        "plan_run_m": 4.4,
+        "max_flight_rise_to_run": 0.375,
+        "width_m": 2.4,
+        "status": "paper_geometry_only"
+      }
+    ],
+    "cellar_plan_is_inside_B": true,
+    "cellar_clear_height_m": 2.1,
+    "gallery_clear_height_m": 2.1,
+    "main_trunk_nonincreasing_surface_level": true,
+    "main_trunk_total_drop_m": 3.5,
+    "legacy_reference_frames_are_rigid_isometries": true,
+    "public_and_w4_bridges_remain_distinct": true,
+    "route_collision_and_magic_checks": "NOT RUN",
+    "ground_service_route_avoids_boss_plan_rectangle": true,
+    "exact_boss_entry_initial_separation_m": 10,
+    "endpoint_connections": [
+      {
+        "connection": "S1 top → raised supply walk → A west door",
+        "end_xyz": [
+          30,
+          2.4,
+          -12.8
+        ],
+        "entry_xyz": [
+          36,
+          2.4,
+          -32
+        ],
+        "floor_delta_m": 0,
+        "status": "paper endpoint match"
+      },
+      {
+        "connection": "A exit → B upper north gallery → S2 top",
+        "end_xyz": [
+          58,
+          2.4,
+          -30
+        ],
+        "entry_xyz": [
+          34,
+          2.4,
+          -27
+        ],
+        "floor_delta_m": 0,
+        "status": "paper endpoint match"
+      },
+      {
+        "connection": "S2 lower landing → B west work door",
+        "end_xyz": [
+          34,
+          0,
+          -18.2
+        ],
+        "entry_xyz": [
+          36,
+          0,
+          -18
+        ],
+        "floor_delta_m": 0,
+        "status": "paper endpoint match"
+      },
+      {
+        "connection": "B south door → C north tailrace bank",
+        "end_xyz": [
+          46,
+          0,
+          -10
+        ],
+        "entry_xyz": [
+          50,
+          0,
+          -9.25
+        ],
+        "floor_delta_m": 0,
+        "status": "paper endpoint match"
+      },
+      {
+        "connection": "C north bank → public bridge → south bank/forecourt",
+        "end_xyz": [
+          50,
+          0,
+          -9.25
+        ],
+        "entry_xyz": [
+          50,
+          0,
+          -4
+        ],
+        "dynamic_deck_difference_m": 0.04,
+        "water_crossing_m": 3,
+        "bridge_span_m": 3,
+        "status": "paper span exact; actual 4cm step/physics not tested"
+      },
+      {
+        "connection": "w4 local bridge → outer quay goal",
+        "end_xyz": [
+          78,
+          0,
+          -10
+        ],
+        "entry_xyz": [
+          85.25,
+          0,
+          -10
+        ],
+        "floor_delta_m": 0,
+        "water_crossing_m": 2.5,
+        "bridge_span_m": 2.5,
+        "status": "paper span exact; collision not tested"
+      },
+      {
+        "connection": "S3 bottom → real cellar under B",
+        "end_xyz": [
+          44.25,
+          -2.4,
+          -12.7
+        ],
+        "cellar_bounds_xz": [
+          36.5,
+          -28,
+          9,
+          16
+        ],
+        "status": "paper point containment"
+      },
+      {
+        "connection": "cellar postgate west exit → tunnel → S4 bottom",
+        "end_xyz": [
+          36.5,
+          -2.4,
+          -26.25
+        ],
+        "entry_xyz": [
+          27,
+          -2.4,
+          -12.8
+        ],
+        "floor_delta_m": 0,
+        "status": "paper horizontal connection; dry drainage not proved"
+      },
+      {
+        "connection": "S4 top → forecourt",
+        "end_xyz": [
+          27,
+          0,
+          -4
+        ],
+        "floor_delta_m": 0,
+        "status": "paper endpoint match"
+      },
+      {
+        "connection": "forecourt → S5 → old mill",
+        "entry_xyz": [
+          32,
+          0,
+          2
+        ],
+        "end_xyz": [
+          32,
+          -1.2,
+          6.4
+        ],
+        "floor_delta_m": -1.2,
+        "status": "paper stair height match; route detours north of dead pool"
+      }
+    ]
+  },
+  "camera_policy": {
+    "elevation_degrees": 55,
+    "yaw_degrees": 0,
+    "gameplay_projection": "orthographic",
+    "gameplay_size_range_m": [
+      10.5,
+      11.8
+    ],
+    "follow": "按玩家跟随并设建筑约束；不随整厅宽度继续拉远",
+    "prohibited": "用room.width*.87或类似整厅fit迫使角色变小",
+    "diagnostic_only": "全景/屋面体量取景，不能替代实玩相机验收"
+  },
+  "encounter_policy": {
+    "event": "w7",
+    "shared_rule_space": true,
+    "precondition": "w5原进度门禁已满足，真实设备门允许到达战斗工作台",
+    "activation_anchor_xyz": [
+      46.25,
+      0,
+      -24.75
+    ],
+    "original_boss_anchor_xyz": [
+      56.25,
+      0,
+      -24.75
+    ],
+    "original_initial_planar_separation_m": 10,
+    "not_active_in": [
+      "工坊w3",
+      "上层检修廊的首次观察",
+      "北/东服务岸的路过"
+    ],
+    "must_preserve": [
+      "原Magic/材质/命中与停水破防规则",
+      "原敌人参数、投射节奏、可用石球和掩体"
+    ],
+    "activation_note": "以真实入口/工作台遭遇区适配事件激活，不能让未上场傀儡从屏外攻击工坊；主动对该遭遇施咒/命中的激活语境必须另测，不能改Magic命中或增加不可见免疫来补洞",
+    "status": "not_implemented_not_verified"
+  }
+}

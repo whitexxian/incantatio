@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "check": "fresh process retains first course completion",
+      "pass": true
+    },
+    {
+      "check": "fresh process retains learned vocabulary",
+      "pass": true
+    },
+    {
+      "check": "fresh process retains four-slot equipment",
+      "pass": true
+    },
+    {
+      "check": "fresh process retains holstered wand",
+      "pass": true
+    },
+    {
+      "check": "fresh process restores returned book position",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

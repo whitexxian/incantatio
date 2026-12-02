@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "check": "development snapshot restores all prologue controllers and progress consistently",
+      "pass": true
+    },
+    {
+      "check": "development snapshot restores the truly returned book",
+      "pass": true
+    },
+    {
+      "check": "development snapshot retains the burnt rope rather than an unsolved room",
+      "pass": true
+    },
+    {
+      "check": "development snapshot retains open puzzle gate",
+      "pass": true
+    },
+    {
+      "check": "development snapshot opens the actual north exit",
+      "pass": true
+    },
+    {
+      "check": "development snapshot keeps learned prologue words",
+      "pass": true
+    },
+    {
+      "check": "development baseline test never writes player or normal development saves",
+      "pass": true
+    }
+  ],
+  "failures": 0
+}

@@ -1,0 +1,28 @@
+{
+  "font_paths": [
+    "res://assets/fonts/NotoSansCJKsc-Regular.otf",
+    "res://assets/fonts/NotoSerifCJKsc-Regular.otf"
+  ],
+  "font_ui_has_chinese": true,
+  "note": "Hidden Forward+ forced draw + GPU image readback. These costs are NOT visible-window FPS, and include readback synchronization.",
+  "resolution": "1280x720",
+  "rooms": [
+    {
+      "draw_calls": 1297.0,
+      "forced_draw_readback_median_ms": 15.862,
+      "forced_draw_readback_p95_ms": 16.269,
+      "primitives": 540122.0,
+      "room": "w1",
+      "visible_tree_lights_including_offscreen": 78
+    },
+    {
+      "draw_calls": 1221.0,
+      "forced_draw_readback_median_ms": 16.756,
+      "forced_draw_readback_p95_ms": 17.28,
+      "primitives": 845548.0,
+      "room": "w7",
+      "visible_tree_lights_including_offscreen": 100
+    }
+  ],
+  "samples": 24
+}

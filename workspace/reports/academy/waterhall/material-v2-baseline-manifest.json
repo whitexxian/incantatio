@@ -1,0 +1,4742 @@
+{
+  "schema": 1,
+  "revision": "v2",
+  "status": "architectural sample, not accepted; gameplay integration by root",
+  "coordinates": "Godot local [x,y,z] metres = global - [36,0,-30]",
+  "source": "art/waterhall_build.py",
+  "source_of_truth": "authored architecture/anchors/collisions; never ASCII",
+  "surfaces": [
+    {
+      "id": "main_work_floor_0",
+      "rect": [
+        0,
+        0,
+        26,
+        2.5
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_1",
+      "rect": [
+        0,
+        4.0,
+        26,
+        10.5
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_2",
+      "rect": [
+        0,
+        15.5,
+        26,
+        4.5
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_3",
+      "rect": [
+        0,
+        14.5,
+        1,
+        1.0
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_4",
+      "rect": [
+        6.5,
+        14.5,
+        19.5,
+        1.0
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_5",
+      "rect": [
+        0,
+        3.0,
+        19.7,
+        1.0
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_6",
+      "rect": [
+        20.8,
+        3.0,
+        5.199999999999999,
+        1.0
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_7",
+      "rect": [
+        0,
+        2.5,
+        9.5,
+        0.5
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_8",
+      "rect": [
+        22.5,
+        2.5,
+        3.5,
+        0.5
+      ],
+      "height": 0,
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "upper_North_0",
+      "rect": [
+        0,
+        0,
+        26,
+        2
+      ],
+      "height": 2.4,
+      "group": "Gallery_North"
+    },
+    {
+      "id": "upper_East_0",
+      "rect": [
+        24,
+        2,
+        2,
+        14
+      ],
+      "height": 2.4,
+      "group": "Gallery_East"
+    },
+    {
+      "id": "upper_South_0",
+      "rect": [
+        0,
+        16,
+        26,
+        2
+      ],
+      "height": 2.4,
+      "group": "Gallery_South"
+    },
+    {
+      "id": "west_upper_door_corner_0",
+      "rect": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "height": 2.4,
+      "group": "Gallery_WestDoorCorner"
+    },
+    {
+      "id": "wheel_socket_bearing",
+      "rect": [
+        20,
+        3,
+        0.5,
+        0.5
+      ],
+      "height": 0,
+      "group": "WheelSocketBearing"
+    },
+    {
+      "id": "S2_middle_landing_0",
+      "rect": [
+        -3,
+        6.2,
+        2,
+        1.2
+      ],
+      "height": 1.2,
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_lower_landing_0",
+      "rect": [
+        -3,
+        10.6,
+        3,
+        2.4
+      ],
+      "height": 0,
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_upper_landing_0",
+      "rect": [
+        -3,
+        2,
+        3.5,
+        1
+      ],
+      "height": 2.4,
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_upper_door_apron_0",
+      "rect": [
+        -1,
+        3,
+        1.5,
+        1
+      ],
+      "height": 2.4,
+      "group": "Stair_S2"
+    },
+    {
+      "id": "north_tailrace_bank_0",
+      "rect": [
+        0,
+        20,
+        26,
+        1.5
+      ],
+      "height": 0,
+      "group": "Floor_NorthTailraceBank"
+    },
+    {
+      "id": "south_bank_0",
+      "rect": [
+        0,
+        24.5,
+        26,
+        1.5
+      ],
+      "height": 0,
+      "group": "Floor_SouthBankAndCourt"
+    },
+    {
+      "id": "forecourt_sample_0",
+      "rect": [
+        0,
+        26,
+        26,
+        6
+      ],
+      "height": 0,
+      "group": "Floor_SouthBankAndCourt"
+    },
+    {
+      "id": "public_bridge",
+      "rect": [
+        12,
+        21.5,
+        4,
+        3
+      ],
+      "height": 0.04,
+      "group": "BridgeDeck",
+      "conditional": "bridge_down"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "S2",
+      "path_xyz": [
+        [
+          -2,
+          2.4,
+          3
+        ],
+        [
+          -2,
+          1.2,
+          6.2
+        ],
+        [
+          -2,
+          1.2,
+          7.4
+        ],
+        [
+          -2,
+          0,
+          10.6
+        ],
+        [
+          -2,
+          0,
+          11.8
+        ]
+      ],
+      "width": 2.0,
+      "risers": 16,
+      "riser_m": 0.15,
+      "tread_m": 0.4,
+      "group": "Stair_S2",
+      "physics_hint": "Use path as continuous walk support; mesh retains real steps, do not treat all stair AABBs as infinite 2D walls"
+    }
+  ],
+  "colliders": [
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        13.0,
+        -0.15,
+        1.25
+      ],
+      "size": [
+        26,
+        0.3,
+        2.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        13.0,
+        -0.15,
+        9.25
+      ],
+      "size": [
+        26,
+        0.3,
+        10.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        13.0,
+        -0.15,
+        17.75
+      ],
+      "size": [
+        26,
+        0.3,
+        4.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        0.5,
+        -0.15,
+        15.0
+      ],
+      "size": [
+        1,
+        0.3,
+        1.0
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        16.25,
+        -0.15,
+        15.0
+      ],
+      "size": [
+        19.5,
+        0.3,
+        1.0
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        9.85,
+        -0.15,
+        3.5
+      ],
+      "size": [
+        19.7,
+        0.3,
+        1.0
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        23.4,
+        -0.15,
+        3.5
+      ],
+      "size": [
+        5.199999999999999,
+        0.3,
+        1.0
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        4.75,
+        -0.15,
+        2.75
+      ],
+      "size": [
+        9.5,
+        0.3,
+        0.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "main_work_floor_support_slab",
+      "center": [
+        24.25,
+        -0.15,
+        2.75
+      ],
+      "size": [
+        3.5,
+        0.3,
+        0.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_Ground"
+    },
+    {
+      "id": "boss_race_bed",
+      "center": [
+        16.0,
+        -1.1300000000000001,
+        2.75
+      ],
+      "size": [
+        13,
+        0.16,
+        0.5
+      ],
+      "kind": "channel_bed",
+      "group": "WetStructure_boss_race"
+    },
+    {
+      "id": "boss_race_cheek",
+      "center": [
+        9.42,
+        -0.525,
+        2.75
+      ],
+      "size": [
+        0.16,
+        1.05,
+        0.5
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_boss_race"
+    },
+    {
+      "id": "boss_race_cheek",
+      "center": [
+        22.58,
+        -0.525,
+        2.75
+      ],
+      "size": [
+        0.16,
+        1.05,
+        0.5
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_boss_race"
+    },
+    {
+      "id": "race_front_open_to_wheel",
+      "center": [
+        14.6,
+        -0.525,
+        3.06
+      ],
+      "size": [
+        10.2,
+        1.05,
+        0.12
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_boss_race"
+    },
+    {
+      "id": "race_front_open_to_wheel",
+      "center": [
+        21.65,
+        -0.525,
+        3.06
+      ],
+      "size": [
+        1.6999999999999993,
+        1.05,
+        0.12
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_boss_race"
+    },
+    {
+      "id": "race_back",
+      "center": [
+        16.0,
+        -0.525,
+        2.44
+      ],
+      "size": [
+        13,
+        1.05,
+        0.12
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_boss_race"
+    },
+    {
+      "id": "wheel_pit_bed",
+      "center": [
+        20.25,
+        -1.53,
+        3.5
+      ],
+      "size": [
+        1.1,
+        0.16,
+        1.0
+      ],
+      "kind": "channel_bed",
+      "group": "WetStructure_wheel_pit"
+    },
+    {
+      "id": "wheel_pit_cheek",
+      "center": [
+        19.62,
+        -0.725,
+        3.5
+      ],
+      "size": [
+        0.16,
+        1.45,
+        1.0
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_wheel_pit"
+    },
+    {
+      "id": "wheel_pit_cheek",
+      "center": [
+        20.88,
+        -0.725,
+        3.5
+      ],
+      "size": [
+        0.16,
+        1.45,
+        1.0
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_wheel_pit"
+    },
+    {
+      "id": "repair_flume_bed",
+      "center": [
+        3.75,
+        -0.98,
+        15.0
+      ],
+      "size": [
+        5.5,
+        0.16,
+        1.0
+      ],
+      "kind": "channel_bed",
+      "group": "WetStructure_repair_flume"
+    },
+    {
+      "id": "repair_flume_cheek",
+      "center": [
+        0.92,
+        -0.45,
+        15.0
+      ],
+      "size": [
+        0.16,
+        0.9,
+        1.0
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_repair_flume"
+    },
+    {
+      "id": "repair_flume_cheek",
+      "center": [
+        6.58,
+        -0.45,
+        15.0
+      ],
+      "size": [
+        0.16,
+        0.9,
+        1.0
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_repair_flume"
+    },
+    {
+      "id": "repair_flume_end",
+      "center": [
+        3.75,
+        -0.45,
+        14.44
+      ],
+      "size": [
+        5.5,
+        0.9,
+        0.12
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_repair_flume"
+    },
+    {
+      "id": "repair_flume_end",
+      "center": [
+        3.75,
+        -0.45,
+        15.56
+      ],
+      "size": [
+        5.5,
+        0.9,
+        0.12
+      ],
+      "kind": "channel_wall",
+      "group": "WetStructure_repair_flume"
+    },
+    {
+      "id": "NorthWindow00_left",
+      "center": [
+        1.225,
+        2.5,
+        -0.25
+      ],
+      "size": [
+        2.45,
+        5.0,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay00"
+    },
+    {
+      "id": "NorthWindow00_right",
+      "center": [
+        5.775,
+        2.5,
+        -0.25
+      ],
+      "size": [
+        2.45,
+        5.0,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay00"
+    },
+    {
+      "id": "NorthWindow00_below",
+      "center": [
+        3.5,
+        1.475,
+        -0.25
+      ],
+      "size": [
+        2.0999999999999996,
+        2.95,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay00"
+    },
+    {
+      "id": "NorthWindow00_above",
+      "center": [
+        3.5,
+        4.925,
+        -0.25
+      ],
+      "size": [
+        2.0999999999999996,
+        0.15000000000000036,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay00"
+    },
+    {
+      "id": "North_plinth",
+      "center": [
+        3.5,
+        0.11,
+        -0.25
+      ],
+      "size": [
+        7,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay00"
+    },
+    {
+      "id": "SouthWindow00_left",
+      "center": [
+        1.225,
+        2.5,
+        20.0
+      ],
+      "size": [
+        2.45,
+        5.0,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay00"
+    },
+    {
+      "id": "SouthWindow00_right",
+      "center": [
+        5.775,
+        2.5,
+        20.0
+      ],
+      "size": [
+        2.45,
+        5.0,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay00"
+    },
+    {
+      "id": "SouthWindow00_below",
+      "center": [
+        3.5,
+        1.475,
+        20.0
+      ],
+      "size": [
+        2.0999999999999996,
+        2.95,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay00"
+    },
+    {
+      "id": "SouthWindow00_above",
+      "center": [
+        3.5,
+        4.925,
+        20.0
+      ],
+      "size": [
+        2.0999999999999996,
+        0.15000000000000036,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay00"
+    },
+    {
+      "id": "South_plinth",
+      "center": [
+        3.5,
+        0.11,
+        20.0
+      ],
+      "size": [
+        7,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay00"
+    },
+    {
+      "id": "NorthWindow01_left",
+      "center": [
+        7.975,
+        3.3,
+        -0.25
+      ],
+      "size": [
+        1.9499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay01"
+    },
+    {
+      "id": "NorthWindow01_right",
+      "center": [
+        12.025,
+        3.3,
+        -0.25
+      ],
+      "size": [
+        1.9499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay01"
+    },
+    {
+      "id": "NorthWindow01_below",
+      "center": [
+        10.0,
+        1.65,
+        -0.25
+      ],
+      "size": [
+        2.1000000000000014,
+        3.3,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay01"
+    },
+    {
+      "id": "NorthWindow01_above",
+      "center": [
+        10.0,
+        6.15,
+        -0.25
+      ],
+      "size": [
+        2.1000000000000014,
+        0.8999999999999995,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay01"
+    },
+    {
+      "id": "North_plinth",
+      "center": [
+        10.0,
+        0.11,
+        -0.25
+      ],
+      "size": [
+        6,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay01"
+    },
+    {
+      "id": "SouthEntry_left",
+      "center": [
+        8.0,
+        3.3,
+        20.0
+      ],
+      "size": [
+        2.0,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay01"
+    },
+    {
+      "id": "SouthEntry_right",
+      "center": [
+        12.0,
+        3.3,
+        20.0
+      ],
+      "size": [
+        2.0,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay01"
+    },
+    {
+      "id": "SouthEntry_above",
+      "center": [
+        10.0,
+        4.85,
+        20.0
+      ],
+      "size": [
+        2.0,
+        3.4999999999999996,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay01"
+    },
+    {
+      "id": "South_plinth_left",
+      "center": [
+        8.0,
+        0.11,
+        20.0
+      ],
+      "size": [
+        2,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay01"
+    },
+    {
+      "id": "South_plinth_right",
+      "center": [
+        12.0,
+        0.11,
+        20.0
+      ],
+      "size": [
+        2,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay01"
+    },
+    {
+      "id": "NorthWindow02_left",
+      "center": [
+        13.975,
+        3.3,
+        -0.25
+      ],
+      "size": [
+        1.9499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay02"
+    },
+    {
+      "id": "NorthWindow02_right",
+      "center": [
+        18.025,
+        3.3,
+        -0.25
+      ],
+      "size": [
+        1.9499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay02"
+    },
+    {
+      "id": "NorthWindow02_below",
+      "center": [
+        16.0,
+        1.65,
+        -0.25
+      ],
+      "size": [
+        2.1000000000000014,
+        3.3,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay02"
+    },
+    {
+      "id": "NorthWindow02_above",
+      "center": [
+        16.0,
+        6.15,
+        -0.25
+      ],
+      "size": [
+        2.1000000000000014,
+        0.8999999999999995,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay02"
+    },
+    {
+      "id": "North_plinth",
+      "center": [
+        16.0,
+        0.11,
+        -0.25
+      ],
+      "size": [
+        6,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay02"
+    },
+    {
+      "id": "SouthWindow02_left",
+      "center": [
+        13.975,
+        3.3,
+        20.0
+      ],
+      "size": [
+        1.9499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay02"
+    },
+    {
+      "id": "SouthWindow02_right",
+      "center": [
+        18.025,
+        3.3,
+        20.0
+      ],
+      "size": [
+        1.9499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay02"
+    },
+    {
+      "id": "SouthWindow02_below",
+      "center": [
+        16.0,
+        1.65,
+        20.0
+      ],
+      "size": [
+        2.1000000000000014,
+        3.3,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay02"
+    },
+    {
+      "id": "SouthWindow02_above",
+      "center": [
+        16.0,
+        6.15,
+        20.0
+      ],
+      "size": [
+        2.1000000000000014,
+        0.8999999999999995,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay02"
+    },
+    {
+      "id": "South_plinth",
+      "center": [
+        16.0,
+        0.11,
+        20.0
+      ],
+      "size": [
+        6,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay02"
+    },
+    {
+      "id": "NorthWindow03_left",
+      "center": [
+        20.225,
+        3.3,
+        -0.25
+      ],
+      "size": [
+        2.4499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay03"
+    },
+    {
+      "id": "NorthWindow03_right",
+      "center": [
+        24.775,
+        3.3,
+        -0.25
+      ],
+      "size": [
+        2.4499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay03"
+    },
+    {
+      "id": "NorthWindow03_below",
+      "center": [
+        22.5,
+        1.65,
+        -0.25
+      ],
+      "size": [
+        2.1000000000000014,
+        3.3,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay03"
+    },
+    {
+      "id": "NorthWindow03_above",
+      "center": [
+        22.5,
+        6.15,
+        -0.25
+      ],
+      "size": [
+        2.1000000000000014,
+        0.8999999999999995,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay03"
+    },
+    {
+      "id": "North_plinth",
+      "center": [
+        22.5,
+        0.11,
+        -0.25
+      ],
+      "size": [
+        7,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_North_Bay03"
+    },
+    {
+      "id": "SouthWindow03_left",
+      "center": [
+        20.225,
+        3.3,
+        20.0
+      ],
+      "size": [
+        2.4499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay03"
+    },
+    {
+      "id": "SouthWindow03_right",
+      "center": [
+        24.775,
+        3.3,
+        20.0
+      ],
+      "size": [
+        2.4499999999999993,
+        6.6,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay03"
+    },
+    {
+      "id": "SouthWindow03_below",
+      "center": [
+        22.5,
+        1.65,
+        20.0
+      ],
+      "size": [
+        2.1000000000000014,
+        3.3,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay03"
+    },
+    {
+      "id": "SouthWindow03_above",
+      "center": [
+        22.5,
+        6.15,
+        20.0
+      ],
+      "size": [
+        2.1000000000000014,
+        0.8999999999999995,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay03"
+    },
+    {
+      "id": "South_plinth",
+      "center": [
+        22.5,
+        0.11,
+        20.0
+      ],
+      "size": [
+        7,
+        0.22,
+        0.68
+      ],
+      "kind": "wall",
+      "group": "Wall_South_Bay03"
+    },
+    {
+      "id": "WestUpperDoor_left",
+      "center": [
+        -0.25,
+        2.5,
+        1.05
+      ],
+      "size": [
+        0.5,
+        5,
+        2.1
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay00"
+    },
+    {
+      "id": "WestUpperDoor_right",
+      "center": [
+        -0.25,
+        2.5,
+        4.45
+      ],
+      "size": [
+        0.5,
+        5,
+        1.1
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay00"
+    },
+    {
+      "id": "WestUpperDoor_below",
+      "center": [
+        -0.25,
+        1.2,
+        3.0
+      ],
+      "size": [
+        0.5,
+        2.4,
+        1.7999999999999998
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay00"
+    },
+    {
+      "id": "WestUpperDoor_above",
+      "center": [
+        -0.25,
+        4.775,
+        3.0
+      ],
+      "size": [
+        0.5,
+        0.4500000000000002,
+        1.7999999999999998
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay00"
+    },
+    {
+      "id": "West_base",
+      "center": [
+        -0.25,
+        0.11,
+        2.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        5
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay00"
+    },
+    {
+      "id": "West_pier",
+      "center": [
+        -0.25,
+        2.4,
+        0
+      ],
+      "size": [
+        0.8,
+        4.8,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_West_Bay00"
+    },
+    {
+      "id": "WestWindow01_left",
+      "center": [
+        -0.25,
+        2.5,
+        5.8
+      ],
+      "size": [
+        0.5,
+        5,
+        1.5999999999999996
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay01"
+    },
+    {
+      "id": "WestWindow01_right",
+      "center": [
+        -0.25,
+        2.5,
+        9.2
+      ],
+      "size": [
+        0.5,
+        5,
+        1.5999999999999996
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay01"
+    },
+    {
+      "id": "WestWindow01_below",
+      "center": [
+        -0.25,
+        1.475,
+        7.5
+      ],
+      "size": [
+        0.5,
+        2.95,
+        1.8000000000000007
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay01"
+    },
+    {
+      "id": "WestWindow01_above",
+      "center": [
+        -0.25,
+        4.875,
+        7.5
+      ],
+      "size": [
+        0.5,
+        0.25,
+        1.8000000000000007
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay01"
+    },
+    {
+      "id": "West_base",
+      "center": [
+        -0.25,
+        0.11,
+        7.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        5
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay01"
+    },
+    {
+      "id": "West_pier",
+      "center": [
+        -0.25,
+        2.4,
+        5
+      ],
+      "size": [
+        0.8,
+        4.8,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_West_Bay01"
+    },
+    {
+      "id": "WestGroundDoor_left",
+      "center": [
+        -0.25,
+        2.5,
+        10.5
+      ],
+      "size": [
+        0.5,
+        5,
+        1.0
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay02"
+    },
+    {
+      "id": "WestGroundDoor_right",
+      "center": [
+        -0.25,
+        2.5,
+        14.0
+      ],
+      "size": [
+        0.5,
+        5,
+        2.0
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay02"
+    },
+    {
+      "id": "WestGroundDoor_above",
+      "center": [
+        -0.25,
+        4.05,
+        12.0
+      ],
+      "size": [
+        0.5,
+        1.9,
+        2.0
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay02"
+    },
+    {
+      "id": "West_base_a",
+      "center": [
+        -0.25,
+        0.11,
+        10.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        1
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay02"
+    },
+    {
+      "id": "West_base_b",
+      "center": [
+        -0.25,
+        0.11,
+        14.0
+      ],
+      "size": [
+        0.68,
+        0.22,
+        2
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay02"
+    },
+    {
+      "id": "West_pier",
+      "center": [
+        -0.25,
+        2.4,
+        10
+      ],
+      "size": [
+        0.8,
+        4.8,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_West_Bay02"
+    },
+    {
+      "id": "WestWindow03_left",
+      "center": [
+        -0.25,
+        2.5,
+        15.8
+      ],
+      "size": [
+        0.5,
+        5,
+        1.6000000000000014
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay03"
+    },
+    {
+      "id": "WestWindow03_right",
+      "center": [
+        -0.25,
+        2.5,
+        19.2
+      ],
+      "size": [
+        0.5,
+        5,
+        1.6000000000000014
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay03"
+    },
+    {
+      "id": "WestWindow03_below",
+      "center": [
+        -0.25,
+        1.475,
+        17.5
+      ],
+      "size": [
+        0.5,
+        2.95,
+        1.7999999999999972
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay03"
+    },
+    {
+      "id": "WestWindow03_above",
+      "center": [
+        -0.25,
+        4.875,
+        17.5
+      ],
+      "size": [
+        0.5,
+        0.25,
+        1.7999999999999972
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay03"
+    },
+    {
+      "id": "West_base",
+      "center": [
+        -0.25,
+        0.11,
+        17.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        5
+      ],
+      "kind": "wall",
+      "group": "Wall_West_Bay03"
+    },
+    {
+      "id": "West_pier",
+      "center": [
+        -0.25,
+        2.4,
+        15
+      ],
+      "size": [
+        0.8,
+        4.8,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_West_Bay03"
+    },
+    {
+      "id": "EastWindow00_left",
+      "center": [
+        26.25,
+        3.3,
+        0.8
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.6
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay00"
+    },
+    {
+      "id": "EastWindow00_right",
+      "center": [
+        26.25,
+        3.3,
+        4.2
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.6
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay00"
+    },
+    {
+      "id": "EastWindow00_below",
+      "center": [
+        26.25,
+        1.65,
+        2.5
+      ],
+      "size": [
+        0.5,
+        3.3,
+        1.7999999999999998
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay00"
+    },
+    {
+      "id": "EastWindow00_above",
+      "center": [
+        26.25,
+        6.05,
+        2.5
+      ],
+      "size": [
+        0.5,
+        1.0999999999999996,
+        1.7999999999999998
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay00"
+    },
+    {
+      "id": "East_base",
+      "center": [
+        26.25,
+        0.11,
+        2.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        5
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay00"
+    },
+    {
+      "id": "East_pier",
+      "center": [
+        26.25,
+        3.1999999999999997,
+        0
+      ],
+      "size": [
+        0.8,
+        6.3999999999999995,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_East_Bay00"
+    },
+    {
+      "id": "EastWindow01_left",
+      "center": [
+        26.25,
+        3.3,
+        5.8
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.5999999999999996
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay01"
+    },
+    {
+      "id": "EastWindow01_right",
+      "center": [
+        26.25,
+        3.3,
+        9.2
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.5999999999999996
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay01"
+    },
+    {
+      "id": "EastWindow01_below",
+      "center": [
+        26.25,
+        1.65,
+        7.5
+      ],
+      "size": [
+        0.5,
+        3.3,
+        1.8000000000000007
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay01"
+    },
+    {
+      "id": "EastWindow01_above",
+      "center": [
+        26.25,
+        6.05,
+        7.5
+      ],
+      "size": [
+        0.5,
+        1.0999999999999996,
+        1.8000000000000007
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay01"
+    },
+    {
+      "id": "East_base",
+      "center": [
+        26.25,
+        0.11,
+        7.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        5
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay01"
+    },
+    {
+      "id": "East_pier",
+      "center": [
+        26.25,
+        3.1999999999999997,
+        5
+      ],
+      "size": [
+        0.8,
+        6.3999999999999995,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_East_Bay01"
+    },
+    {
+      "id": "EastGroundDoor_left",
+      "center": [
+        26.25,
+        3.3,
+        10.5
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.0
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay02"
+    },
+    {
+      "id": "EastGroundDoor_right",
+      "center": [
+        26.25,
+        3.3,
+        14.0
+      ],
+      "size": [
+        0.5,
+        6.6,
+        2.0
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay02"
+    },
+    {
+      "id": "EastGroundDoor_above",
+      "center": [
+        26.25,
+        4.85,
+        12.0
+      ],
+      "size": [
+        0.5,
+        3.4999999999999996,
+        2.0
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay02"
+    },
+    {
+      "id": "East_base_a",
+      "center": [
+        26.25,
+        0.11,
+        10.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        1
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay02"
+    },
+    {
+      "id": "East_base_b",
+      "center": [
+        26.25,
+        0.11,
+        14.0
+      ],
+      "size": [
+        0.68,
+        0.22,
+        2
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay02"
+    },
+    {
+      "id": "East_pier",
+      "center": [
+        26.25,
+        3.1999999999999997,
+        10
+      ],
+      "size": [
+        0.8,
+        6.3999999999999995,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_East_Bay02"
+    },
+    {
+      "id": "EastWindow03_left",
+      "center": [
+        26.25,
+        3.3,
+        15.8
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.6000000000000014
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay03"
+    },
+    {
+      "id": "EastWindow03_right",
+      "center": [
+        26.25,
+        3.3,
+        19.2
+      ],
+      "size": [
+        0.5,
+        6.6,
+        1.6000000000000014
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay03"
+    },
+    {
+      "id": "EastWindow03_below",
+      "center": [
+        26.25,
+        1.65,
+        17.5
+      ],
+      "size": [
+        0.5,
+        3.3,
+        1.7999999999999972
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay03"
+    },
+    {
+      "id": "EastWindow03_above",
+      "center": [
+        26.25,
+        6.05,
+        17.5
+      ],
+      "size": [
+        0.5,
+        1.0999999999999996,
+        1.7999999999999972
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay03"
+    },
+    {
+      "id": "East_base",
+      "center": [
+        26.25,
+        0.11,
+        17.5
+      ],
+      "size": [
+        0.68,
+        0.22,
+        5
+      ],
+      "kind": "wall",
+      "group": "Wall_East_Bay03"
+    },
+    {
+      "id": "East_pier",
+      "center": [
+        26.25,
+        3.1999999999999997,
+        15
+      ],
+      "size": [
+        0.8,
+        6.3999999999999995,
+        0.55
+      ],
+      "kind": "wall_pier",
+      "group": "Wall_East_Bay03"
+    },
+    {
+      "id": "EquipmentStoneBase",
+      "center": [
+        7,
+        0.425,
+        4.5
+      ],
+      "size": [
+        0.34,
+        0.85,
+        5
+      ],
+      "kind": "wall",
+      "group": "EquipmentPartition_X7_Bay00"
+    },
+    {
+      "id": "EquipmentSolidIronPanels",
+      "center": [
+        7,
+        1.875,
+        4.5
+      ],
+      "size": [
+        0.14,
+        2.05,
+        5
+      ],
+      "kind": "wall",
+      "group": "EquipmentPartition_X7_Bay00"
+    },
+    {
+      "id": "EquipmentFrameUpright",
+      "center": [
+        7,
+        1.55,
+        2
+      ],
+      "size": [
+        0.24,
+        3.1,
+        0.18
+      ],
+      "kind": "equipment_wall",
+      "group": "EquipmentPartition_X7_Bay00"
+    },
+    {
+      "id": "EquipmentFrameUpright",
+      "center": [
+        7,
+        1.55,
+        7
+      ],
+      "size": [
+        0.24,
+        3.1,
+        0.18
+      ],
+      "kind": "equipment_wall",
+      "group": "EquipmentPartition_X7_Bay00"
+    },
+    {
+      "id": "EquipmentStoneBase",
+      "center": [
+        7,
+        0.425,
+        9.5
+      ],
+      "size": [
+        0.34,
+        0.85,
+        5
+      ],
+      "kind": "wall",
+      "group": "EquipmentPartition_X7_Bay01"
+    },
+    {
+      "id": "EquipmentSolidIronPanels",
+      "center": [
+        7,
+        1.875,
+        9.5
+      ],
+      "size": [
+        0.14,
+        2.05,
+        5
+      ],
+      "kind": "wall",
+      "group": "EquipmentPartition_X7_Bay01"
+    },
+    {
+      "id": "EquipmentFrameUpright",
+      "center": [
+        7,
+        1.55,
+        7
+      ],
+      "size": [
+        0.24,
+        3.1,
+        0.18
+      ],
+      "kind": "equipment_wall",
+      "group": "EquipmentPartition_X7_Bay01"
+    },
+    {
+      "id": "EquipmentFrameUpright",
+      "center": [
+        7,
+        1.55,
+        12
+      ],
+      "size": [
+        0.24,
+        3.1,
+        0.18
+      ],
+      "kind": "equipment_wall",
+      "group": "EquipmentPartition_X7_Bay01"
+    },
+    {
+      "id": "EquipmentStoneBase",
+      "center": [
+        7,
+        0.425,
+        15.0
+      ],
+      "size": [
+        0.34,
+        0.85,
+        6
+      ],
+      "kind": "wall",
+      "group": "EquipmentPartition_X7_Bay02"
+    },
+    {
+      "id": "EquipmentSolidIronPanels",
+      "center": [
+        7,
+        1.875,
+        15.0
+      ],
+      "size": [
+        0.14,
+        2.05,
+        6
+      ],
+      "kind": "wall",
+      "group": "EquipmentPartition_X7_Bay02"
+    },
+    {
+      "id": "EquipmentFrameUpright",
+      "center": [
+        7,
+        1.55,
+        12
+      ],
+      "size": [
+        0.24,
+        3.1,
+        0.18
+      ],
+      "kind": "equipment_wall",
+      "group": "EquipmentPartition_X7_Bay02"
+    },
+    {
+      "id": "EquipmentFrameUpright",
+      "center": [
+        7,
+        1.55,
+        18
+      ],
+      "size": [
+        0.24,
+        3.1,
+        0.18
+      ],
+      "kind": "equipment_wall",
+      "group": "EquipmentPartition_X7_Bay02"
+    },
+    {
+      "id": "WheelControlledGate_left",
+      "center": [
+        1.75,
+        1.7,
+        7
+      ],
+      "size": [
+        2.5,
+        3.4,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "EquipmentCrosswall_Z7"
+    },
+    {
+      "id": "WheelControlledGate_right",
+      "center": [
+        5.75,
+        1.7,
+        7
+      ],
+      "size": [
+        2.5,
+        3.4,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "EquipmentCrosswall_Z7"
+    },
+    {
+      "id": "WheelControlledGate_above",
+      "center": [
+        3.75,
+        2.875,
+        7
+      ],
+      "size": [
+        1.5,
+        1.0499999999999998,
+        0.5
+      ],
+      "kind": "wall",
+      "group": "EquipmentCrosswall_Z7"
+    },
+    {
+      "id": "NorthExit_Left",
+      "center": [
+        1.8,
+        1.05,
+        2
+      ],
+      "size": [
+        2.6,
+        2.1,
+        0.25
+      ],
+      "kind": "wall",
+      "group": "WorkBay_NorthExit"
+    },
+    {
+      "id": "NorthExit_Right",
+      "center": [
+        5.95,
+        1.05,
+        2
+      ],
+      "size": [
+        2.0999999999999996,
+        2.1,
+        0.25
+      ],
+      "kind": "wall",
+      "group": "WorkBay_NorthExit"
+    },
+    {
+      "id": "NorthExit_ActualLintel",
+      "center": [
+        4.0,
+        2.06,
+        2
+      ],
+      "size": [
+        1.8000000000000003,
+        0.1200000000000001,
+        0.3
+      ],
+      "kind": "wall",
+      "group": "WorkBay_NorthExit"
+    },
+    {
+      "id": "upper_North_support_slab",
+      "center": [
+        13.0,
+        2.25,
+        1.0
+      ],
+      "size": [
+        26,
+        0.3,
+        2
+      ],
+      "kind": "support_slab",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "Gallery_North_joist",
+      "center": [
+        13.0,
+        2.22,
+        1.0
+      ],
+      "size": [
+        26,
+        0.24,
+        2
+      ],
+      "kind": "gallery_support",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        0.3,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        2.2583333333333333,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        4.216666666666667,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        6.175,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        8.133333333333333,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        10.091666666666669,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        12.05,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        14.008333333333335,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        15.966666666666667,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        17.925,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        19.883333333333336,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        21.841666666666665,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "NorthGuard_post",
+      "center": [
+        23.8,
+        2.8899999999999997,
+        2.03
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        8,
+        1.05,
+        2.2
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        8,
+        0.1,
+        2.2
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        14,
+        1.05,
+        2.2
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        14,
+        0.1,
+        2.2
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        20,
+        1.05,
+        2.2
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        20,
+        0.1,
+        2.2
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_North"
+    },
+    {
+      "id": "upper_East_support_slab",
+      "center": [
+        25.0,
+        2.25,
+        9.0
+      ],
+      "size": [
+        2,
+        0.3,
+        14
+      ],
+      "kind": "support_slab",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "Gallery_East_joist",
+      "center": [
+        25.0,
+        2.22,
+        9.0
+      ],
+      "size": [
+        2,
+        0.24,
+        14
+      ],
+      "kind": "gallery_support",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        2.2
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        4.142857142857143
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        6.085714285714286
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        8.028571428571428
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        9.971428571428572
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        11.914285714285715
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        13.857142857142858
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "EastGuard_post",
+      "center": [
+        23.88,
+        2.8899999999999997,
+        15.8
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        23.6,
+        1.05,
+        7
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        23.6,
+        0.1,
+        7
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        23.6,
+        1.05,
+        12
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        23.6,
+        0.1,
+        12
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_East"
+    },
+    {
+      "id": "upper_South_support_slab",
+      "center": [
+        13.0,
+        2.25,
+        17.0
+      ],
+      "size": [
+        26,
+        0.3,
+        2
+      ],
+      "kind": "support_slab",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "Gallery_South_joist",
+      "center": [
+        13.0,
+        2.22,
+        17.0
+      ],
+      "size": [
+        26,
+        0.24,
+        2
+      ],
+      "kind": "gallery_support",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        7.3,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        9.133333333333333,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        10.966666666666667,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        12.8,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        14.633333333333333,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        16.46666666666667,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        18.3,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        20.133333333333333,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        21.966666666666665,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "SouthGuard_post",
+      "center": [
+        23.8,
+        2.8899999999999997,
+        15.9
+      ],
+      "size": [
+        0.065,
+        0.98,
+        0.065
+      ],
+      "kind": "railing",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        8,
+        1.05,
+        16.2
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        8,
+        0.1,
+        16.2
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        14,
+        1.05,
+        16.2
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        14,
+        0.1,
+        16.2
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "GalleryBearingPost",
+      "center": [
+        20,
+        1.05,
+        16.2
+      ],
+      "size": [
+        0.38,
+        2.1,
+        0.38
+      ],
+      "kind": "gallery_post",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "GalleryPostStoneFoot",
+      "center": [
+        20,
+        0.1,
+        16.2
+      ],
+      "size": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "kind": "post_base",
+      "group": "Gallery_South"
+    },
+    {
+      "id": "west_upper_door_corner_support_slab",
+      "center": [
+        1.0,
+        2.25,
+        3.0
+      ],
+      "size": [
+        2,
+        0.3,
+        2
+      ],
+      "kind": "support_slab",
+      "group": "Gallery_WestDoorCorner"
+    },
+    {
+      "id": "CornerLandingJoist",
+      "center": [
+        1,
+        2.22,
+        3
+      ],
+      "size": [
+        2,
+        0.24,
+        2
+      ],
+      "kind": "gallery_support",
+      "group": "Gallery_WestDoorCorner"
+    },
+    {
+      "id": "WheelSocketPier",
+      "center": [
+        20.25,
+        -0.725,
+        3.25
+      ],
+      "size": [
+        0.5,
+        1.45,
+        0.5
+      ],
+      "kind": "socket_support",
+      "group": "WheelSocketBearing"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        7,
+        3.0,
+        0
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_00_7"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        26.25,
+        3.0,
+        0
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_00_26"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        7,
+        3.0,
+        5
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_01_7"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        26.25,
+        3.0,
+        5
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_01_26"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        7,
+        3.0,
+        10
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_02_7"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        26.25,
+        3.0,
+        10
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_02_26"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        7,
+        3.0,
+        15
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_03_7"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        26.25,
+        3.0,
+        15
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_03_26"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        7,
+        3.0,
+        20
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_04_7"
+    },
+    {
+      "id": "TallBearingPier",
+      "center": [
+        26.25,
+        3.0,
+        20
+      ],
+      "size": [
+        0.55,
+        6.0,
+        0.6
+      ],
+      "kind": "structural_pier",
+      "group": "Structure_Column_04_26"
+    },
+    {
+      "id": "ClerestoryMasonry",
+      "center": [
+        7,
+        6.300000000000001,
+        2.5
+      ],
+      "size": [
+        0.28,
+        0.7000000000000002,
+        5
+      ],
+      "kind": "wall",
+      "group": "Clerestory_Bay00"
+    },
+    {
+      "id": "ClerestoryMasonry",
+      "center": [
+        7,
+        6.300000000000001,
+        7.5
+      ],
+      "size": [
+        0.28,
+        0.7000000000000002,
+        5
+      ],
+      "kind": "wall",
+      "group": "Clerestory_Bay01"
+    },
+    {
+      "id": "ClerestoryMasonry",
+      "center": [
+        7,
+        6.300000000000001,
+        12.5
+      ],
+      "size": [
+        0.28,
+        0.7000000000000002,
+        5
+      ],
+      "kind": "wall",
+      "group": "Clerestory_Bay02"
+    },
+    {
+      "id": "ClerestoryMasonry",
+      "center": [
+        7,
+        6.300000000000001,
+        17.5
+      ],
+      "size": [
+        0.28,
+        0.7000000000000002,
+        5
+      ],
+      "kind": "wall",
+      "group": "Clerestory_Bay03"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        1.005,
+        3.2
+      ],
+      "size": [
+        2,
+        2.49,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.93,
+        3.6
+      ],
+      "size": [
+        2,
+        2.34,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.855,
+        4.0
+      ],
+      "size": [
+        2,
+        2.19,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.7799999999999999,
+        4.4
+      ],
+      "size": [
+        2,
+        2.04,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.705,
+        4.8
+      ],
+      "size": [
+        2,
+        1.89,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.63,
+        5.2
+      ],
+      "size": [
+        2,
+        1.74,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.5549999999999999,
+        5.6
+      ],
+      "size": [
+        2,
+        1.5899999999999999,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.48,
+        6.0
+      ],
+      "size": [
+        2,
+        1.44,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.405,
+        7.6000000000000005
+      ],
+      "size": [
+        2,
+        1.29,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.32999999999999996,
+        8.0
+      ],
+      "size": [
+        2,
+        1.14,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.255,
+        8.4
+      ],
+      "size": [
+        2,
+        0.99,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.18,
+        8.8
+      ],
+      "size": [
+        2,
+        0.84,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.10499999999999998,
+        9.200000000000001
+      ],
+      "size": [
+        2,
+        0.69,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        0.030000000000000027,
+        9.600000000000001
+      ],
+      "size": [
+        2,
+        0.54,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        -0.04500000000000004,
+        10.0
+      ],
+      "size": [
+        2,
+        0.3899999999999999,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_actual_step",
+      "center": [
+        -2,
+        -0.12,
+        10.4
+      ],
+      "size": [
+        2,
+        0.24,
+        0.4
+      ],
+      "kind": "stair_step",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_middle_landing_support_slab",
+      "center": [
+        -2.0,
+        1.05,
+        6.8
+      ],
+      "size": [
+        2,
+        0.3,
+        1.2
+      ],
+      "kind": "support_slab",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_lower_landing_support_slab",
+      "center": [
+        -1.5,
+        -0.15,
+        11.799999999999999
+      ],
+      "size": [
+        3,
+        0.3,
+        2.4
+      ],
+      "kind": "support_slab",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_upper_landing_support_slab",
+      "center": [
+        -1.25,
+        2.25,
+        2.5
+      ],
+      "size": [
+        3.5,
+        0.3,
+        1
+      ],
+      "kind": "support_slab",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_upper_door_apron_support_slab",
+      "center": [
+        -0.25,
+        2.25,
+        3.5
+      ],
+      "size": [
+        1.5,
+        0.3,
+        1
+      ],
+      "kind": "support_slab",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -3.05,
+        2.87,
+        3
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -3.05,
+        1.67,
+        6.2
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -3.05,
+        1.67,
+        7.4
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -3.05,
+        0.47,
+        10.6
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -0.95,
+        2.87,
+        3
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -0.95,
+        1.67,
+        6.2
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -0.95,
+        1.67,
+        7.4
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_railpost",
+      "center": [
+        -0.95,
+        0.47,
+        10.6
+      ],
+      "size": [
+        0.07,
+        0.94,
+        0.07
+      ],
+      "kind": "railing",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_upper_landing_support",
+      "center": [
+        -2,
+        1.05,
+        2.25
+      ],
+      "size": [
+        2.0,
+        2.1,
+        0.5
+      ],
+      "kind": "stair_support",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_lower_retaining_West",
+      "center": [
+        -3.2,
+        1.05,
+        11.8
+      ],
+      "size": [
+        0.35,
+        2.1,
+        2.75
+      ],
+      "kind": "retaining_wall",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_lower_retaining_South",
+      "center": [
+        -1.65,
+        1.05,
+        13.2
+      ],
+      "size": [
+        3.45,
+        2.1,
+        0.35
+      ],
+      "kind": "retaining_wall",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "S2_lower_retaining_NorthReturn",
+      "center": [
+        -0.5,
+        1.05,
+        10.4
+      ],
+      "size": [
+        1.0,
+        2.1,
+        0.3
+      ],
+      "kind": "retaining_wall",
+      "group": "Stair_S2"
+    },
+    {
+      "id": "north_tailrace_bank_support_slab",
+      "center": [
+        13.0,
+        -0.15,
+        20.75
+      ],
+      "size": [
+        26,
+        0.3,
+        1.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_NorthTailraceBank"
+    },
+    {
+      "id": "TailraceEmptyStoneBed",
+      "center": [
+        13,
+        -1.9,
+        23
+      ],
+      "size": [
+        26,
+        0.2,
+        3
+      ],
+      "kind": "channel_bed",
+      "group": "TailraceStructure"
+    },
+    {
+      "id": "TailraceRetainingWall",
+      "center": [
+        13,
+        -0.9,
+        21.5
+      ],
+      "size": [
+        26,
+        1.8,
+        0.2
+      ],
+      "kind": "channel_wall",
+      "group": "TailraceStructure"
+    },
+    {
+      "id": "TailraceRetainingWall",
+      "center": [
+        13,
+        -0.9,
+        24.5
+      ],
+      "size": [
+        26,
+        1.8,
+        0.2
+      ],
+      "kind": "channel_wall",
+      "group": "TailraceStructure"
+    },
+    {
+      "id": "south_bank_support_slab",
+      "center": [
+        13.0,
+        -0.15,
+        25.25
+      ],
+      "size": [
+        26,
+        0.3,
+        1.5
+      ],
+      "kind": "support_slab",
+      "group": "Floor_SouthBankAndCourt"
+    },
+    {
+      "id": "forecourt_sample_support_slab",
+      "center": [
+        13.0,
+        -0.15,
+        29.0
+      ],
+      "size": [
+        26,
+        0.3,
+        6
+      ],
+      "kind": "support_slab",
+      "group": "Floor_SouthBankAndCourt"
+    },
+    {
+      "id": "BridgeDeckSupport",
+      "center": [
+        14,
+        0,
+        23
+      ],
+      "size": [
+        4,
+        0.08,
+        3
+      ],
+      "kind": "dynamic_bridge_support",
+      "group": "BridgeDeck",
+      "conditional": "bridge_down"
+    },
+    {
+      "id": "BridgeHingeStone",
+      "center": [
+        11.7,
+        0.15,
+        21.28
+      ],
+      "size": [
+        0.45,
+        0.6,
+        0.5
+      ],
+      "kind": "bridge_abutment",
+      "group": "BridgeAbutments"
+    },
+    {
+      "id": "BridgeHingeStone",
+      "center": [
+        16.3,
+        0.15,
+        21.28
+      ],
+      "size": [
+        0.45,
+        0.6,
+        0.5
+      ],
+      "kind": "bridge_abutment",
+      "group": "BridgeAbutments"
+    },
+    {
+      "id": "BridgeHingeStone",
+      "center": [
+        11.7,
+        0.15,
+        24.72
+      ],
+      "size": [
+        0.45,
+        0.6,
+        0.5
+      ],
+      "kind": "bridge_abutment",
+      "group": "BridgeAbutments"
+    },
+    {
+      "id": "BridgeHingeStone",
+      "center": [
+        16.3,
+        0.15,
+        24.72
+      ],
+      "size": [
+        0.45,
+        0.6,
+        0.5
+      ],
+      "kind": "bridge_abutment",
+      "group": "BridgeAbutments"
+    },
+    {
+      "id": "ReleaseForkUpright",
+      "center": [
+        13.78,
+        0.7,
+        18.7
+      ],
+      "size": [
+        0.09,
+        1.4,
+        0.1
+      ],
+      "kind": "release_bracket",
+      "group": "BridgeReleaseFork"
+    },
+    {
+      "id": "ReleaseForkUpright",
+      "center": [
+        14.22,
+        0.7,
+        18.7
+      ],
+      "size": [
+        0.09,
+        1.4,
+        0.1
+      ],
+      "kind": "release_bracket",
+      "group": "BridgeReleaseFork"
+    }
+  ],
+  "holes": [
+    {
+      "id": "boss_race",
+      "rect": [
+        9.5,
+        2.5,
+        13,
+        0.5
+      ],
+      "bed_height": -1.05,
+      "water_generated": false
+    },
+    {
+      "id": "wheel_pit",
+      "rect": [
+        19.7,
+        3,
+        1.1,
+        1.0
+      ],
+      "bed_height": -1.45,
+      "water_generated": false
+    },
+    {
+      "id": "repair_flume",
+      "rect": [
+        1,
+        14.5,
+        5.5,
+        1.0
+      ],
+      "bed_height": -0.9,
+      "water_generated": false
+    },
+    {
+      "id": "south_tailrace",
+      "rect": [
+        0,
+        21.5,
+        26,
+        3
+      ],
+      "bed_height": -1.8,
+      "water_generated": false
+    }
+  ],
+  "occlusion_groups": {
+    "Floor_Ground": {
+      "role": "permanent",
+      "nodes": [
+        "Floor_Ground__stone",
+        "Floor_Ground__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "WetStructure_boss_race": {
+      "role": "permanent",
+      "nodes": [
+        "WetStructure_boss_race__pump_stone",
+        "WetStructure_boss_race__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "WetStructure_wheel_pit": {
+      "role": "permanent",
+      "nodes": [
+        "WetStructure_wheel_pit__pump_stone",
+        "WetStructure_wheel_pit__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "WetStructure_repair_flume": {
+      "role": "permanent",
+      "nodes": [
+        "WetStructure_repair_flume__pump_stone",
+        "WetStructure_repair_flume__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Wall_North_Bay00": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_North_Bay00__pump_cut",
+        "Wall_North_Bay00__pump_glass",
+        "Wall_North_Bay00__pump_iron",
+        "Wall_North_Bay00__pump_stone",
+        "Wall_North_Bay00__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_South_Bay00": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_South_Bay00__pump_cut",
+        "Wall_South_Bay00__pump_glass",
+        "Wall_South_Bay00__pump_iron",
+        "Wall_South_Bay00__pump_stone",
+        "Wall_South_Bay00__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_North_Bay01": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_North_Bay01__pump_cut",
+        "Wall_North_Bay01__pump_glass",
+        "Wall_North_Bay01__pump_iron",
+        "Wall_North_Bay01__pump_stone",
+        "Wall_North_Bay01__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_South_Bay01": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_South_Bay01__pump_cut",
+        "Wall_South_Bay01__pump_stone",
+        "Wall_South_Bay01__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_North_Bay02": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_North_Bay02__pump_cut",
+        "Wall_North_Bay02__pump_glass",
+        "Wall_North_Bay02__pump_iron",
+        "Wall_North_Bay02__pump_stone",
+        "Wall_North_Bay02__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_South_Bay02": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_South_Bay02__pump_cut",
+        "Wall_South_Bay02__pump_glass",
+        "Wall_South_Bay02__pump_iron",
+        "Wall_South_Bay02__pump_stone",
+        "Wall_South_Bay02__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_North_Bay03": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_North_Bay03__pump_cut",
+        "Wall_North_Bay03__pump_glass",
+        "Wall_North_Bay03__pump_iron",
+        "Wall_North_Bay03__pump_stone",
+        "Wall_North_Bay03__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_South_Bay03": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_South_Bay03__pump_cut",
+        "Wall_South_Bay03__pump_glass",
+        "Wall_South_Bay03__pump_iron",
+        "Wall_South_Bay03__pump_stone",
+        "Wall_South_Bay03__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_West_Bay00": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_West_Bay00__pump_cut",
+        "Wall_West_Bay00__pump_stone",
+        "Wall_West_Bay00__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_West_Bay01": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_West_Bay01__pump_cut",
+        "Wall_West_Bay01__pump_glass",
+        "Wall_West_Bay01__pump_iron",
+        "Wall_West_Bay01__pump_stone",
+        "Wall_West_Bay01__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_West_Bay02": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_West_Bay02__pump_cut",
+        "Wall_West_Bay02__pump_stone",
+        "Wall_West_Bay02__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_West_Bay03": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_West_Bay03__pump_cut",
+        "Wall_West_Bay03__pump_glass",
+        "Wall_West_Bay03__pump_iron",
+        "Wall_West_Bay03__pump_stone",
+        "Wall_West_Bay03__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_East_Bay00": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_East_Bay00__pump_cut",
+        "Wall_East_Bay00__pump_glass",
+        "Wall_East_Bay00__pump_iron",
+        "Wall_East_Bay00__pump_stone",
+        "Wall_East_Bay00__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_East_Bay01": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_East_Bay01__pump_cut",
+        "Wall_East_Bay01__pump_glass",
+        "Wall_East_Bay01__pump_iron",
+        "Wall_East_Bay01__pump_stone",
+        "Wall_East_Bay01__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_East_Bay02": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_East_Bay02__pump_cut",
+        "Wall_East_Bay02__pump_stone",
+        "Wall_East_Bay02__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Wall_East_Bay03": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Wall_East_Bay03__pump_cut",
+        "Wall_East_Bay03__pump_glass",
+        "Wall_East_Bay03__pump_iron",
+        "Wall_East_Bay03__pump_stone",
+        "Wall_East_Bay03__stone_dark"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Gable_North": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Gable_North__pump_stone"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Gable_South": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Gable_South__pump_stone"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "EquipmentPartition_X7_Bay00": {
+      "role": "equipment_partition",
+      "nodes": [
+        "EquipmentPartition_X7_Bay00__pump_iron",
+        "EquipmentPartition_X7_Bay00__pump_stone",
+        "EquipmentPartition_X7_Bay00__wood",
+        "EquipmentPartition_X7_Bay00__wood_dark"
+      ],
+      "rule": "True blocker; visual cut follows actor LOS, collision remains"
+    },
+    "EquipmentPartition_X7_Bay01": {
+      "role": "equipment_partition",
+      "nodes": [
+        "EquipmentPartition_X7_Bay01__pump_iron",
+        "EquipmentPartition_X7_Bay01__pump_stone",
+        "EquipmentPartition_X7_Bay01__wood",
+        "EquipmentPartition_X7_Bay01__wood_dark"
+      ],
+      "rule": "True blocker; visual cut follows actor LOS, collision remains"
+    },
+    "EquipmentPartition_X7_Bay02": {
+      "role": "equipment_partition",
+      "nodes": [
+        "EquipmentPartition_X7_Bay02__pump_iron",
+        "EquipmentPartition_X7_Bay02__pump_stone",
+        "EquipmentPartition_X7_Bay02__wood",
+        "EquipmentPartition_X7_Bay02__wood_dark"
+      ],
+      "rule": "True blocker; visual cut follows actor LOS, collision remains"
+    },
+    "EquipmentCrosswall_Z7": {
+      "role": "equipment_partition",
+      "nodes": [
+        "EquipmentCrosswall_Z7__pump_cut",
+        "EquipmentCrosswall_Z7__pump_stone"
+      ],
+      "rule": "True blocker; visual cut follows actor LOS, collision remains"
+    },
+    "WorkBay_NorthExit": {
+      "role": "equipment_partition",
+      "nodes": [
+        "WorkBay_NorthExit__pump_cut",
+        "WorkBay_NorthExit__pump_stone"
+      ],
+      "rule": "True blocker; visual cut follows actor LOS, collision remains"
+    },
+    "Gallery_North": {
+      "role": "gallery",
+      "nodes": [
+        "Gallery_North__pump_cut",
+        "Gallery_North__pump_iron",
+        "Gallery_North__stone_dark",
+        "Gallery_North__wood_dark"
+      ],
+      "rule": "Never hide whole gallery to expose lower actors; only railing bay may cut"
+    },
+    "Gallery_East": {
+      "role": "gallery",
+      "nodes": [
+        "Gallery_East__pump_cut",
+        "Gallery_East__pump_iron",
+        "Gallery_East__stone_dark",
+        "Gallery_East__wood_dark"
+      ],
+      "rule": "Never hide whole gallery to expose lower actors; only railing bay may cut"
+    },
+    "Gallery_South": {
+      "role": "gallery",
+      "nodes": [
+        "Gallery_South__pump_cut",
+        "Gallery_South__pump_iron",
+        "Gallery_South__stone_dark",
+        "Gallery_South__wood_dark"
+      ],
+      "rule": "Never hide whole gallery to expose lower actors; only railing bay may cut"
+    },
+    "Gallery_WestDoorCorner": {
+      "role": "gallery",
+      "nodes": [
+        "Gallery_WestDoorCorner__stone_dark",
+        "Gallery_WestDoorCorner__wood_dark"
+      ],
+      "rule": "Never hide whole gallery to expose lower actors; only railing bay may cut"
+    },
+    "WheelSocketBearing": {
+      "role": "permanent",
+      "nodes": [
+        "WheelSocketBearing__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "SteamHeaderUnderNorthGallery": {
+      "role": "permanent",
+      "nodes": [
+        "SteamHeaderUnderNorthGallery__brass",
+        "SteamHeaderUnderNorthGallery__pump_iron"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Roof_Truss_00": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Truss_00__pump_iron",
+        "Roof_Truss_00__wood",
+        "Roof_Truss_00__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Structure_Column_00_7": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_00_7__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Structure_Column_00_26": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_00_26__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Roof_Truss_01": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Truss_01__pump_iron",
+        "Roof_Truss_01__wood",
+        "Roof_Truss_01__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Structure_Column_01_7": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_01_7__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Structure_Column_01_26": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_01_26__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Roof_Truss_02": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Truss_02__pump_iron",
+        "Roof_Truss_02__wood",
+        "Roof_Truss_02__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Structure_Column_02_7": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_02_7__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Structure_Column_02_26": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_02_26__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Roof_Truss_03": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Truss_03__pump_iron",
+        "Roof_Truss_03__wood",
+        "Roof_Truss_03__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Structure_Column_03_7": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_03_7__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Structure_Column_03_26": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_03_26__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Roof_Truss_04": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Truss_04__pump_iron",
+        "Roof_Truss_04__wood",
+        "Roof_Truss_04__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Structure_Column_04_7": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_04_7__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Structure_Column_04_26": {
+      "role": "permanent",
+      "nodes": [
+        "Structure_Column_04_26__pump_cut"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Roof_Main_Bay00": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Main_Bay00__pump_iron",
+        "Roof_Main_Bay00__pump_slate"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Roof_WorkWing_Bay00": {
+      "role": "roof",
+      "nodes": [
+        "Roof_WorkWing_Bay00__pump_slate",
+        "Roof_WorkWing_Bay00__wood",
+        "Roof_WorkWing_Bay00__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Clerestory_Bay00": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Clerestory_Bay00__pump_stone"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Roof_Main_Bay01": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Main_Bay01__pump_iron",
+        "Roof_Main_Bay01__pump_slate"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Roof_WorkWing_Bay01": {
+      "role": "roof",
+      "nodes": [
+        "Roof_WorkWing_Bay01__pump_slate",
+        "Roof_WorkWing_Bay01__wood",
+        "Roof_WorkWing_Bay01__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Clerestory_Bay01": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Clerestory_Bay01__pump_stone"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Roof_Main_Bay02": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Main_Bay02__pump_iron",
+        "Roof_Main_Bay02__pump_slate"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Roof_WorkWing_Bay02": {
+      "role": "roof",
+      "nodes": [
+        "Roof_WorkWing_Bay02__pump_slate",
+        "Roof_WorkWing_Bay02__wood",
+        "Roof_WorkWing_Bay02__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Clerestory_Bay02": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Clerestory_Bay02__pump_stone"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Roof_Main_Bay03": {
+      "role": "roof",
+      "nodes": [
+        "Roof_Main_Bay03__pump_iron",
+        "Roof_Main_Bay03__pump_slate"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Roof_WorkWing_Bay03": {
+      "role": "roof",
+      "nodes": [
+        "Roof_WorkWing_Bay03__pump_slate",
+        "Roof_WorkWing_Bay03__wood",
+        "Roof_WorkWing_Bay03__wood_dark"
+      ],
+      "rule": "Hide this roof structural bay only while camera inside/blocked; exterior keeps complete roof"
+    },
+    "Clerestory_Bay03": {
+      "role": "foreground_wall",
+      "nodes": [
+        "Clerestory_Bay03__pump_stone"
+      ],
+      "rule": "Hide only this actual wall bay when it occludes actor/active target, preserve neighbors"
+    },
+    "Stair_S2": {
+      "role": "permanent",
+      "nodes": [
+        "Stair_S2__pump_cut",
+        "Stair_S2__pump_iron",
+        "Stair_S2__pump_stone",
+        "Stair_S2__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Floor_NorthTailraceBank": {
+      "role": "permanent",
+      "nodes": [
+        "Floor_NorthTailraceBank__stone",
+        "Floor_NorthTailraceBank__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "TailraceStructure": {
+      "role": "permanent",
+      "nodes": [
+        "TailraceStructure__pump_cut",
+        "TailraceStructure__pump_stone",
+        "TailraceStructure__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "Floor_SouthBankAndCourt": {
+      "role": "permanent",
+      "nodes": [
+        "Floor_SouthBankAndCourt__stone",
+        "Floor_SouthBankAndCourt__stone_dark"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "BridgeDeck": {
+      "role": "dynamic_bridge",
+      "nodes": [
+        "BridgeDeck__pump_iron",
+        "BridgeDeck__wood",
+        "BridgeDeck__wood_dark"
+      ],
+      "rule": "Transform about exported pivot; surface active only bridge_down"
+    },
+    "BridgeAbutments": {
+      "role": "permanent",
+      "nodes": [
+        "BridgeAbutments__pump_cut",
+        "BridgeAbutments__pump_iron"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    },
+    "BridgeReleaseFork": {
+      "role": "permanent",
+      "nodes": [
+        "BridgeReleaseFork__pump_iron"
+      ],
+      "rule": "Structural/floor support remains visible unless explicit local foreground cut"
+    }
+  },
+  "anchors": {
+    "west_ground_entry": [
+      0,
+      0,
+      12
+    ],
+    "west_upper_door": [
+      0,
+      2.4,
+      3
+    ],
+    "north_work_exit": [
+      4,
+      0,
+      2
+    ],
+    "wheel_gate_opening": {
+      "plane_z": 7,
+      "x_range": [
+        3,
+        4.5
+      ],
+      "floor_y": 0
+    },
+    "south_entry": [
+      10,
+      0,
+      20
+    ],
+    "east_service_entry": [
+      26,
+      0,
+      12
+    ],
+    "boss": [
+      20.25,
+      0,
+      5.25
+    ],
+    "player_encounter_start": [
+      10.25,
+      0,
+      5.25
+    ],
+    "projectile_clear_line": [
+      [
+        10.25,
+        0.7,
+        5.25
+      ],
+      [
+        20.25,
+        0.7,
+        5.25
+      ]
+    ],
+    "public_bridge_pivot": [
+      14,
+      0.04,
+      24.5
+    ],
+    "bridge_rope_suggested": [
+      14,
+      1.025,
+      18.7
+    ],
+    "wheel_socket": [
+      20.25,
+      0,
+      3.25
+    ],
+    "bridge_rope_note": "V2 unchanged interior release fork. South standing point Z24.65 is 5.95m away, beyond420px/80. South facade remains actual blocking wall; root tests original range/input and true LOS."
+  },
+  "materials": "Existing packed project PBR only; no new image assets",
+  "local_adjustments": [
+    "West lean-to eave5.0/high6.1 retains >2.1m headroom over2.4m gallery; main eave6.6/ridge9.2 unchanged",
+    "Wheel pit proposed x19.7..20.8,z3..4 adjacent race; root must align actual water/wheel rules before acceptance",
+    "S2 upper landing ends atZ3 where flight starts; east L-apron and interior2x2 corner connect real west upper door without covering stair steps",
+    "S2 lower landing west/south/north return are actual retaining walls, not floor-region invisible boundaries",
+    "Zero-height .5x.5 wheel bearing island stands from pit bed-1.45 toY0; root uses actual support, not fake ground",
+    "Bridge release retains V2 Z18.7 instead of unsafe earlier20.3; pulley uses real south door aperture",
+    "Facade pilaster bays align Z0/5/10/15/20 with roof trusses; three short steam nozzles are below north gallery slab"
+  ],
+  "steam_nozzles": [
+    {
+      "id": "steam_0",
+      "position": [
+        10.5,
+        1.58,
+        2.17
+      ],
+      "direction": [
+        0,
+        -0.25,
+        0.97
+      ]
+    },
+    {
+      "id": "steam_1",
+      "position": [
+        16.0,
+        1.58,
+        2.17
+      ],
+      "direction": [
+        0,
+        -0.25,
+        0.97
+      ]
+    },
+    {
+      "id": "steam_2",
+      "position": [
+        21.5,
+        1.58,
+        2.17
+      ],
+      "direction": [
+        0,
+        -0.25,
+        0.97
+      ]
+    }
+  ],
+  "steam_geometry": {
+    "original_equipment_rect": [
+      8,
+      1.5,
+      16,
+      6.5
+    ],
+    "real_upper_cover": {
+      "rect": [
+        0,
+        0,
+        26,
+        2
+      ],
+      "underside_y": 2.1,
+      "top_y": 2.4
+    },
+    "note": "Any source water/wheel entering equipment region is subject to original steam. No event immunity. Upper gallery has real slab cover; root implements height/occlusion. No pipe crosses z5.25 projectile line."
+  },
+  "structural_notes": [
+    "Full main roof6.6/9.2 and full outer walls exist in GLB; never use permanent half-walls",
+    "Roof panels/trusses/foreground wall bays are separate semantic groups; no cross-bay material batching",
+    "No support post is placed on z5.25 between x10.25 and20.25",
+    "Empty water courses and wheel pit are actual floor cuts with beds below; no water or wheel/boss proxies exported",
+    "Manifest colliders include height and kind. Gallery slabs/stair steps are support volumes, NOT infinite 2D foot walls",
+    "Roof and gallery coarse surfaces are not automatically gameplay access; only listed walk surfaces/stair path are intended"
+  ],
+  "counts": {
+    "groups": 67,
+    "triangles": 183492,
+    "colliders": 244,
+    "surfaces": 22
+  }
+}

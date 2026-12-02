@@ -1,0 +1,14 @@
+{
+  "revision": "v3",
+  "screens": [
+    {
+      "can_cross_at_centre": true,
+      "id": "under-gallery",
+      "interaction_prompt": "",
+      "path": "D:/ma_less/reports/academy/waterhall/REVIEW-v3-6948b6bc-probe-under-gallery.png",
+      "position": "(12.0, 0.0, 1.0)"
+    }
+  ],
+  "type": "Independent actual-GPU stationary review, not movement tests",
+  "view_sha256": "6948b6bca0da6f193ce33739a705172f89195cd46f2d1125d7ce3cc7dbb51f16"
+}

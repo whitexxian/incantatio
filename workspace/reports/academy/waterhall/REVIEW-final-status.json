@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "model_revision": "v3",
+  "view_sha256": "3f143f9a33e2f2960bef15f92dd4f6ed331c9e7624c5a199b0a76376e8da4091",
+  "reviewer_changed_public_code_or_assets": false,
+  "basic_open_route_structure": "pass_with_scope",
+  "complete_architecture_experience_acceptance": "not_passed",
+  "art_acceptance": "not_passed",
+  "actual_glb_geometry_samples": {"checks": 10, "failures": 0},
+  "actual_rule_physics_log": {"checks": 63, "failures": 0, "file": "rules-final-out.log"},
+  "actual_entry_integration_log": {"checks": 7, "failures": 0},
+  "closed": ["S2 upper landing overlap", "wheel socket missing physical bearing", "unsafe south-shifted public rope", "S2 legal bottom station body occlusion"],
+  "remaining": ["under-gallery billboard silhouette still crossed by upper assembly", "machine/work-bay visual focus and functional identity", "east sample exit not evidenced as connected or explicitly closed", "material/light/exterior environment polish"],
+  "accepted_alternate_routes": ["freeze actual tailrace water", "self levitation across real tailrace"],
+  "manual_full_playthrough": "not_performed_by_reviewer",
+  "blender_images_count_as_godot_evidence": false
+}

@@ -1,0 +1,425 @@
+{
+  "glb_sha256": "d9e8062796caa85a96ef754b5a74f853e74867e7925f463e2bee898ce706cffe",
+  "bytes": 27296632,
+  "modules": 15,
+  "meshes": 135,
+  "images": 12,
+  "all_roots_identity": true,
+  "embedded_images": true,
+  "room16x65": {
+    "size": [
+      16,
+      6.5,
+      3.6
+    ],
+    "doors": [
+      {
+        "name": "south_west",
+        "center": [
+          -5.25,
+          -3.25,
+          0
+        ],
+        "width": 1.8,
+        "height": 2.55,
+        "direction": "south"
+      },
+      {
+        "name": "south_middle",
+        "center": [
+          0.25,
+          -3.25,
+          0
+        ],
+        "width": 1.8,
+        "height": 2.55,
+        "direction": "south"
+      },
+      {
+        "name": "west",
+        "center": [
+          -8,
+          0,
+          0
+        ],
+        "width": 1.8,
+        "height": 2.55,
+        "direction": "west"
+      },
+      {
+        "name": "east",
+        "center": [
+          8,
+          0,
+          0
+        ],
+        "width": 1.8,
+        "height": 2.55,
+        "direction": "east"
+      }
+    ],
+    "colliders": [
+      {
+        "name": "Floor_Foundation",
+        "center": [
+          0,
+          0,
+          -0.18
+        ],
+        "size": [
+          16.44,
+          6.94,
+          0.32
+        ]
+      },
+      {
+        "name": "North_LoadBearingPier",
+        "center": [
+          -7.455,
+          3.25,
+          1.725
+        ],
+        "size": [
+          1.4499999999999993,
+          0.38,
+          3.45
+        ]
+      },
+      {
+        "name": "North_UnderWindow",
+        "center": [
+          -6.0,
+          3.25,
+          0.62
+        ],
+        "size": [
+          1.4600000000000009,
+          0.38,
+          1.24
+        ]
+      },
+      {
+        "name": "North_LoadBearingPier",
+        "center": [
+          -4.5,
+          3.25,
+          1.725
+        ],
+        "size": [
+          1.5399999999999996,
+          0.38,
+          3.45
+        ]
+      },
+      {
+        "name": "North_UnderWindow",
+        "center": [
+          -3.0,
+          3.25,
+          0.62
+        ],
+        "size": [
+          1.46,
+          0.38,
+          1.24
+        ]
+      },
+      {
+        "name": "North_LoadBearingPier",
+        "center": [
+          -1.5,
+          3.25,
+          1.725
+        ],
+        "size": [
+          1.54,
+          0.38,
+          3.45
+        ]
+      },
+      {
+        "name": "North_UnderWindow",
+        "center": [
+          0.0,
+          3.25,
+          0.62
+        ],
+        "size": [
+          1.46,
+          0.38,
+          1.24
+        ]
+      },
+      {
+        "name": "North_LoadBearingPier",
+        "center": [
+          1.5,
+          3.25,
+          1.725
+        ],
+        "size": [
+          1.54,
+          0.38,
+          3.45
+        ]
+      },
+      {
+        "name": "North_UnderWindow",
+        "center": [
+          3.0,
+          3.25,
+          0.62
+        ],
+        "size": [
+          1.46,
+          0.38,
+          1.24
+        ]
+      },
+      {
+        "name": "North_LoadBearingPier",
+        "center": [
+          4.5,
+          3.25,
+          1.725
+        ],
+        "size": [
+          1.5399999999999996,
+          0.38,
+          3.45
+        ]
+      },
+      {
+        "name": "North_UnderWindow",
+        "center": [
+          6.0,
+          3.25,
+          0.62
+        ],
+        "size": [
+          1.4600000000000009,
+          0.38,
+          1.24
+        ]
+      },
+      {
+        "name": "North_EndPier",
+        "center": [
+          7.455,
+          3.25,
+          1.725
+        ],
+        "size": [
+          1.4499999999999993,
+          0.38,
+          3.45
+        ]
+      },
+      {
+        "name": "North_StonePilaster",
+        "center": [
+          -7.85,
+          3.04,
+          1.68
+        ],
+        "size": [
+          0.25,
+          0.34,
+          3.32
+        ]
+      },
+      {
+        "name": "North_StonePilaster",
+        "center": [
+          -4.5,
+          3.04,
+          1.68
+        ],
+        "size": [
+          0.25,
+          0.34,
+          3.32
+        ]
+      },
+      {
+        "name": "North_StonePilaster",
+        "center": [
+          -1.5,
+          3.04,
+          1.68
+        ],
+        "size": [
+          0.25,
+          0.34,
+          3.32
+        ]
+      },
+      {
+        "name": "North_StonePilaster",
+        "center": [
+          1.5,
+          3.04,
+          1.68
+        ],
+        "size": [
+          0.25,
+          0.34,
+          3.32
+        ]
+      },
+      {
+        "name": "North_StonePilaster",
+        "center": [
+          4.5,
+          3.04,
+          1.68
+        ],
+        "size": [
+          0.25,
+          0.34,
+          3.32
+        ]
+      },
+      {
+        "name": "North_StonePilaster",
+        "center": [
+          7.85,
+          3.04,
+          1.68
+        ],
+        "size": [
+          0.25,
+          0.34,
+          3.32
+        ]
+      },
+      {
+        "name": "Side_Masonry",
+        "center": [
+          -8.0,
+          -2.135,
+          0.325
+        ],
+        "size": [
+          0.38,
+          2.23,
+          0.65
+        ]
+      },
+      {
+        "name": "Side_Masonry",
+        "center": [
+          -8.0,
+          2.135,
+          1.725
+        ],
+        "size": [
+          0.38,
+          2.23,
+          3.45
+        ]
+      },
+      {
+        "name": "SidePortalJamb",
+        "center": [
+          -8.0,
+          -1.02,
+          1.1
+        ],
+        "size": [
+          0.4,
+          0.23,
+          2.2
+        ]
+      },
+      {
+        "name": "SidePortalJamb",
+        "center": [
+          -8.0,
+          1.02,
+          1.1
+        ],
+        "size": [
+          0.4,
+          0.23,
+          2.2
+        ]
+      },
+      {
+        "name": "Side_Masonry",
+        "center": [
+          8.0,
+          -2.135,
+          0.325
+        ],
+        "size": [
+          0.38,
+          2.23,
+          0.65
+        ]
+      },
+      {
+        "name": "Side_Masonry",
+        "center": [
+          8.0,
+          2.135,
+          1.725
+        ],
+        "size": [
+          0.38,
+          2.23,
+          3.45
+        ]
+      },
+      {
+        "name": "SidePortalJamb",
+        "center": [
+          8.0,
+          -1.02,
+          1.1
+        ],
+        "size": [
+          0.4,
+          0.23,
+          2.2
+        ]
+      },
+      {
+        "name": "SidePortalJamb",
+        "center": [
+          8.0,
+          1.02,
+          1.1
+        ],
+        "size": [
+          0.4,
+          0.23,
+          2.2
+        ]
+      }
+    ],
+    "root": "RoomShell16x65",
+    "south_front_open": true,
+    "south_wall_assembly": "Canonical32x13/80m classroom; north wall Y=3.25, open south Y=-3.25. Assemble SouthWall2/4 and DoorFrame per course.",
+    "bounds": {
+      "min": [
+        -8.300000190734863,
+        -3.4700000286102295,
+        -0.3400000035762787
+      ],
+      "max": [
+        8.299999237060547,
+        3.5350000858306885,
+        3.5799999237060547
+      ]
+    },
+    "mesh_count": 17,
+    "triangles": 100696,
+    "render_layers": [
+      "EastWall",
+      "Floor",
+      "NorthWall",
+      "WestWall"
+    ]
+  }
+}
