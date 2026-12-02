@@ -1,0 +1,13 @@
+{
+  "units": "m",
+  "source": "D:\\ma_less\\versions\\academy-continuous\\art\\waterworks_architecture.py",
+  "modules": [
+    "PumpRoomShell",
+    "PumpWall4",
+    "PumpCutWall4",
+    "PumpButtress",
+    "PumpEave4"
+  ],
+  "materials": "original source normal map + new cool stone/iron/slate PBR; no AI imagery",
+  "collision_change": false
+}

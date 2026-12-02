@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/interiors/retro/atlas_16x.png" id="1_mago7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ns410"]
+atlas = ExtResource("1_mago7")
+region = Rect2(416, 176, 32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h1j6e"]
+size = Vector2(28, 11)
+
+[node name="ReturnLedger" type="Sprite2D" unique_id=1118204931]
+texture_filter = 1
+texture = SubResource("AtlasTexture_ns410")
+centered = false
+offset = Vector2(-16, -29)
+metadata/module_id = "return_ledger"
+metadata/pack = "retro"
+
+[node name="Footprint" type="StaticBody2D" parent="." unique_id=423678462]
+
+[node name="_CollisionShape2D_795" type="CollisionShape2D" parent="Footprint" unique_id=1957762048]
+position = Vector2(0, -4.5)
+shape = SubResource("RectangleShape2D_h1j6e")

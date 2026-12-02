@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "source": "art/build_academy_props.py",
+  "blend": "art/academy_props.blend",
+  "glb": "assets/models/academy_props.glb",
+  "units": "meters",
+  "Blender_axes": "X right,Y back,Z up",
+  "Godot_axes": "X right,Y up,Z front; glTF handles conversion",
+  "canonical_pixels_per_meter": 80,
+  "root_contract": "Each semantic root has identity transform and local origin(0,0,0), height controlled externally",
+  "modules": {
+    "Crate": {
+      "description": "Framed wooden crate, separate slats, corner nails and lid straps",
+      "semantic_kind": "arca",
+      "editable_parts": 44,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.27649998664855957,
+        -0.2639999985694885,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.27649998664855957,
+        0.2639999985694885,
+        0.5094999670982361
+      ],
+      "size_xyz": [
+        0.5529999732971191,
+        0.527999997138977,
+        0.5094999670982361
+      ],
+      "triangles": 10288
+    },
+    "Book": {
+      "description": "Leather binding, page layers, spine ribs, embossed corners and clasp",
+      "semantic_kind": "liber",
+      "editable_parts": 16,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.18050000071525574,
+        -0.125,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.17649999260902405,
+        0.125,
+        0.07000000029802322
+      ],
+      "size_xyz": [
+        0.3569999933242798,
+        0.25,
+        0.07000000029802322
+      ],
+      "triangles": 3008
+    },
+    "StoneCube": {
+      "description": "Hand-hewn chamfered block with top facet and shallow fissures",
+      "semantic_kind": "cubus",
+      "editable_parts": 4,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.25,
+        -0.2549997568130493,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.25,
+        0.25,
+        0.5040000081062317
+      ],
+      "size_xyz": [
+        0.5,
+        0.5049997568130493,
+        0.5040000081062317
+      ],
+      "triangles": 472
+    },
+    "IceCube": {
+      "description": "Chamfered translucent shell, internal fracture plane and veins",
+      "semantic_kind": "cubus",
+      "editable_parts": 5,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.25,
+        -0.26099011301994324,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.25,
+        0.25,
+        0.5049996972084045
+      ],
+      "size_xyz": [
+        0.5,
+        0.5109901130199432,
+        0.5049996972084045
+      ],
+      "triangles": 488
+    },
+    "IronSphere": {
+      "description": "Metal sphere, equator/meridian bands and rivets",
+      "semantic_kind": "sphaera",
+      "editable_parts": 11,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.14999999105930328,
+        -0.14999999105930328,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.14999999105930328,
+        0.14999999105930328,
+        0.2980000078678131
+      ],
+      "size_xyz": [
+        0.29999998211860657,
+        0.29999998211860657,
+        0.2980000078678131
+      ],
+      "triangles": 6008
+    },
+    "WoodSphere": {
+      "description": "Wood sphere, dark retaining hoops and brass studs",
+      "semantic_kind": "sphaera",
+      "editable_parts": 11,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.14999999105930328,
+        -0.14999999105930328,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.14999999105930328,
+        0.14999999105930328,
+        0.2980000078678131
+      ],
+      "size_xyz": [
+        0.29999998211860657,
+        0.29999998211860657,
+        0.2980000078678131
+      ],
+      "triangles": 6008
+    },
+    "StoneSphere": {
+      "description": "Faceted polished stone ball with mineral seam",
+      "semantic_kind": "sphaera",
+      "editable_parts": 2,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.15000000596046448,
+        -0.15000000596046448,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.15000000596046448,
+        0.15000000596046448,
+        0.30000001192092896
+      ],
+      "size_xyz": [
+        0.30000001192092896,
+        0.30000001192092896,
+        0.30000001192092896
+      ],
+      "triangles": 384
+    },
+    "Barrier": {
+      "description": "Slatted wood barricade with frame, nails and diagonal reinforcement",
+      "semantic_kind": "obex",
+      "editable_parts": 16,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.24500000476837158,
+        -0.09000000357627869,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.24500000476837158,
+        0.06499999761581421,
+        1.0
+      ],
+      "size_xyz": [
+        0.49000000953674316,
+        0.1550000011920929,
+        1.0
+      ],
+      "triangles": 4144
+    },
+    "TargetDummy": {
+      "description": "Turned wooden training mannequin with head, arms and chest rings",
+      "semantic_kind": "simulacrum",
+      "editable_parts": 16,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.22800001502037048,
+        -0.20999999344348907,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.22800001502037048,
+        0.20999999344348907,
+        1.1999999284744263
+      ],
+      "size_xyz": [
+        0.45600003004074097,
+        0.41999998688697815,
+        1.1999999284744263
+      ],
+      "triangles": 8500
+    },
+    "IronDummy": {
+      "description": "Matching metal training mannequin with metal fittings",
+      "semantic_kind": "simulacrum",
+      "editable_parts": 16,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.22800001502037048,
+        -0.20999999344348907,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.22800001502037048,
+        0.20999999344348907,
+        1.1999999284744263
+      ],
+      "size_xyz": [
+        0.45600003004074097,
+        0.41999998688697815,
+        1.1999999284744263
+      ],
+      "triangles": 8500
+    },
+    "Rope": {
+      "description": "Three real helically wound strands with bound ends",
+      "semantic_kind": "funis",
+      "editable_parts": 5,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.026000000536441803,
+        -0.026000000536441803,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.026000000536441803,
+        0.026000000536441803,
+        0.6643065810203552
+      ],
+      "size_xyz": [
+        0.052000001072883606,
+        0.052000001072883606,
+        0.6643065810203552
+      ],
+      "triangles": 8960
+    },
+    "Brazier": {
+      "description": "Three-foot brass bowl with stabilizer, flutes and ember geometry",
+      "semantic_kind": "lucerna",
+      "editable_parts": 19,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.24700000882148743,
+        -0.24700000882148743,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.24700000882148743,
+        0.24700000882148743,
+        0.5850000381469727
+      ],
+      "size_xyz": [
+        0.49400001764297485,
+        0.49400001764297485,
+        0.5850000381469727
+      ],
+      "triangles": 8228
+    },
+    "ReturnTray": {
+      "description": "Low teal-lined return tray, brass corners and continuous raised rim",
+      "semantic_kind": "return_zone",
+      "editable_parts": 14,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.44999998807907104,
+        -0.3499999940395355,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.44999998807907104,
+        0.3499999940395355,
+        0.06679999828338623
+      ],
+      "size_xyz": [
+        0.8999999761581421,
+        0.699999988079071,
+        0.06679999828338623
+      ],
+      "triangles": 3144
+    },
+    "Plate": {
+      "description": "Pressure inset with ribs, screws and framed low plinth",
+      "semantic_kind": "pressure_plate",
+      "editable_parts": 13,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.44999998807907104,
+        -0.3499999940395355,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.44999998807907104,
+        0.3499999940395355,
+        0.06679999828338623
+      ],
+      "size_xyz": [
+        0.8999999761581421,
+        0.699999988079071,
+        0.06679999828338623
+      ],
+      "triangles": 3452
+    },
+    "Gate": {
+      "description": "Sliding iron-bar portcullis leaf, framed rails and lock",
+      "semantic_kind": "gate",
+      "editable_parts": 33,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.75,
+        -0.14300000667572021,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.75,
+        0.07000000029802322,
+        2.299999952316284
+      ],
+      "size_xyz": [
+        1.5,
+        0.21300000697374344,
+        2.299999952316284
+      ],
+      "triangles": 11132
+    },
+    "Crystal": {
+      "description": "Six-sided quartz with long facets, independent movable origin",
+      "semantic_kind": "crystal",
+      "editable_parts": 1,
+      "root_origin": [
+        0,
+        0,
+        0
+      ],
+      "bbox_min_xyz": [
+        -0.14000000059604645,
+        -0.12124355882406235,
+        0.0
+      ],
+      "bbox_max_xyz": [
+        0.14000000059604645,
+        0.12124355882406235,
+        0.4000000059604645
+      ],
+      "size_xyz": [
+        0.2800000011920929,
+        0.2424871176481247,
+        0.4000000059604645
+      ],
+      "triangles": 24
+    }
+  },
+  "runtime_mesh_groups": 51,
+  "external_assets": [],
+  "materials": "Inherited common.py palette and existing packed PNGs; local ice/iron variants only",
+  "validation": {
+    "semantic_roots": 16,
+    "root_identity_transforms": true,
+    "all_min_z_zero": true,
+    "glb_sha256": "d22e7d51fdffc28f367b7b940c9b3e0a869511613595bbcfafe2ab91a3cd788d",
+    "bytes": 4297532,
+    "images_embedded": true,
+    "alpha_blend_materials": [
+      "academy_ice"
+    ]
+  }
+}

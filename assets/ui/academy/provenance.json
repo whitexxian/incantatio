@@ -1,0 +1,27 @@
+{
+  "skill": "pixel-art-ui",
+  "backend": "native",
+  "spec": "pixel-art/ui-rebuild/ui.json",
+  "source_1x_sha256": "ed7d9f18abe0ebd8723ad14fca2772ef87072d3338f1ef70a166ae655e906df1",
+  "engine_scale": 2,
+  "alpha": "binary",
+  "palette": {
+    "a": "#211b2c",
+    "b": "#302638",
+    "c": "#423344",
+    "d": "#76525b",
+    "e": "#b9855f",
+    "f": "#e2b47a",
+    "g": "#ead5ac",
+    "h": "#fff0cc",
+    "i": "#548d9b",
+    "j": "#8ad3ce",
+    "k": "#a14c68",
+    "l": "#df8c91",
+    "m": "#162635",
+    "n": "#779768",
+    "o": "#6c6875",
+    "p": "#b6a18d"
+  },
+  "not_old_generated_art": true
+}

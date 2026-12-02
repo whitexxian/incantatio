@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/interiors/academy/props.png" id="1_lhkqt"]
+
+[resource]
+atlas = ExtResource("1_lhkqt")
+region = Rect2(64, 64, 32, 32)

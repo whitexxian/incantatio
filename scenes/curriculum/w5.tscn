@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[node name="Room" type="Node2D"]
+
+[node name="Fixtures" type="Node2D" parent="."]
+
+[node name="CourseExit" type="Marker2D" parent="Fixtures"]
+position = Vector2(1136, 504)

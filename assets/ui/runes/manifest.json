@@ -1,0 +1,510 @@
+{
+  "words": {
+    "leva": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "primary": true,
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    "trahe": {
+      "frame": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "primary": true,
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    "iace": {
+      "frame": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "primary": true,
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    "muta": {
+      "frame": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "primary": true,
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    "crea": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "primary": true,
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    "solve": {
+      "frame": {
+        "x": 80,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "primary": true,
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ]
+    },
+    "ego": {
+      "frame": {
+        "x": 0,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "hic": {
+      "frame": {
+        "x": 16,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "hostis": {
+      "frame": {
+        "x": 32,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "liber": {
+      "frame": {
+        "x": 48,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "res": {
+      "frame": {
+        "x": 64,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "arca": {
+      "frame": {
+        "x": 80,
+        "y": 16,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "sphaera": {
+      "frame": {
+        "x": 0,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "cubus": {
+      "frame": {
+        "x": 16,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "lucerna": {
+      "frame": {
+        "x": 32,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "charta": {
+      "frame": {
+        "x": 48,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "lignum": {
+      "frame": {
+        "x": 64,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "lapis": {
+      "frame": {
+        "x": 80,
+        "y": 32,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "ferrum": {
+      "frame": {
+        "x": 0,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "glacies": {
+      "frame": {
+        "x": 16,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "ardens": {
+      "frame": {
+        "x": 32,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "gelidus": {
+      "frame": {
+        "x": 48,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "levis": {
+      "frame": {
+        "x": 64,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "gravis": {
+      "frame": {
+        "x": 80,
+        "y": 48,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "magnes": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "omnis": {
+      "frame": {
+        "x": 16,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "non": {
+      "frame": {
+        "x": 32,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "et": {
+      "frame": {
+        "x": 48,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "prope": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "in": {
+      "frame": {
+        "x": 80,
+        "y": 64,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "ad": {
+      "frame": {
+        "x": 0,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "ab": {
+      "frame": {
+        "x": 16,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    },
+    "super": {
+      "frame": {
+        "x": 32,
+        "y": 80,
+        "w": 16,
+        "h": 16
+      },
+      "primary": false,
+      "crop": [
+        4,
+        2,
+        8,
+        12
+      ]
+    }
+  },
+  "source": "pixel-art/rune-alphabet/build.py",
+  "skill": "pixel-art-studio",
+  "palette": [
+    "#e2b47a",
+    "#fff0cc",
+    "#8ad3ce",
+    "#b6a18d"
+  ],
+  "native_pixel_scale": 1,
+  "runtime_pixel_scale": 2,
+  "sha256": "a95fa933b71cfa5a47f6480d21e7c76d82deee53f82be5a9d8ad8861cae1eaac"
+}

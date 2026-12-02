@@ -1,0 +1,15 @@
+{
+  "bounds": {
+    "__academy_type": "Rect2",
+    "value": [
+      0.0,
+      0.0,
+      1120.0,
+      640.0
+    ]
+  },
+  "extra_collisions": [],
+  "id": "d2",
+  "schema": 1,
+  "source": "academy/room_view.gd"
+}

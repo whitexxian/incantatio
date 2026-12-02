@@ -1,0 +1,48 @@
+{
+  "canonical_project": "versions/academy-continuous",
+  "legacy_policy": "versions/asset-archive is a frozen regression baseline, not a second development rule source; never copy it over chapter extensions",
+  "reason": "chapter water, wheel, rope and flowing semantics intentionally extend the old baseline",
+  "files": {
+    "scripts/magic/lex.gd": {
+      "current_sha256": "ee8fee5cd54cc11f876abf4e40c507a1efb678871821002a34f129989d974e26",
+      "legacy_sha256": "f85c584199fab27352bc9705ba26c3cd69327419126c2f8ec3973c2ba3640fa1",
+      "different_from_legacy": true
+    },
+    "scripts/magic/parser.gd": {
+      "current_sha256": "9cd5918f18689ce441a9443c8545273defc617c585eac351f738b3737a5da7d8",
+      "legacy_sha256": "13c72cc14c5171f43c5e5e8e191af584421a8acdb5748f7d0a6dff4909a70fc0",
+      "different_from_legacy": true
+    },
+    "scripts/magic/magic.gd": {
+      "current_sha256": "b49842f4defb29f91d41561d6372669509aecf4c630975b8a31892c56d104c19",
+      "legacy_sha256": "fe8b3b9156d13fdf9155c21f6c6db531361296386e8acd672eeadeaa02f97e05",
+      "different_from_legacy": true,
+      "study_adaptation": {
+        "date": "2026-12-02",
+        "flag": "uniform_cast_range",
+        "behavior": "Opt-in creation destination range check; ordinary levels retain prior behavior. waterhall study uses420px.",
+        "backup": "versions/baselines/waterhall-range-20261202/magic.gd"
+      }
+    },
+    "scripts/world/magic_object.gd": {
+      "current_sha256": "d536e50d22256a97555802800a052f8cca20ff65e7885e8dd0c58623086e2edb",
+      "legacy_sha256": "96a5b98e232ce825287176b48294302a46219c7d9a54bc3d1117ce21defdf0e6",
+      "different_from_legacy": true
+    },
+    "scripts/world/wizard.gd": {
+      "current_sha256": "7cc76983639c289d8cc026192f7ca7a58dc2c5401a0131effa7fce56992dccc4",
+      "legacy_sha256": "7cc76983639c289d8cc026192f7ca7a58dc2c5401a0131effa7fce56992dccc4",
+      "different_from_legacy": false
+    },
+    "scripts/world/world.gd": {
+      "current_sha256": "c7538ea3e4e13225abb95978911c6316146aa69446416257fd0f2c3f3b630282",
+      "legacy_sha256": "c7538ea3e4e13225abb95978911c6316146aa69446416257fd0f2c3f3b630282",
+      "different_from_legacy": false
+    },
+    "scripts/ai/duel_ai.gd": {
+      "current_sha256": "c83bc563d978ac23c820f9ea704efc79cb1b990808f6f2ff79c070ce85a86be4",
+      "legacy_sha256": "c83bc563d978ac23c820f9ea704efc79cb1b990808f6f2ff79c070ce85a86be4",
+      "different_from_legacy": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "units": "metres",
+  "coordinates": "Godot room-local X right, Y up, Z south",
+  "source": "academy/advanced_room_decor.gd",
+  "runtime_bitmap_inputs": [],
+  "reused_assets": {
+    "furniture": ["Library_West_North", "Alchemy_Workbench", "Desk_Study_A", "Desk_Study_A_chair", "Desk_Study_B"],
+    "decor": ["AlchemyKit", "StudyTrinkets", "ReadingLamp", "WallSconce", "Planter"],
+    "architecture": "Existing authored room shell, floor modules and pit border; populated by RoomView."
+  },
+  "dedicated_supplements": [
+    {"room":"l10","name":"SortingInlay/SortingScale","method":"Godot BoxMesh authored in source","purpose":"Flush brass Z / blue Y classification borders. Exact live zone bounds, no colliders.","height":0.016,"border_width":0.045},
+    {"room":"l11","name":"MagneticDeckSolid/Lip/FrontLip/Course/Joint","method":"Godot BoxMesh authored in source","purpose":"Solid dark retaining body and continuous pale top border, no added support collision.","top_rule_height":0.6375,"west_edge":8.25,"front":5.538461538,"east_edge":12.0},
+    {"room":"l11","name":"MagnetAnchoringSocket/Clamp","method":"Godot BoxMesh authored in source","purpose":"Low fixture around original anchored iron cube. Never duplicates the target object."},
+    {"room":"l12","name":"ExcavationWall/End/Coping","method":"Godot BoxMesh authored in source","purpose":"Vertical excavation walls below canonical pit. Narrow coping remains on solid banks.","left":4.5,"right":6.375,"near":7.3846153846,"far":0.6153846154,"bottom_rule_height":-1.5}
+  ],
+  "limitations":"Dedicated BoxMesh supplements are editable source geometry with flat PBR colors, not new bpy furniture or downloaded assets. No AI image is loaded into the renderer. Further bevel/material refinement remains open after composition review."
+}

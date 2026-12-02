@@ -1,0 +1,16 @@
+{
+  "source": "pixel-art/room-contact/build.py",
+  "skill": "pixel-art-studio",
+  "native_size": [
+    16,
+    16
+  ],
+  "display_scale": 2,
+  "palette": [
+    "#472d3c",
+    "#5e3643"
+  ],
+  "purpose": "small furniture contact only, not terrain",
+  "sha256": "6b3a4a438809c99827f2dc8ed801b36c8fd5db03bba5b6a999df5d25c6c34348",
+  "ai_image_tool_used": false
+}

@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/interiors/retro/atlas_16x.png" id="1_urcby"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wep6y"]
+atlas = ExtResource("1_urcby")
+region = Rect2(192, 112, 48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pxd5m"]
+size = Vector2(44, 11)
+
+[node name="ManuscriptDesk" type="Sprite2D" unique_id=979698098]
+texture_filter = 1
+texture = SubResource("AtlasTexture_wep6y")
+centered = false
+offset = Vector2(-24, -40)
+metadata/module_id = "manuscript_desk"
+metadata/pack = "retro"
+
+[node name="Footprint" type="StaticBody2D" parent="." unique_id=583688331]
+
+[node name="_CollisionShape2D_793" type="CollisionShape2D" parent="Footprint" unique_id=1480462054]
+position = Vector2(0, -4.5)
+shape = SubResource("RectangleShape2D_pxd5m")

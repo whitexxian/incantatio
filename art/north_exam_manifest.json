@@ -1,0 +1,95 @@
+{
+  "units": "m",
+  "coordinates": "Blender(x,y,z) -> Godot(x,z,-y)",
+  "sources": [
+    "architecture.blend",
+    "furniture.blend",
+    "props.blend"
+  ],
+  "assets": {
+    "NorthExamWall12": {
+      "glb": "north_exam_wall.glb",
+      "source": "north_exam_wall.blend",
+      "mesh_count": 18,
+      "triangles": 54972,
+      "bounds_blender": {
+        "min": [
+          0.0,
+          -0.49000000953674316,
+          0.0
+        ],
+        "max": [
+          12.0,
+          0.3100000023841858,
+          3.450000047683716
+        ]
+      }
+    },
+    "GalleryRamp": {
+      "glb": "gallery_ramp.glb",
+      "source": "north_exam_gallery_ramp.blend",
+      "mesh_count": 4,
+      "triangles": 5352,
+      "bounds_blender": {
+        "min": [
+          -0.9000000357627869,
+          0.0,
+          -0.11999999731779099
+        ],
+        "max": [
+          0.8999999761581421,
+          1.5,
+          1.044705867767334
+        ]
+      }
+    },
+    "StageShellL2": {
+      "glb": "north_exam_stage.glb",
+      "source": "north_exam_stage.blend",
+      "mesh_count": 3,
+      "triangles": 3104,
+      "bounds_blender": {
+        "min": [
+          8.25,
+          -4.92307710647583,
+          0.0
+        ],
+        "max": [
+          12.0,
+          0.0,
+          0.5404999852180481
+        ]
+      }
+    }
+  },
+  "contract": {
+    "wall_width": 12,
+    "wall_height": 3.45,
+    "door_center_x": 10.3125,
+    "door_clear_width": 1.8,
+    "door_threshold": 0.5375,
+    "door_spring": 2.3175,
+    "door_arch_top": 3.2175,
+    "hinges": [
+      "DoorLeafL",
+      "DoorLeafR"
+    ],
+    "ramp_ground_height_godot": "0.5375 * (1 + local_z / 1.5), local_z in [-1.5, 0]",
+    "ramp_clear_width": 1.6,
+    "stage": {
+      "root": "StageShellL2",
+      "x": [
+        8.25,
+        12
+      ],
+      "godot_z": [
+        0,
+        4.923076923
+      ],
+      "base_top": 0.4975,
+      "coping_top": 0.5405,
+      "coping_width": 0.1,
+      "gameplay_height": 0.5375
+    }
+  }
+}

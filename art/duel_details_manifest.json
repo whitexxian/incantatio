@@ -1,0 +1,40 @@
+{
+  "units": "metres",
+  "coordinate": "Blender Z-up, Godot (x,z,-y)",
+  "source": "art/duel_build_details.py",
+  "modules": {
+    "ObservationBench": {
+      "parts": 15,
+      "collision": "none; boundary-only visual"
+    },
+    "AcademyPennant": {
+      "parts": 8,
+      "collision": "none; boundary-only visual"
+    },
+    "GreenhouseBay": {
+      "parts": 25,
+      "collision": "none; boundary-only visual"
+    },
+    "CultivationTrough": {
+      "parts": 41,
+      "collision": "none; boundary-only visual"
+    },
+    "ReviewDrape": {
+      "parts": 3,
+      "collision": "none; boundary-only visual"
+    },
+    "AssessorDais": {
+      "parts": 2,
+      "collision": "none; boundary-only visual"
+    },
+    "PublicDirectory": {
+      "parts": 12,
+      "collision": "none; boundary-only visual"
+    },
+    "PublicArmillary": {
+      "parts": 67,
+      "collision": "none; boundary-only visual",
+      "source": "art/props.blend accepted HD-2D sample; original mesh and material extraction"
+    }
+  }
+}

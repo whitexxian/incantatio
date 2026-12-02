@@ -1,0 +1,22 @@
+.godot/
+.idea/
+*.exe
+*.zip
+*.7z
+*.pck
+*.log
+*.tmp
+*.blend
+*.blend1
+*.bak
+dist/
+build/
+release/
+reports/
+saves/
+.runtime/
+.music-*/
+__pycache__/
+export_credentials.cfg
+# 美术导出中间产物：运行时只读取 art/rooms/*-layout.json
+art/rooms/*.glb

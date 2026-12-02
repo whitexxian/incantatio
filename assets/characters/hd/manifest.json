@@ -1,0 +1,590 @@
+{
+  "cell": [
+    48,
+    52
+  ],
+  "source": "pixel-art/hd2d-characters/build.py",
+  "palette": {
+    "ink": "#231f31",
+    "edge": "#44313e",
+    "fur0": "#50323a",
+    "fur1": "#70484a",
+    "fur2": "#94675e",
+    "fur3": "#be9278",
+    "cream0": "#ad8b72",
+    "cream1": "#d4b391",
+    "cream2": "#f0d4a8",
+    "cream3": "#ffe8bb",
+    "teal0": "#193d48",
+    "teal1": "#285c66",
+    "teal2": "#3f7f87",
+    "teal3": "#6fb0ae",
+    "cyan": "#a5e3d8",
+    "leather0": "#382c37",
+    "leather1": "#58404a",
+    "leather2": "#7b5657",
+    "leather3": "#a07865",
+    "gold0": "#806544",
+    "gold1": "#b4955f",
+    "gold2": "#e4c88c",
+    "purple0": "#352a47",
+    "purple1": "#4d3a60",
+    "purple2": "#675079",
+    "purple3": "#88709a",
+    "purple4": "#aa90b6",
+    "staff": "#8f7360",
+    "gray0": "#64707b",
+    "gray1": "#aab2b6",
+    "skin0": "#b18b74",
+    "skin1": "#dab594"
+  },
+  "origin": [
+    24,
+    50
+  ],
+  "cat": {
+    "file": "apprentice_48.png",
+    "columns": 10,
+    "frames": [
+      {
+        "row": 0,
+        "frame": 0,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 1,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 2,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 3,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 4,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 5,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 6,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 7,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 8,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 0,
+        "frame": 9,
+        "bbox": [
+          9,
+          2,
+          39,
+          49
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 0,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 1,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 2,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 3,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 4,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 5,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 6,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 7,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 8,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 1,
+        "frame": 9,
+        "bbox": [
+          9,
+          2,
+          39,
+          49
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 0,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 1,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 2,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 3,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 4,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 5,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 6,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 7,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 8,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 2,
+        "frame": 9,
+        "bbox": [
+          9,
+          2,
+          39,
+          49
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 0,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 1,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 2,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 3,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 4,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 5,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 6,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 7,
+        "bbox": [
+          9,
+          2,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 8,
+        "bbox": [
+          9,
+          3,
+          39,
+          51
+        ],
+        "colors": 20
+      },
+      {
+        "row": 3,
+        "frame": 9,
+        "bbox": [
+          9,
+          2,
+          39,
+          49
+        ],
+        "colors": 20
+      }
+    ]
+  },
+  "mentor": {
+    "file": "mentor_48.png",
+    "columns": 2,
+    "frames": [
+      {
+        "row": 0,
+        "frame": 0,
+        "bbox": [
+          10,
+          4,
+          42,
+          51
+        ],
+        "colors": 17
+      },
+      {
+        "row": 0,
+        "frame": 1,
+        "bbox": [
+          10,
+          4,
+          42,
+          51
+        ],
+        "colors": 17
+      },
+      {
+        "row": 1,
+        "frame": 0,
+        "bbox": [
+          6,
+          4,
+          38,
+          51
+        ],
+        "colors": 17
+      },
+      {
+        "row": 1,
+        "frame": 1,
+        "bbox": [
+          6,
+          4,
+          38,
+          51
+        ],
+        "colors": 17
+      },
+      {
+        "row": 2,
+        "frame": 0,
+        "bbox": [
+          10,
+          4,
+          42,
+          51
+        ],
+        "colors": 17
+      },
+      {
+        "row": 2,
+        "frame": 1,
+        "bbox": [
+          10,
+          4,
+          42,
+          51
+        ],
+        "colors": 17
+      },
+      {
+        "row": 3,
+        "frame": 0,
+        "bbox": [
+          10,
+          4,
+          42,
+          51
+        ],
+        "colors": 13
+      },
+      {
+        "row": 3,
+        "frame": 1,
+        "bbox": [
+          10,
+          4,
+          42,
+          51
+        ],
+        "colors": 13
+      }
+    ]
+  },
+  "timing": {
+    "walk_fps": 9,
+    "idle_cast_fps": 7
+  },
+  "method": "native hand-authored clusters; original image pixels never read by drawing script"
+}

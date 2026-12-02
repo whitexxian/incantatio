@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Library_West_North",
+    "center": [
+      -4.57,
+      2.72,
+      1.3
+    ],
+    "size": [
+      0.66,
+      1.91,
+      2.6
+    ]
+  },
+  {
+    "name": "Library_West_South",
+    "center": [
+      -4.57,
+      0.74,
+      1.3
+    ],
+    "size": [
+      0.66,
+      1.91,
+      2.6
+    ]
+  },
+  {
+    "name": "Desk_Study_A",
+    "center": [
+      -3.02,
+      -0.98,
+      0.44
+    ],
+    "size": [
+      1.5,
+      0.8,
+      0.88
+    ]
+  },
+  {
+    "name": "Desk_Study_A_chair",
+    "center": [
+      -3.02,
+      -1.76,
+      0.47
+    ],
+    "size": [
+      0.52,
+      0.53,
+      0.94
+    ]
+  },
+  {
+    "name": "Desk_Study_B",
+    "center": [
+      2.9,
+      -2.1,
+      0.44
+    ],
+    "size": [
+      1.5,
+      0.8,
+      0.88
+    ]
+  },
+  {
+    "name": "Desk_Study_B_chair",
+    "center": [
+      2.9,
+      -2.88,
+      0.47
+    ],
+    "size": [
+      0.52,
+      0.53,
+      0.94
+    ]
+  },
+  {
+    "name": "Teacher_Lectern",
+    "center": [
+      -1.6,
+      2.5,
+      0.64
+    ],
+    "size": [
+      0.91,
+      0.67,
+      1.28
+    ]
+  },
+  {
+    "name": "Alchemy_Workbench",
+    "center": [
+      3.35,
+      2.91,
+      0.54
+    ],
+    "size": [
+      2.66,
+      0.92,
+      1.08
+    ]
+  }
+]

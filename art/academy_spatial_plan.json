@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "phase": "concept and spatial specification; current functional baseline is separate",
+  "camera": {
+    "elevation": 55,
+    "projection": "orthographic",
+    "height_m": 1.4
+  },
+  "corridor_width_m": 4,
+  "doors": "south room edge opens into cross gallery; cross gallery joins central spine",
+  "rooms": [
+    {
+      "id": "l1",
+      "name": "第一句咒语·档案研习室",
+      "bay": 1,
+      "side": "west",
+      "bounds_m": [
+        -12,
+        -8,
+        10,
+        8
+      ],
+      "door_center_m": [
+        -7.0,
+        0
+      ],
+      "previous": null,
+      "status": "approved existing sample layout"
+    },
+    {
+      "id": "l2",
+      "name": "高处的门·夹层阅览室",
+      "bay": 1,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -8,
+        12,
+        8
+      ],
+      "door_center_m": [
+        8.0,
+        0
+      ],
+      "previous": "l1",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l3",
+      "name": "群体牵引·藏书整理厅",
+      "bay": 2,
+      "side": "west",
+      "bounds_m": [
+        -14,
+        -19,
+        12,
+        8
+      ],
+      "door_center_m": [
+        -8.0,
+        -11
+      ],
+      "previous": "l2",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l4",
+      "name": "质量炼金·配重实验室",
+      "bay": 2,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -19,
+        12,
+        8
+      ],
+      "door_center_m": [
+        8.0,
+        -11
+      ],
+      "previous": "l3",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l5",
+      "name": "材质与通行·物料库",
+      "bay": 3,
+      "side": "west",
+      "bounds_m": [
+        -12,
+        -30,
+        10,
+        8
+      ],
+      "door_center_m": [
+        -7.0,
+        -22
+      ],
+      "previous": "l4",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l6",
+      "name": "动量与抛射·练习靶场",
+      "bay": 3,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -30,
+        14,
+        8
+      ],
+      "door_center_m": [
+        9.0,
+        -22
+      ],
+      "previous": "l5",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "d1",
+      "name": "初阶实战·对练庭",
+      "bay": 4,
+      "side": "west",
+      "bounds_m": [
+        -16,
+        -41,
+        14,
+        8
+      ],
+      "door_center_m": [
+        -9.0,
+        -33
+      ],
+      "previous": "l6",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l7",
+      "name": "火与冰·元素实验室",
+      "bay": 4,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -41,
+        12,
+        8
+      ],
+      "door_center_m": [
+        8.0,
+        -33
+      ],
+      "previous": "d1",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l8",
+      "name": "跨越深渊·桥梁实验厅",
+      "bay": 5,
+      "side": "west",
+      "bounds_m": [
+        -16,
+        -52,
+        14,
+        8
+      ],
+      "door_center_m": [
+        -9.0,
+        -44
+      ],
+      "previous": "l7",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l9",
+      "name": "近邻与传播·悬索工坊",
+      "bay": 5,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -52,
+        12,
+        8
+      ],
+      "door_center_m": [
+        8.0,
+        -44
+      ],
+      "previous": "l8",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "d2",
+      "name": "元素实战·温室考场",
+      "bay": 6,
+      "side": "west",
+      "bounds_m": [
+        -16,
+        -63,
+        14,
+        8
+      ],
+      "door_center_m": [
+        -9.0,
+        -55
+      ],
+      "previous": "l9",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l10",
+      "name": "磁性筛选·分拣室",
+      "bay": 6,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -63,
+        12,
+        8
+      ],
+      "door_center_m": [
+        8.0,
+        -55
+      ],
+      "previous": "d2",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l11",
+      "name": "磁力跃迁·升降工坊",
+      "bay": 7,
+      "side": "west",
+      "bounds_m": [
+        -14,
+        -74,
+        12,
+        8
+      ],
+      "door_center_m": [
+        -8.0,
+        -66
+      ],
+      "previous": "l10",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "l12",
+      "name": "创造与解除·造物实验室",
+      "bay": 7,
+      "side": "east",
+      "bounds_m": [
+        2,
+        -74,
+        12,
+        8
+      ],
+      "door_center_m": [
+        8.0,
+        -66
+      ],
+      "previous": "l11",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    },
+    {
+      "id": "d3",
+      "name": "综合实战·考试剧场",
+      "bay": 8,
+      "side": "west",
+      "bounds_m": [
+        -16,
+        -85,
+        14,
+        8
+      ],
+      "door_center_m": [
+        -9.0,
+        -77
+      ],
+      "previous": "l12",
+      "status": "requires individual concept, asset/layout reconstruction and actual visual review"
+    }
+  ],
+  "concept_review": {
+    "academy-overall-v1": "Mood reference only. Generated numbering and bay count are inaccurate; NOT an authoritative collision/topology plan. Exact adjacency is this JSON.",
+    "l1-approved-study": "Original sample concept is reused with its real authored 10x8m layout. New gameplay book/return tray must be visibly distinguished."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "units": "m",
+  "coordinates": "Blender(x,y,z) -> Godot(x,z,-y)",
+  "source": "art/course_focus_build.py",
+  "materials": "common.py academy palette plus four flat PBR solids defined in this script; no AI images",
+  "modules": {
+    "RecordStation": {
+      "bbox_min": [
+        -0.438,
+        -0.3285,
+        0.0
+      ],
+      "bbox_max": [
+        0.438,
+        0.3285,
+        1.785
+      ],
+      "triangles": 6580,
+      "parts": 24
+    },
+    "RecordSeal": {
+      "bbox_min": [
+        -0.318,
+        0.146,
+        0.952
+      ],
+      "bbox_max": [
+        0.318,
+        0.181,
+        1.588
+      ],
+      "triangles": 1516,
+      "parts": 5
+    },
+    "MagnetPoles": {
+      "bbox_min": [
+        -0.2995,
+        -0.265,
+        -0.0025
+      ],
+      "bbox_max": [
+        0.2995,
+        0.265,
+        0.343
+      ],
+      "triangles": 5708,
+      "parts": 10
+    },
+    "AnchorBrackets": {
+      "bbox_min": [
+        -0.385,
+        -0.385,
+        0.0
+      ],
+      "bbox_max": [
+        0.385,
+        0.385,
+        0.14
+      ],
+      "triangles": 3776,
+      "parts": 16
+    }
+  },
+  "roundtrip": {
+    "RecordStation": {
+      "bbox_min": [
+        -0.438,
+        -0.3285,
+        0.0
+      ],
+      "bbox_max": [
+        0.438,
+        0.3285,
+        1.785
+      ],
+      "triangles": 6580,
+      "parts": 24
+    },
+    "RecordSeal": {
+      "bbox_min": [
+        -0.318,
+        0.146,
+        0.952
+      ],
+      "bbox_max": [
+        0.318,
+        0.181,
+        1.588
+      ],
+      "triangles": 1516,
+      "parts": 5
+    },
+    "MagnetPoles": {
+      "bbox_min": [
+        -0.2995,
+        -0.265,
+        -0.0025
+      ],
+      "bbox_max": [
+        0.2995,
+        0.265,
+        0.343
+      ],
+      "triangles": 5708,
+      "parts": 10
+    },
+    "AnchorBrackets": {
+      "bbox_min": [
+        -0.385,
+        -0.385,
+        0.0
+      ],
+      "bbox_max": [
+        0.385,
+        0.385,
+        0.14
+      ],
+      "triangles": 3776,
+      "parts": 16
+    }
+  }
+}

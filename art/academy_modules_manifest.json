@@ -1,0 +1,2713 @@
+{
+  "units": "metres",
+  "coordinates": "Blender Z-up, front -Y; Godot (x,z,-y)",
+  "source": "art/build_academy_modules.py",
+  "modules": {
+    "RoomShell": {
+      "size": [
+        10,
+        8,
+        3.6
+      ],
+      "doors": [
+        {
+          "name": "south",
+          "center": [
+            0,
+            -4,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "west",
+          "center": [
+            -5,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            5,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "east"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Floor_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            10.44,
+            8.44,
+            0.32
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -4.3549999999999995,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.65,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            -2.8,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -1.4,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.3399999999999999,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            0.0,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            1.4,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.3399999999999999,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            2.8,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_EndPier",
+          "center": [
+            4.3549999999999995,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.65,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -4.85,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -1.4,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            1.4,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            4.85,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -5.0,
+            -2.51,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.98,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -5.0,
+            2.51,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.98,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -5.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -5.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            5.0,
+            -2.51,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.98,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            5.0,
+            2.51,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.98,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            5.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            5.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "South_CutawayWall",
+          "center": [
+            -3.01,
+            -4.0,
+            0.31
+          ],
+          "size": [
+            3.98,
+            0.38,
+            0.62
+          ]
+        },
+        {
+          "name": "South_CutawayWall",
+          "center": [
+            3.01,
+            -4.0,
+            0.31
+          ],
+          "size": [
+            3.98,
+            0.38,
+            0.62
+          ]
+        },
+        {
+          "name": "South_EntranceJamb",
+          "center": [
+            -1.02,
+            -4.0,
+            0.59
+          ],
+          "size": [
+            0.28,
+            0.48,
+            1.18
+          ]
+        },
+        {
+          "name": "South_EntranceJamb",
+          "center": [
+            1.02,
+            -4.0,
+            0.59
+          ],
+          "size": [
+            0.28,
+            0.48,
+            1.18
+          ]
+        }
+      ],
+      "root": "RoomShell",
+      "bounds": {
+        "min": [
+          -5.300000190734863,
+          -4.28000020980835,
+          -0.3400000035762787
+        ],
+        "max": [
+          5.300000190734863,
+          4.284999847412109,
+          3.5799999237060547
+        ]
+      },
+      "mesh_count": 19,
+      "triangles": 73352,
+      "render_layers": [
+        "EastWall",
+        "Floor",
+        "Foreground",
+        "NorthWall",
+        "WestWall"
+      ]
+    },
+    "RoomShellNorthDoor": {
+      "size": [
+        10,
+        8,
+        3.6
+      ],
+      "doors": [
+        {
+          "name": "south",
+          "center": [
+            0,
+            -4,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "west",
+          "center": [
+            -5,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            5,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "east"
+        },
+        {
+          "name": "north",
+          "center": [
+            0,
+            4,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "north"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Floor_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            10.44,
+            8.44,
+            0.32
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -4.3549999999999995,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.65,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            -2.8,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -1.4849999999999999,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.17,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            1.4849999999999999,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.17,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            2.8,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_EndPier",
+          "center": [
+            4.3549999999999995,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.65,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -4.85,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            0.0,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            4.85,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -5.0,
+            -2.51,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.98,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -5.0,
+            2.51,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.98,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -5.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -5.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            5.0,
+            -2.51,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.98,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            5.0,
+            2.51,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.98,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            5.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            5.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "South_CutawayWall",
+          "center": [
+            -3.01,
+            -4.0,
+            0.31
+          ],
+          "size": [
+            3.98,
+            0.38,
+            0.62
+          ]
+        },
+        {
+          "name": "South_CutawayWall",
+          "center": [
+            3.01,
+            -4.0,
+            0.31
+          ],
+          "size": [
+            3.98,
+            0.38,
+            0.62
+          ]
+        },
+        {
+          "name": "South_EntranceJamb",
+          "center": [
+            -1.02,
+            -4.0,
+            0.59
+          ],
+          "size": [
+            0.28,
+            0.48,
+            1.18
+          ]
+        },
+        {
+          "name": "South_EntranceJamb",
+          "center": [
+            1.02,
+            -4.0,
+            0.59
+          ],
+          "size": [
+            0.28,
+            0.48,
+            1.18
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            -1.0,
+            4,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            1.0,
+            4,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        }
+      ],
+      "root": "RoomShellNorthDoor",
+      "bounds": {
+        "min": [
+          -5.300000190734863,
+          -4.28000020980835,
+          -0.3400000035762787
+        ],
+        "max": [
+          5.300000190734863,
+          4.300000190734863,
+          3.5799999237060547
+        ]
+      },
+      "mesh_count": 20,
+      "triangles": 71520,
+      "render_layers": [
+        "EastWall",
+        "Floor",
+        "Foreground",
+        "NorthWall",
+        "WestWall"
+      ]
+    },
+    "RoomShell16": {
+      "size": [
+        16,
+        8,
+        3.6
+      ],
+      "doors": [
+        {
+          "name": "south_west",
+          "center": [
+            -5.25,
+            -4,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "south_middle",
+          "center": [
+            0.25,
+            -4,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "west",
+          "center": [
+            -8,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            8,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "east"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Floor_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            16.44,
+            8.44,
+            0.32
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -7.455,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.4499999999999993,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            -6.0,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.4600000000000009,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -4.5,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.5399999999999996,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            -3.0,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -1.5,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.54,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            0.0,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            1.5,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.54,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            3.0,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            4.5,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.5399999999999996,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            6.0,
+            4.0,
+            0.62
+          ],
+          "size": [
+            1.4600000000000009,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_EndPier",
+          "center": [
+            7.455,
+            4.0,
+            1.725
+          ],
+          "size": [
+            1.4499999999999993,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -7.85,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -4.5,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -1.5,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            1.5,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            4.5,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            7.85,
+            3.79,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -8.0,
+            -2.51,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.98,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -8.0,
+            2.51,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.98,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -8.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -8.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            8.0,
+            -2.51,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.98,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            8.0,
+            2.51,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.98,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            8.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            8.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        }
+      ],
+      "root": "RoomShell16",
+      "south_front_open": true,
+      "south_wall_assembly": "Use SouthWall2/4 + DoorFrame at the actual course doorway; no invisible wall fills the front.",
+      "bounds": {
+        "min": [
+          -8.300000190734863,
+          -4.21999979019165,
+          -0.3400000035762787
+        ],
+        "max": [
+          8.299999237060547,
+          4.284999847412109,
+          3.5799999237060547
+        ]
+      },
+      "mesh_count": 17,
+      "triangles": 106900,
+      "render_layers": [
+        "EastWall",
+        "Floor",
+        "NorthWall",
+        "WestWall"
+      ]
+    },
+    "RoomShell16x65": {
+      "size": [
+        16,
+        6.5,
+        3.6
+      ],
+      "doors": [
+        {
+          "name": "south_west",
+          "center": [
+            -5.25,
+            -3.25,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "south_middle",
+          "center": [
+            0.25,
+            -3.25,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "west",
+          "center": [
+            -8,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            8,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "east"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Floor_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            16.44,
+            6.94,
+            0.32
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -7.455,
+            3.25,
+            1.725
+          ],
+          "size": [
+            1.4499999999999993,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            -6.0,
+            3.25,
+            0.62
+          ],
+          "size": [
+            1.4600000000000009,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -4.5,
+            3.25,
+            1.725
+          ],
+          "size": [
+            1.5399999999999996,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            -3.0,
+            3.25,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            -1.5,
+            3.25,
+            1.725
+          ],
+          "size": [
+            1.54,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            0.0,
+            3.25,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            1.5,
+            3.25,
+            1.725
+          ],
+          "size": [
+            1.54,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            3.0,
+            3.25,
+            0.62
+          ],
+          "size": [
+            1.46,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_LoadBearingPier",
+          "center": [
+            4.5,
+            3.25,
+            1.725
+          ],
+          "size": [
+            1.5399999999999996,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_UnderWindow",
+          "center": [
+            6.0,
+            3.25,
+            0.62
+          ],
+          "size": [
+            1.4600000000000009,
+            0.38,
+            1.24
+          ]
+        },
+        {
+          "name": "North_EndPier",
+          "center": [
+            7.455,
+            3.25,
+            1.725
+          ],
+          "size": [
+            1.4499999999999993,
+            0.38,
+            3.45
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -7.85,
+            3.04,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -4.5,
+            3.04,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            -1.5,
+            3.04,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            1.5,
+            3.04,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            4.5,
+            3.04,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "North_StonePilaster",
+          "center": [
+            7.85,
+            3.04,
+            1.68
+          ],
+          "size": [
+            0.25,
+            0.34,
+            3.32
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -8.0,
+            -2.135,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.23,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            -8.0,
+            2.135,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.23,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -8.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            -8.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            8.0,
+            -2.135,
+            0.325
+          ],
+          "size": [
+            0.38,
+            2.23,
+            0.65
+          ]
+        },
+        {
+          "name": "Side_Masonry",
+          "center": [
+            8.0,
+            2.135,
+            1.725
+          ],
+          "size": [
+            0.38,
+            2.23,
+            3.45
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            8.0,
+            -1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        },
+        {
+          "name": "SidePortalJamb",
+          "center": [
+            8.0,
+            1.02,
+            1.1
+          ],
+          "size": [
+            0.4,
+            0.23,
+            2.2
+          ]
+        }
+      ],
+      "root": "RoomShell16x65",
+      "south_front_open": true,
+      "south_wall_assembly": "Canonical32x13/80m classroom; north wall Y=3.25, open south Y=-3.25. Assemble SouthWall2/4 and DoorFrame per course.",
+      "bounds": {
+        "min": [
+          -8.300000190734863,
+          -3.4700000286102295,
+          -0.3400000035762787
+        ],
+        "max": [
+          8.299999237060547,
+          3.5350000858306885,
+          3.5799999237060547
+        ]
+      },
+      "mesh_count": 17,
+      "triangles": 100696,
+      "render_layers": [
+        "EastWall",
+        "Floor",
+        "NorthWall",
+        "WestWall"
+      ]
+    },
+    "SouthWall2": {
+      "size": [
+        2,
+        0.5,
+        0.75
+      ],
+      "doors": [],
+      "colliders": [
+        {
+          "name": "WallSegment_Stone",
+          "center": [
+            0,
+            0,
+            0.31
+          ],
+          "size": [
+            2,
+            0.38,
+            0.62
+          ]
+        }
+      ],
+      "root": "SouthWall2",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.25,
+          0.0
+        ],
+        "max": [
+          1.0,
+          0.25,
+          0.7199999690055847
+        ]
+      },
+      "mesh_count": 2,
+      "triangles": 376,
+      "render_layers": [
+        "Architecture"
+      ]
+    },
+    "FullWall2": {
+      "size": [
+        2,
+        0.5,
+        3.2
+      ],
+      "doors": [],
+      "colliders": [
+        {
+          "name": "WallSegment_Stone",
+          "center": [
+            0,
+            0,
+            1.55
+          ],
+          "size": [
+            2,
+            0.38,
+            3.1
+          ]
+        }
+      ],
+      "root": "FullWall2",
+      "bounds": {
+        "min": [
+          -1.0149999856948853,
+          -0.36000001430511475,
+          0.0
+        ],
+        "max": [
+          1.0149998664855957,
+          0.25,
+          3.200000047683716
+        ]
+      },
+      "mesh_count": 6,
+      "triangles": 3760,
+      "render_layers": [
+        "Architecture",
+        "NorthWall"
+      ]
+    },
+    "SouthWall4": {
+      "size": [
+        4,
+        0.5,
+        0.75
+      ],
+      "doors": [],
+      "colliders": [
+        {
+          "name": "WallSegment_Stone",
+          "center": [
+            0,
+            0,
+            0.31
+          ],
+          "size": [
+            4,
+            0.38,
+            0.62
+          ]
+        }
+      ],
+      "root": "SouthWall4",
+      "bounds": {
+        "min": [
+          -2.0,
+          -0.25,
+          0.0
+        ],
+        "max": [
+          2.0,
+          0.25,
+          0.7199999690055847
+        ]
+      },
+      "mesh_count": 2,
+      "triangles": 376,
+      "render_layers": [
+        "Architecture"
+      ]
+    },
+    "FullWall4": {
+      "size": [
+        4,
+        0.5,
+        3.2
+      ],
+      "doors": [],
+      "colliders": [
+        {
+          "name": "WallSegment_Stone",
+          "center": [
+            0,
+            0,
+            1.55
+          ],
+          "size": [
+            4,
+            0.38,
+            3.1
+          ]
+        }
+      ],
+      "root": "FullWall4",
+      "bounds": {
+        "min": [
+          -2.015000104904175,
+          -0.36000001430511475,
+          0.0
+        ],
+        "max": [
+          2.015000343322754,
+          0.25,
+          3.200000047683716
+        ]
+      },
+      "mesh_count": 6,
+      "triangles": 5640,
+      "render_layers": [
+        "Architecture",
+        "NorthWall"
+      ]
+    },
+    "Corridor": {
+      "size": [
+        8,
+        3,
+        3.2
+      ],
+      "doors": [
+        {
+          "name": "west",
+          "center": [
+            -4,
+            0,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            4,
+            0,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "east"
+        },
+        {
+          "name": "north",
+          "center": [
+            0,
+            1.5,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "north"
+        },
+        {
+          "name": "south",
+          "center": [
+            0,
+            -1.5,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Corridor_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            8.44,
+            3.44,
+            0.32
+          ]
+        },
+        {
+          "name": "Corridor_Wall",
+          "center": [
+            -2.51,
+            -1.5,
+            0.325
+          ],
+          "size": [
+            2.98,
+            0.32,
+            0.65
+          ]
+        },
+        {
+          "name": "Corridor_Wall",
+          "center": [
+            2.51,
+            -1.5,
+            0.325
+          ],
+          "size": [
+            2.98,
+            0.32,
+            0.65
+          ]
+        },
+        {
+          "name": "Corridor_Wall",
+          "center": [
+            -2.51,
+            1.5,
+            1.55
+          ],
+          "size": [
+            2.98,
+            0.32,
+            3.1
+          ]
+        },
+        {
+          "name": "Corridor_Wall",
+          "center": [
+            2.51,
+            1.5,
+            1.55
+          ],
+          "size": [
+            2.98,
+            0.32,
+            3.1
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            -1.0,
+            1.5,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            1.0,
+            1.5,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            -1.0,
+            -1.5,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            1.0,
+            -1.5,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        }
+      ],
+      "root": "Corridor",
+      "bounds": {
+        "min": [
+          -4.21999979019165,
+          -1.7999999523162842,
+          -0.3400000035762787
+        ],
+        "max": [
+          4.21999979019165,
+          1.7999999523162842,
+          3.205000162124634
+        ]
+      },
+      "mesh_count": 11,
+      "triangles": 25752,
+      "render_layers": [
+        "Floor",
+        "Foreground",
+        "NorthWall",
+        "Overhead"
+      ]
+    },
+    "Crossing": {
+      "size": [
+        4,
+        4,
+        3.2
+      ],
+      "doors": [
+        {
+          "name": "west",
+          "center": [
+            -2,
+            0,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            2,
+            0,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "east"
+        },
+        {
+          "name": "north",
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "north"
+        },
+        {
+          "name": "south",
+          "center": [
+            0,
+            -2,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "south"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Crossing_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            4.44,
+            4.44,
+            0.32
+          ]
+        },
+        {
+          "name": "Crossing_Pier",
+          "center": [
+            -1.74,
+            -1.74,
+            1.48
+          ],
+          "size": [
+            0.38,
+            0.38,
+            2.96
+          ]
+        },
+        {
+          "name": "Crossing_Pier",
+          "center": [
+            -1.74,
+            1.74,
+            1.48
+          ],
+          "size": [
+            0.38,
+            0.38,
+            2.96
+          ]
+        },
+        {
+          "name": "Crossing_Pier",
+          "center": [
+            1.74,
+            -1.74,
+            1.48
+          ],
+          "size": [
+            0.38,
+            0.38,
+            2.96
+          ]
+        },
+        {
+          "name": "Crossing_Pier",
+          "center": [
+            1.74,
+            1.74,
+            1.48
+          ],
+          "size": [
+            0.38,
+            0.38,
+            2.96
+          ]
+        }
+      ],
+      "root": "Crossing",
+      "bounds": {
+        "min": [
+          -2.2200000286102295,
+          -2.2200000286102295,
+          -0.3400000035762787
+        ],
+        "max": [
+          2.2200000286102295,
+          2.2200000286102295,
+          3.179999828338623
+        ]
+      },
+      "mesh_count": 7,
+      "triangles": 8460,
+      "render_layers": [
+        "Architecture",
+        "Floor",
+        "Overhead"
+      ]
+    },
+    "Entrance": {
+      "size": [
+        6,
+        4,
+        4.2
+      ],
+      "doors": [
+        {
+          "name": "north",
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "north"
+        },
+        {
+          "name": "south",
+          "center": [
+            0,
+            -2,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "south"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Entrance_Foundation",
+          "center": [
+            0,
+            0,
+            -0.18
+          ],
+          "size": [
+            6.44,
+            4.44,
+            0.32
+          ]
+        },
+        {
+          "name": "Entrance_FacadePier",
+          "center": [
+            -2.3,
+            0,
+            1.9
+          ],
+          "size": [
+            1.4,
+            0.64,
+            3.8
+          ]
+        },
+        {
+          "name": "Entrance_FacadePier",
+          "center": [
+            2.3,
+            0,
+            1.9
+          ],
+          "size": [
+            1.4,
+            0.64,
+            3.8
+          ]
+        }
+      ],
+      "root": "Entrance",
+      "bounds": {
+        "min": [
+          -3.2200000286102295,
+          -2.2200000286102295,
+          -0.3400000035762787
+        ],
+        "max": [
+          3.2200000286102295,
+          2.2200000286102295,
+          4.134999752044678
+        ]
+      },
+      "mesh_count": 9,
+      "triangles": 19504,
+      "render_layers": [
+        "Architecture",
+        "Floor"
+      ]
+    },
+    "DoorFrame": {
+      "size": [
+        2.3,
+        0.6,
+        2.85
+      ],
+      "doors": [
+        {
+          "name": "opening",
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "width": 1.8,
+          "height": 2.55,
+          "direction": "south"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            -1.0,
+            0,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        },
+        {
+          "name": "Portal_Jamb_Explicit",
+          "center": [
+            1.0,
+            0,
+            0.89
+          ],
+          "size": [
+            0.24,
+            0.42,
+            1.78
+          ]
+        }
+      ],
+      "root": "DoorFrame",
+      "bounds": {
+        "min": [
+          -1.184999942779541,
+          -0.30000001192092896,
+          -0.0005000000819563866
+        ],
+        "max": [
+          1.184999942779541,
+          0.30000001192092896,
+          2.893373966217041
+        ]
+      },
+      "mesh_count": 3,
+      "triangles": 5264,
+      "render_layers": [
+        "Architecture",
+        "Floor"
+      ]
+    },
+    "StairPlatform": {
+      "size": [
+        4,
+        4,
+        2.55
+      ],
+      "doors": [
+        {
+          "name": "lower",
+          "center": [
+            0,
+            -1.7,
+            0
+          ],
+          "width": 2,
+          "height": 2.55,
+          "direction": "south"
+        },
+        {
+          "name": "upper",
+          "center": [
+            0,
+            2.45,
+            1.5
+          ],
+          "width": 2,
+          "height": 2.55,
+          "direction": "north"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            -1.5,
+            0.09375
+          ],
+          "size": [
+            2.0,
+            0.35,
+            0.1875
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            -1.15,
+            0.1875
+          ],
+          "size": [
+            2.0,
+            0.35,
+            0.375
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            -0.8,
+            0.28125
+          ],
+          "size": [
+            2.0,
+            0.35,
+            0.5625
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            -0.4500000000000002,
+            0.375
+          ],
+          "size": [
+            2.0,
+            0.35,
+            0.75
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            -0.10000000000000009,
+            0.46875
+          ],
+          "size": [
+            2.0,
+            0.35,
+            0.9375
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            0.25,
+            0.5625
+          ],
+          "size": [
+            2.0,
+            0.35,
+            1.125
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            0.5999999999999996,
+            0.65625
+          ],
+          "size": [
+            2.0,
+            0.35,
+            1.3125
+          ]
+        },
+        {
+          "name": "Stair_SolidTread",
+          "center": [
+            0,
+            0.9499999999999997,
+            0.75
+          ],
+          "size": [
+            2.0,
+            0.35,
+            1.5
+          ]
+        },
+        {
+          "name": "Raised_WorkPlatform",
+          "center": [
+            0,
+            1.4,
+            0.72
+          ],
+          "size": [
+            4.0,
+            2.1,
+            1.44
+          ]
+        },
+        {
+          "name": "Platform_Rail_Safety",
+          "center": [
+            -1.9,
+            1.4,
+            2.0
+          ],
+          "size": [
+            0.13,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Platform_Rail_Safety",
+          "center": [
+            1.9,
+            1.4,
+            2.0
+          ],
+          "size": [
+            0.13,
+            2.0,
+            1.0
+          ]
+        }
+      ],
+      "root": "StairPlatform",
+      "bounds": {
+        "min": [
+          -2.0299999713897705,
+          -1.6749999523162842,
+          0.0
+        ],
+        "max": [
+          2.0299999713897705,
+          2.4600000381469727,
+          2.490000009536743
+        ]
+      },
+      "mesh_count": 6,
+      "triangles": 10080,
+      "render_layers": [
+        "Architecture",
+        "Floor"
+      ]
+    },
+    "BridgeSpan": {
+      "size": [
+        4,
+        2,
+        1.1
+      ],
+      "doors": [
+        {
+          "name": "west",
+          "center": [
+            -2,
+            0,
+            0
+          ],
+          "width": 2,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            2,
+            0,
+            0
+          ],
+          "width": 2,
+          "height": 2.55,
+          "direction": "east"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Bridge_Bearing",
+          "center": [
+            0,
+            0,
+            -0.19
+          ],
+          "size": [
+            4.15,
+            2.1,
+            0.28
+          ]
+        },
+        {
+          "name": "Bridge_Rail_Safety",
+          "center": [
+            0,
+            -0.96,
+            0.5
+          ],
+          "size": [
+            4.05,
+            0.13,
+            1.0
+          ]
+        },
+        {
+          "name": "Bridge_Rail_Safety",
+          "center": [
+            0,
+            0.96,
+            0.5
+          ],
+          "size": [
+            4.05,
+            0.13,
+            1.0
+          ]
+        }
+      ],
+      "root": "BridgeSpan",
+      "bounds": {
+        "min": [
+          -2.075000047683716,
+          -1.0499999523162842,
+          -0.32999998331069946
+        ],
+        "max": [
+          2.075000047683716,
+          1.0499999523162842,
+          1.0399999618530273
+        ]
+      },
+      "mesh_count": 5,
+      "triangles": 9772,
+      "render_layers": [
+        "Architecture",
+        "Floor"
+      ]
+    },
+    "GapBay": {
+      "size": [
+        5.6,
+        3,
+        1
+      ],
+      "doors": [
+        {
+          "name": "west",
+          "center": [
+            -2.8,
+            0,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "west"
+        },
+        {
+          "name": "east",
+          "center": [
+            2.8,
+            0,
+            0
+          ],
+          "width": 3,
+          "height": 2.55,
+          "direction": "east"
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Gap_Abutment",
+          "center": [
+            -2.15,
+            0,
+            -0.3
+          ],
+          "size": [
+            1.3,
+            3.0,
+            0.6
+          ]
+        },
+        {
+          "name": "Gap_Abutment",
+          "center": [
+            2.15,
+            0,
+            -0.3
+          ],
+          "size": [
+            1.3,
+            3.0,
+            0.6
+          ]
+        }
+      ],
+      "root": "GapBay",
+      "bounds": {
+        "min": [
+          -2.830000162124634,
+          -1.5199999809265137,
+          -0.6000000238418579
+        ],
+        "max": [
+          2.8299999237060547,
+          1.5199999809265137,
+          0.8799999952316284
+        ]
+      },
+      "mesh_count": 5,
+      "triangles": 4528,
+      "render_layers": [
+        "Architecture",
+        "Floor"
+      ]
+    },
+    "FloorTileHalf": {
+      "size": [
+        0.5,
+        0.5,
+        0.24
+      ],
+      "doors": [],
+      "colliders": [
+        {
+          "name": "Floor_HalfTileFoundation",
+          "center": [
+            0,
+            0,
+            -0.14
+          ],
+          "size": [
+            0.5,
+            0.5,
+            0.2
+          ]
+        }
+      ],
+      "root": "FloorTileHalf",
+      "usage": "Canonical40px/80px per metre floor cell; instance only solid cells, leaving real visual voids.",
+      "bounds": {
+        "min": [
+          -0.25,
+          -0.25,
+          -0.24000000953674316
+        ],
+        "max": [
+          0.25,
+          0.25,
+          0.0
+        ]
+      },
+      "mesh_count": 2,
+      "triangles": 376,
+      "render_layers": [
+        "Floor"
+      ]
+    },
+    "PitEdgeHalf": {
+      "size": [
+        0.5,
+        0.25,
+        0.54
+      ],
+      "doors": [],
+      "colliders": [
+        {
+          "name": "Floor_PitEdgeFace",
+          "center": [
+            0,
+            0.125,
+            -0.27
+          ],
+          "size": [
+            0.5,
+            0.25,
+            0.54
+          ]
+        }
+      ],
+      "root": "PitEdgeHalf",
+      "usage": "Optional pit border. Solid floor on local +Y side; void on -Y. Rotate in 90 degree steps.",
+      "bounds": {
+        "min": [
+          -0.25,
+          -0.01499999687075615,
+          -0.5400000214576721
+        ],
+        "max": [
+          0.25,
+          0.25,
+          0.009999999776482582
+        ]
+      },
+      "mesh_count": 2,
+      "triangles": 376,
+      "render_layers": [
+        "Floor"
+      ]
+    }
+  },
+  "mesh_count": 139,
+  "triangle_count": 446732
+}

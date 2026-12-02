@@ -1,0 +1,17 @@
+{
+  "source": "art/academy_modules.blend/Entrance",
+  "editable": "art/entrance_occlusion.blend",
+  "output": "assets/modules/modules/Entrance.glb",
+  "groups": [
+    "FixedPier:brass",
+    "UpperOccluder:stone_light",
+    "FixedPier:stone_light",
+    "FixedPier:stone",
+    "FixedPier:stone_dark",
+    "UpperOccluder:stone_dark",
+    "FixedPier:flame",
+    "UpperOccluder:stone",
+    "FixedPier:wood_dark"
+  ],
+  "geometry_change": false
+}

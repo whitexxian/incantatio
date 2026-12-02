@@ -1,0 +1,14 @@
+{
+  "assets\\interiors\\retro\\atlas_16x.png": {
+    "source": "versions\\topdown\\art_source\\specified-packs\\SuperRetroWorld_InteriorPack_Full\\atlas_16x.png",
+    "sha256": "c290acf291364c1372bd8de1ffb1847b36dfb89a11bb898bd304b17719ba8114",
+    "pack": "retro",
+    "processing": "byte-identical copy; source regions referenced by AtlasTexture"
+  },
+  "assets\\interiors\\retro\\fire.png": {
+    "source": "versions\\topdown\\art_source\\specified-packs\\SuperRetroWorld_InteriorPack_Full\\animation\\fire.png",
+    "sha256": "28a9438894ce1e6b06be6b5c82989e508e2943c175dd9a50fdc23c86f6cf31b4",
+    "pack": "retro",
+    "processing": "byte-identical copy; whole original 16x32 frames; scene firebox clips the rendered effect, no texture edits"
+  }
+}

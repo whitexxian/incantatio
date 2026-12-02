@@ -1,0 +1,92 @@
+{
+  "units": "m",
+  "coordinates": "Blender(x,y,z) -> Godot(x,z,-y)",
+  "source": "art/elemental_build.py",
+  "materials": "Existing academy authored source materials; new elemental_iron is a PBR solid, no AI images",
+  "modules": {
+    "ThermalCabinet": {
+      "editable_parts": 27,
+      "bbox_min": [
+        -0.8500000238418579,
+        -0.5,
+        0.0
+      ],
+      "bbox_max": [
+        0.8500000238418579,
+        0.36500000953674316,
+        1.9649999141693115
+      ],
+      "triangles": 10168
+    },
+    "ColdReceiver": {
+      "editable_parts": 11,
+      "bbox_min": [
+        -0.7749999761581421,
+        -0.3400000035762787,
+        0.0
+      ],
+      "bbox_max": [
+        0.7749999761581421,
+        0.3400000035762787,
+        1.6964619159698486
+      ],
+      "triangles": 2828
+    },
+    "CalibrationPanel": {
+      "editable_parts": 26,
+      "bbox_min": [
+        -0.699999988079071,
+        -0.16200000047683716,
+        0.625
+      ],
+      "bbox_max": [
+        0.699999988079071,
+        0.10499999672174454,
+        1.5350000858306885
+      ],
+      "triangles": 6752
+    },
+    "SuspensionRig": {
+      "editable_parts": 29,
+      "bbox_min": [
+        -0.15000000596046448,
+        -3.3420000076293945,
+        0.15999996662139893
+      ],
+      "bbox_max": [
+        2.619999885559082,
+        0.16499999165534973,
+        1.9950000047683716
+      ],
+      "triangles": 6544
+    },
+    "RopeToolRack": {
+      "editable_parts": 40,
+      "bbox_min": [
+        -0.7400000095367432,
+        -0.19699999690055847,
+        0.7300000190734863
+      ],
+      "bbox_max": [
+        0.7400000095367432,
+        0.08999999612569809,
+        1.7100000381469727
+      ],
+      "triangles": 34720
+    },
+    "TrenchLiner": {
+      "editable_parts": 146,
+      "bbox_min": [
+        -0.10000000149011612,
+        -6.610000133514404,
+        -1.375
+      ],
+      "bbox_max": [
+        2.7249999046325684,
+        0.3720000088214874,
+        -0.015000000596046448
+      ],
+      "triangles": 27448
+    }
+  }
+}

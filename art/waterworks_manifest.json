@@ -1,0 +1,166 @@
+{
+  "units": "m",
+  "coordinates": "Blender(x,y,z) -> Godot(x,z,-y)",
+  "source": "art/waterworks_build.py",
+  "materials": "common.py academy palette plus flat PBR iron, rust and water solids; no AI images",
+  "modules": {
+    "WaterWheel": {
+      "bbox_min": [
+        -0.155,
+        -0.328,
+        0.0
+      ],
+      "bbox_max": [
+        0.155,
+        0.328,
+        0.728
+      ],
+      "triangles": 6748
+    },
+    "AxleSocket": {
+      "bbox_min": [
+        -0.31,
+        -0.31,
+        0.0
+      ],
+      "bbox_max": [
+        0.31,
+        0.44,
+        0.22
+      ],
+      "triangles": 1128
+    },
+    "Golem": {
+      "bbox_min": [
+        -0.63,
+        -0.397,
+        0.0
+      ],
+      "bbox_max": [
+        0.63,
+        0.397,
+        1.67
+      ],
+      "triangles": 11456
+    },
+    "PipeRun4": {
+      "bbox_min": [
+        -2.0,
+        -0.204,
+        1.343
+      ],
+      "bbox_max": [
+        2.0,
+        0.16,
+        1.557
+      ],
+      "triangles": 5228
+    },
+    "Barrel": {
+      "bbox_min": [
+        -0.247,
+        -0.247,
+        0.0
+      ],
+      "bbox_max": [
+        0.247,
+        0.247,
+        0.615
+      ],
+      "triangles": 3732
+    },
+    "InletArch": {
+      "bbox_min": [
+        -0.55,
+        -0.16,
+        0.0
+      ],
+      "bbox_max": [
+        0.55,
+        0.16,
+        1.07
+      ],
+      "triangles": 1716
+    }
+  },
+  "roundtrip": {
+    "WaterWheel": {
+      "bbox_min": [
+        -0.155,
+        -0.328,
+        0.0
+      ],
+      "bbox_max": [
+        0.155,
+        0.328,
+        0.728
+      ],
+      "triangles": 6748
+    },
+    "AxleSocket": {
+      "bbox_min": [
+        -0.31,
+        -0.31,
+        0.0
+      ],
+      "bbox_max": [
+        0.31,
+        0.44,
+        0.22
+      ],
+      "triangles": 1128
+    },
+    "Golem": {
+      "bbox_min": [
+        -0.63,
+        -0.397,
+        0.0
+      ],
+      "bbox_max": [
+        0.63,
+        0.397,
+        1.67
+      ],
+      "triangles": 11456
+    },
+    "PipeRun4": {
+      "bbox_min": [
+        -2.0,
+        -0.204,
+        1.343
+      ],
+      "bbox_max": [
+        2.0,
+        0.16,
+        1.557
+      ],
+      "triangles": 5228
+    },
+    "Barrel": {
+      "bbox_min": [
+        -0.247,
+        -0.247,
+        0.0
+      ],
+      "bbox_max": [
+        0.247,
+        0.247,
+        0.615
+      ],
+      "triangles": 3732
+    },
+    "InletArch": {
+      "bbox_min": [
+        -0.55,
+        -0.16,
+        0.0
+      ],
+      "bbox_max": [
+        0.55,
+        0.16,
+        1.07
+      ],
+      "triangles": 1716
+    }
+  }
+}

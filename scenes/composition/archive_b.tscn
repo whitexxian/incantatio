@@ -1,0 +1,1724 @@
+[gd_scene format=4]
+
+[ext_resource type="TileSet" path="res://assets/interiors/retro/semantic/floor.tres" id="1_222uf"]
+[ext_resource type="Texture2D" path="res://assets/interiors/retro/atlas_16x.png" id="2_0cx2k"]
+[ext_resource type="PackedScene" path="res://assets/interiors/retro/semantic/bookshelf.tscn" id="3_mthgp"]
+[ext_resource type="PackedScene" path="res://assets/interiors/retro/semantic/desk.tscn" id="4_ero74"]
+[ext_resource type="PackedScene" path="res://assets/interiors/retro/semantic/chair.tscn" id="5_ys06x"]
+[ext_resource type="PackedScene" path="res://assets/interiors/retro/semantic/return_counter.tscn" id="6_64nim"]
+[ext_resource type="PackedScene" path="res://assets/interiors/retro/semantic/plant_round.tscn" id="7_nqm0v"]
+[ext_resource type="Texture2D" path="res://assets/characters/mentor.png" id="8_f3ift"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2rg0"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onm3p"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k31q1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aavpf"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ar1ib"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yrk2f"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ljl08"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rvsw1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7byg"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5aeon"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qhrv"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bepmc"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4txqm"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l1bwx"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aty61"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4oll"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30fpg"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fa4i"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyh60"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0hcv"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 32, 16, 28)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wexyf"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ghbpk"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qyexb"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_20lnq"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8y7ff"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3p1a0"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3suc8"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_va36y"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lp6wq"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31xci"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ahhxf"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6y01"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfy6d"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4l701"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7yc1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgkl7"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wubia"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khh7r"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shnq4"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c7ns6"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 60, 16, 4)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_47rb5"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvw8m"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bg1um"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2mkk6"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqjpy"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_087c1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1gaj7"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kukid"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrket"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vbwe"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0gnp3"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27858"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2h1b2"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ird2"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkqmg"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c250i"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o4gd2"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3slr0"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p80kt"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5wak"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 176, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2g0oj"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 192, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4qx0"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 192, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gin70"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 192, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5xca"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 192, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6lbog"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 192, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5lu6"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 192, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0nvgd"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_suuqu"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_803o7"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xmer"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p85ki"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tsmy7"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0qlds"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_etqdw"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rbjm5"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22e1c"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_26jyb"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mibgh"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_midyu"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sn36a"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_al6qw"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cne0j"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvea1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xwmch"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gggii"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8qiv"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ifuu"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x1kjm"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 208, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vsjow"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v8pxd"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxicm"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4i3j4"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v5xv3"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2rwn3"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stjlq"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lek6t"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0muly"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nyvsm"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dn0gs"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0thp"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66uqx"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibm5c"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x826m"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o61q4"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v7oel"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_surh7"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r15h1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(16, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m56pa"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(48, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bwwhd"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jspv1"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(32, 240, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qg5wi"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(0, 224, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ppsq0"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 224, 16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_861u8"]
+size = Vector2(352, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c0eqd"]
+size = Vector2(16, 144)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dg02k"]
+size = Vector2(16, 144)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5n0nk"]
+size = Vector2(144, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rbkl"]
+size = Vector2(32, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gm2uq"]
+size = Vector2(144, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_43603"]
+size = Vector2(128, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mc0gj"]
+size = Vector2(128, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vijf4"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(64, 48, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nds3c"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(256, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_adi3j"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0yqq0"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(128, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2pbu"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(192, 64, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bunk5"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(128, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6d7uw"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(304, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjuam"]
+atlas = ExtResource("2_0cx2k")
+region = Rect2(256, 144, 16, 32)
+
+[node name="ArchiveCompositionB" type="Node2D" unique_id=621255886]
+texture_filter = 1
+metadata/pack = "retro"
+metadata/semantics = "Only reviewed manifest modules; north facade 28px + base 4px, 16px contour; scale 2"
+metadata/composition = "b"
+metadata/composition_title = "紧凑归档阅览室"
+metadata/floor_bounds_world = Rect2(320, 144, 640, 256)
+
+[node name="Paving" type="TileMapLayer" parent="." unique_id=224315986]
+z_index = -20
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAAIAAMAAAAAAAYAAAAJAAMAAAAAAAYAAAAKAAMAAAAAAAYAAAALAAMAAAAAAAYAAAAMAAMAAAAAAAYAAAANAAMAAAAAAAYAAAAIAAQAAAAAAAYAAAAJAAQAAAAAAAYAAAAKAAQAAAAAAAYAAAALAAQAAAAAAAYAAAAMAAQAAAAAAAYAAAANAAQAAAAAAAYAAAABAAUAAAAAAAYAAAACAAUAAAAAAAYAAAADAAUAAAAAAAYAAAAEAAUAAAAAAAYAAAAFAAUAAAAAAAYAAAAGAAUAAAAAAAYAAAAHAAUAAAAAAAYAAAAIAAUAAAAAAAYAAAAJAAUAAAAAAAYAAAAKAAUAAAAAAAYAAAALAAUAAAAAAAYAAAAMAAUAAAAAAAYAAAANAAUAAAAAAAYAAAAOAAUAAAAAAAYAAAAPAAUAAAAAAAYAAAAQAAUAAAAAAAYAAAARAAUAAAAAAAYAAAASAAUAAAAAAAYAAAATAAUAAAAAAAYAAAAUAAUAAAAAAAYAAAABAAYAAAAAAAYAAAACAAYAAAAAAAYAAAADAAYAAAAAAAYAAAAEAAYAAAAAAAYAAAAFAAYAAAAAAAYAAAAGAAYAAAAAAAYAAAAHAAYAAAAAAAYAAAAIAAYAAAAAAAYAAAAJAAYAAAAAAAYAAAAKAAYAAAAAAAYAAAALAAYAAAAAAAYAAAAMAAYAAAAAAAYAAAANAAYAAAAAAAYAAAAOAAYAAAAAAAYAAAAPAAYAAAAAAAYAAAAQAAYAAAAAAAYAAAARAAYAAAAAAAYAAAASAAYAAAAAAAYAAAATAAYAAAAAAAYAAAAUAAYAAAAAAAYAAAABAAcAAAAAAAYAAAACAAcAAAAAAAYAAAADAAcAAAAAAAYAAAAEAAcAAAAAAAYAAAAFAAcAAAAAAAYAAAAGAAcAAAAAAAYAAAAHAAcAAAAAAAYAAAAIAAcAAAAAAAYAAAAJAAcAAAAAAAYAAAAKAAcAAAAAAAYAAAALAAcAAAAAAAYAAAAMAAcAAAAAAAYAAAANAAcAAAAAAAYAAAAOAAcAAAAAAAYAAAAPAAcAAAAAAAYAAAAQAAcAAAAAAAYAAAARAAcAAAAAAAYAAAASAAcAAAAAAAYAAAATAAcAAAAAAAYAAAAUAAcAAAAAAAYAAAABAAgAAAAAAAYAAAACAAgAAAAAAAYAAAADAAgAAAAAAAYAAAAEAAgAAAAAAAYAAAAFAAgAAAAAAAYAAAAGAAgAAAAAAAYAAAAHAAgAAAAAAAYAAAAIAAgAAAAAAAYAAAAJAAgAAAAAAAYAAAAKAAgAAAAAAAYAAAALAAgAAAAAAAYAAAAMAAgAAAAAAAYAAAANAAgAAAAAAAYAAAAOAAgAAAAAAAYAAAAPAAgAAAAAAAYAAAAQAAgAAAAAAAYAAAARAAgAAAAAAAYAAAASAAgAAAAAAAYAAAATAAgAAAAAAAYAAAAUAAgAAAAAAAYAAAABAAkAAAAAAAYAAAACAAkAAAAAAAYAAAADAAkAAAAAAAYAAAAEAAkAAAAAAAYAAAAFAAkAAAAAAAYAAAAGAAkAAAAAAAYAAAAHAAkAAAAAAAYAAAAIAAkAAAAAAAYAAAAJAAkAAAAAAAYAAAAKAAkAAAAAAAYAAAALAAkAAAAAAAYAAAAMAAkAAAAAAAYAAAANAAkAAAAAAAYAAAAOAAkAAAAAAAYAAAAPAAkAAAAAAAYAAAAQAAkAAAAAAAYAAAARAAkAAAAAAAYAAAASAAkAAAAAAAYAAAATAAkAAAAAAAYAAAAUAAkAAAAAAAYAAAABAAoAAAAAAAYAAAACAAoAAAAAAAYAAAADAAoAAAAAAAYAAAAEAAoAAAAAAAYAAAAFAAoAAAAAAAYAAAAGAAoAAAAAAAYAAAAHAAoAAAAAAAYAAAAIAAoAAAAAAAYAAAAJAAoAAAAAAAYAAAAKAAoAAAAAAAYAAAALAAoAAAAAAAYAAAAMAAoAAAAAAAYAAAANAAoAAAAAAAYAAAAOAAoAAAAAAAYAAAAPAAoAAAAAAAYAAAAQAAoAAAAAAAYAAAARAAoAAAAAAAYAAAASAAoAAAAAAAYAAAATAAoAAAAAAAYAAAAUAAoAAAAAAAYAAAAKAAsAAAAAAAYAAAALAAsAAAAAAAYAAAA=")
+tile_set = ExtResource("1_222uf")
+metadata/allowed_categories = ["Floor"]
+
+[node name="WallFaces" type="Node2D" parent="." unique_id=1407887205]
+z_index = -12
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@Sprite2D@296" type="Sprite2D" parent="WallFaces" unique_id=837000793]
+texture_filter = 1
+position = Vector2(16, 48)
+texture = SubResource("AtlasTexture_u2rg0")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@299" type="Sprite2D" parent="WallFaces" unique_id=1794243100]
+texture_filter = 1
+position = Vector2(32, 48)
+texture = SubResource("AtlasTexture_onm3p")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@302" type="Sprite2D" parent="WallFaces" unique_id=430765477]
+texture_filter = 1
+position = Vector2(48, 48)
+texture = SubResource("AtlasTexture_k31q1")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@305" type="Sprite2D" parent="WallFaces" unique_id=1807030892]
+texture_filter = 1
+position = Vector2(64, 48)
+texture = SubResource("AtlasTexture_aavpf")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@308" type="Sprite2D" parent="WallFaces" unique_id=2100123872]
+texture_filter = 1
+position = Vector2(80, 48)
+texture = SubResource("AtlasTexture_ar1ib")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@311" type="Sprite2D" parent="WallFaces" unique_id=1467933974]
+texture_filter = 1
+position = Vector2(96, 48)
+texture = SubResource("AtlasTexture_yrk2f")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@314" type="Sprite2D" parent="WallFaces" unique_id=715731394]
+texture_filter = 1
+position = Vector2(112, 48)
+texture = SubResource("AtlasTexture_ljl08")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@317" type="Sprite2D" parent="WallFaces" unique_id=352022174]
+texture_filter = 1
+position = Vector2(128, 16)
+texture = SubResource("AtlasTexture_rvsw1")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@320" type="Sprite2D" parent="WallFaces" unique_id=1464953612]
+texture_filter = 1
+position = Vector2(144, 16)
+texture = SubResource("AtlasTexture_r7byg")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@323" type="Sprite2D" parent="WallFaces" unique_id=280459153]
+texture_filter = 1
+position = Vector2(160, 16)
+texture = SubResource("AtlasTexture_5aeon")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@326" type="Sprite2D" parent="WallFaces" unique_id=288899440]
+texture_filter = 1
+position = Vector2(176, 16)
+texture = SubResource("AtlasTexture_5qhrv")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@329" type="Sprite2D" parent="WallFaces" unique_id=829193643]
+texture_filter = 1
+position = Vector2(192, 16)
+texture = SubResource("AtlasTexture_bepmc")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@332" type="Sprite2D" parent="WallFaces" unique_id=956476311]
+texture_filter = 1
+position = Vector2(208, 16)
+texture = SubResource("AtlasTexture_4txqm")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@335" type="Sprite2D" parent="WallFaces" unique_id=1558128917]
+texture_filter = 1
+position = Vector2(224, 48)
+texture = SubResource("AtlasTexture_l1bwx")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@338" type="Sprite2D" parent="WallFaces" unique_id=1309417238]
+texture_filter = 1
+position = Vector2(240, 48)
+texture = SubResource("AtlasTexture_aty61")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@341" type="Sprite2D" parent="WallFaces" unique_id=723519399]
+texture_filter = 1
+position = Vector2(256, 48)
+texture = SubResource("AtlasTexture_w4oll")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@344" type="Sprite2D" parent="WallFaces" unique_id=1883733730]
+texture_filter = 1
+position = Vector2(272, 48)
+texture = SubResource("AtlasTexture_30fpg")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@347" type="Sprite2D" parent="WallFaces" unique_id=1723960430]
+texture_filter = 1
+position = Vector2(288, 48)
+texture = SubResource("AtlasTexture_2fa4i")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@350" type="Sprite2D" parent="WallFaces" unique_id=1542721091]
+texture_filter = 1
+position = Vector2(304, 48)
+texture = SubResource("AtlasTexture_oyh60")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@353" type="Sprite2D" parent="WallFaces" unique_id=466425944]
+texture_filter = 1
+position = Vector2(320, 48)
+texture = SubResource("AtlasTexture_h0hcv")
+centered = false
+metadata/module_id = "wall_warm"
+metadata/pack = "retro"
+
+[node name="WallBases" type="Node2D" parent="." unique_id=1304035804]
+z_index = -11
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@Sprite2D@297" type="Sprite2D" parent="WallBases" unique_id=357869905]
+texture_filter = 1
+position = Vector2(16, 76)
+texture = SubResource("AtlasTexture_wexyf")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@300" type="Sprite2D" parent="WallBases" unique_id=2092186268]
+texture_filter = 1
+position = Vector2(32, 76)
+texture = SubResource("AtlasTexture_ghbpk")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@303" type="Sprite2D" parent="WallBases" unique_id=2099373933]
+texture_filter = 1
+position = Vector2(48, 76)
+texture = SubResource("AtlasTexture_qyexb")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@306" type="Sprite2D" parent="WallBases" unique_id=2034432351]
+texture_filter = 1
+position = Vector2(64, 76)
+texture = SubResource("AtlasTexture_20lnq")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@309" type="Sprite2D" parent="WallBases" unique_id=824119834]
+texture_filter = 1
+position = Vector2(80, 76)
+texture = SubResource("AtlasTexture_8y7ff")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@312" type="Sprite2D" parent="WallBases" unique_id=2102807135]
+texture_filter = 1
+position = Vector2(96, 76)
+texture = SubResource("AtlasTexture_3p1a0")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@315" type="Sprite2D" parent="WallBases" unique_id=369749868]
+texture_filter = 1
+position = Vector2(112, 76)
+texture = SubResource("AtlasTexture_3suc8")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@318" type="Sprite2D" parent="WallBases" unique_id=989158667]
+texture_filter = 1
+position = Vector2(128, 44)
+texture = SubResource("AtlasTexture_va36y")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@321" type="Sprite2D" parent="WallBases" unique_id=657057101]
+texture_filter = 1
+position = Vector2(144, 44)
+texture = SubResource("AtlasTexture_lp6wq")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@324" type="Sprite2D" parent="WallBases" unique_id=804010168]
+texture_filter = 1
+position = Vector2(160, 44)
+texture = SubResource("AtlasTexture_31xci")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@327" type="Sprite2D" parent="WallBases" unique_id=1640364348]
+texture_filter = 1
+position = Vector2(176, 44)
+texture = SubResource("AtlasTexture_ahhxf")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@330" type="Sprite2D" parent="WallBases" unique_id=827353270]
+texture_filter = 1
+position = Vector2(192, 44)
+texture = SubResource("AtlasTexture_y6y01")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@333" type="Sprite2D" parent="WallBases" unique_id=119360175]
+texture_filter = 1
+position = Vector2(208, 44)
+texture = SubResource("AtlasTexture_hfy6d")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@336" type="Sprite2D" parent="WallBases" unique_id=650623188]
+texture_filter = 1
+position = Vector2(224, 76)
+texture = SubResource("AtlasTexture_4l701")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@339" type="Sprite2D" parent="WallBases" unique_id=2099496688]
+texture_filter = 1
+position = Vector2(240, 76)
+texture = SubResource("AtlasTexture_x7yc1")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@342" type="Sprite2D" parent="WallBases" unique_id=1337538642]
+texture_filter = 1
+position = Vector2(256, 76)
+texture = SubResource("AtlasTexture_qgkl7")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@345" type="Sprite2D" parent="WallBases" unique_id=1974663527]
+texture_filter = 1
+position = Vector2(272, 76)
+texture = SubResource("AtlasTexture_wubia")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@348" type="Sprite2D" parent="WallBases" unique_id=31508104]
+texture_filter = 1
+position = Vector2(288, 76)
+texture = SubResource("AtlasTexture_khh7r")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@351" type="Sprite2D" parent="WallBases" unique_id=154697942]
+texture_filter = 1
+position = Vector2(304, 76)
+texture = SubResource("AtlasTexture_shnq4")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@354" type="Sprite2D" parent="WallBases" unique_id=879017045]
+texture_filter = 1
+position = Vector2(320, 76)
+texture = SubResource("AtlasTexture_c7ns6")
+centered = false
+metadata/module_id = "wall_base"
+metadata/pack = "retro"
+
+[node name="WallTops" type="Node2D" parent="." unique_id=457218026]
+z_index = -10
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@Sprite2D@295" type="Sprite2D" parent="WallTops" unique_id=1585013556]
+texture_filter = 1
+position = Vector2(16, 32)
+texture = SubResource("AtlasTexture_47rb5")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@298" type="Sprite2D" parent="WallTops" unique_id=1842920905]
+texture_filter = 1
+position = Vector2(32, 32)
+texture = SubResource("AtlasTexture_fvw8m")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@301" type="Sprite2D" parent="WallTops" unique_id=471455675]
+texture_filter = 1
+position = Vector2(48, 32)
+texture = SubResource("AtlasTexture_bg1um")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@304" type="Sprite2D" parent="WallTops" unique_id=1487278278]
+texture_filter = 1
+position = Vector2(64, 32)
+texture = SubResource("AtlasTexture_2mkk6")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@307" type="Sprite2D" parent="WallTops" unique_id=1992162491]
+texture_filter = 1
+position = Vector2(80, 32)
+texture = SubResource("AtlasTexture_qqjpy")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@310" type="Sprite2D" parent="WallTops" unique_id=384289100]
+texture_filter = 1
+position = Vector2(96, 32)
+texture = SubResource("AtlasTexture_087c1")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@313" type="Sprite2D" parent="WallTops" unique_id=1786500409]
+texture_filter = 1
+position = Vector2(112, 32)
+texture = SubResource("AtlasTexture_1gaj7")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@316" type="Sprite2D" parent="WallTops" unique_id=1667486805]
+texture_filter = 1
+position = Vector2(128, 0)
+texture = SubResource("AtlasTexture_kukid")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@319" type="Sprite2D" parent="WallTops" unique_id=106237808]
+texture_filter = 1
+position = Vector2(144, 0)
+texture = SubResource("AtlasTexture_hrket")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@322" type="Sprite2D" parent="WallTops" unique_id=1196280356]
+texture_filter = 1
+position = Vector2(160, 0)
+texture = SubResource("AtlasTexture_4vbwe")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@325" type="Sprite2D" parent="WallTops" unique_id=869801582]
+texture_filter = 1
+position = Vector2(176, 0)
+texture = SubResource("AtlasTexture_0gnp3")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@328" type="Sprite2D" parent="WallTops" unique_id=2050075559]
+texture_filter = 1
+position = Vector2(192, 0)
+texture = SubResource("AtlasTexture_27858")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@331" type="Sprite2D" parent="WallTops" unique_id=567324763]
+texture_filter = 1
+position = Vector2(208, 0)
+texture = SubResource("AtlasTexture_2h1b2")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@334" type="Sprite2D" parent="WallTops" unique_id=1359897801]
+texture_filter = 1
+position = Vector2(224, 32)
+texture = SubResource("AtlasTexture_2ird2")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@337" type="Sprite2D" parent="WallTops" unique_id=773293168]
+texture_filter = 1
+position = Vector2(240, 32)
+texture = SubResource("AtlasTexture_mkqmg")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@340" type="Sprite2D" parent="WallTops" unique_id=1575367085]
+texture_filter = 1
+position = Vector2(256, 32)
+texture = SubResource("AtlasTexture_c250i")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@343" type="Sprite2D" parent="WallTops" unique_id=10143882]
+texture_filter = 1
+position = Vector2(272, 32)
+texture = SubResource("AtlasTexture_o4gd2")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@346" type="Sprite2D" parent="WallTops" unique_id=2032805377]
+texture_filter = 1
+position = Vector2(288, 32)
+texture = SubResource("AtlasTexture_3slr0")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@349" type="Sprite2D" parent="WallTops" unique_id=1527611890]
+texture_filter = 1
+position = Vector2(304, 32)
+texture = SubResource("AtlasTexture_p80kt")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@352" type="Sprite2D" parent="WallTops" unique_id=1384200813]
+texture_filter = 1
+position = Vector2(320, 32)
+texture = SubResource("AtlasTexture_x5wak")
+centered = false
+metadata/module_id = "cap_n"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@355" type="Sprite2D" parent="WallTops" unique_id=758922475]
+texture_filter = 1
+position = Vector2(0, 32)
+texture = SubResource("AtlasTexture_2g0oj")
+centered = false
+metadata/module_id = "corner_nw"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@356" type="Sprite2D" parent="WallTops" unique_id=1398555155]
+texture_filter = 1
+position = Vector2(336, 32)
+texture = SubResource("AtlasTexture_w4qx0")
+centered = false
+metadata/module_id = "corner_ne"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@357" type="Sprite2D" parent="WallTops" unique_id=1468849258]
+texture_filter = 1
+position = Vector2(112, 0)
+texture = SubResource("AtlasTexture_gin70")
+centered = false
+metadata/module_id = "corner_nw"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@358" type="Sprite2D" parent="WallTops" unique_id=1585726114]
+texture_filter = 1
+position = Vector2(224, 0)
+texture = SubResource("AtlasTexture_u5xca")
+centered = false
+metadata/module_id = "corner_ne"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@359" type="Sprite2D" parent="WallTops" unique_id=538855411]
+texture_filter = 1
+position = Vector2(112, 32)
+texture = SubResource("AtlasTexture_6lbog")
+centered = false
+metadata/module_id = "corner_nw"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@360" type="Sprite2D" parent="WallTops" unique_id=1125326190]
+texture_filter = 1
+position = Vector2(224, 32)
+texture = SubResource("AtlasTexture_r5lu6")
+centered = false
+metadata/module_id = "corner_ne"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@361" type="Sprite2D" parent="WallTops" unique_id=2125418807]
+texture_filter = 1
+position = Vector2(0, 48)
+texture = SubResource("AtlasTexture_0nvgd")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@362" type="Sprite2D" parent="WallTops" unique_id=696943871]
+texture_filter = 1
+position = Vector2(336, 48)
+texture = SubResource("AtlasTexture_suuqu")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@363" type="Sprite2D" parent="WallTops" unique_id=1753161924]
+texture_filter = 1
+position = Vector2(0, 64)
+texture = SubResource("AtlasTexture_803o7")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@364" type="Sprite2D" parent="WallTops" unique_id=1806191644]
+texture_filter = 1
+position = Vector2(336, 64)
+texture = SubResource("AtlasTexture_3xmer")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@365" type="Sprite2D" parent="WallTops" unique_id=44772341]
+texture_filter = 1
+position = Vector2(0, 80)
+texture = SubResource("AtlasTexture_p85ki")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@366" type="Sprite2D" parent="WallTops" unique_id=653341849]
+texture_filter = 1
+position = Vector2(336, 80)
+texture = SubResource("AtlasTexture_tsmy7")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@367" type="Sprite2D" parent="WallTops" unique_id=1656407562]
+texture_filter = 1
+position = Vector2(0, 96)
+texture = SubResource("AtlasTexture_0qlds")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@368" type="Sprite2D" parent="WallTops" unique_id=1512918996]
+texture_filter = 1
+position = Vector2(336, 96)
+texture = SubResource("AtlasTexture_etqdw")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@369" type="Sprite2D" parent="WallTops" unique_id=1411482436]
+texture_filter = 1
+position = Vector2(0, 112)
+texture = SubResource("AtlasTexture_rbjm5")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@370" type="Sprite2D" parent="WallTops" unique_id=351066329]
+texture_filter = 1
+position = Vector2(336, 112)
+texture = SubResource("AtlasTexture_22e1c")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@371" type="Sprite2D" parent="WallTops" unique_id=1059921699]
+texture_filter = 1
+position = Vector2(0, 128)
+texture = SubResource("AtlasTexture_26jyb")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@372" type="Sprite2D" parent="WallTops" unique_id=318061411]
+texture_filter = 1
+position = Vector2(336, 128)
+texture = SubResource("AtlasTexture_mibgh")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@373" type="Sprite2D" parent="WallTops" unique_id=298645302]
+texture_filter = 1
+position = Vector2(0, 144)
+texture = SubResource("AtlasTexture_midyu")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@374" type="Sprite2D" parent="WallTops" unique_id=1991899278]
+texture_filter = 1
+position = Vector2(336, 144)
+texture = SubResource("AtlasTexture_sn36a")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@375" type="Sprite2D" parent="WallTops" unique_id=2084564388]
+texture_filter = 1
+position = Vector2(0, 160)
+texture = SubResource("AtlasTexture_al6qw")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@376" type="Sprite2D" parent="WallTops" unique_id=1645373939]
+texture_filter = 1
+position = Vector2(336, 160)
+texture = SubResource("AtlasTexture_cne0j")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@377" type="Sprite2D" parent="WallTops" unique_id=1195627333]
+texture_filter = 1
+position = Vector2(112, 16)
+texture = SubResource("AtlasTexture_kvea1")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@378" type="Sprite2D" parent="WallTops" unique_id=902701165]
+texture_filter = 1
+position = Vector2(224, 16)
+texture = SubResource("AtlasTexture_xwmch")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@379" type="Sprite2D" parent="WallTops" unique_id=871636422]
+texture_filter = 1
+position = Vector2(112, 48)
+texture = SubResource("AtlasTexture_gggii")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@380" type="Sprite2D" parent="WallTops" unique_id=1626172355]
+texture_filter = 1
+position = Vector2(224, 48)
+texture = SubResource("AtlasTexture_c8qiv")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@381" type="Sprite2D" parent="WallTops" unique_id=1086384265]
+texture_filter = 1
+position = Vector2(112, 64)
+texture = SubResource("AtlasTexture_5ifuu")
+centered = false
+metadata/module_id = "cap_w"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@382" type="Sprite2D" parent="WallTops" unique_id=81483298]
+texture_filter = 1
+position = Vector2(224, 64)
+texture = SubResource("AtlasTexture_x1kjm")
+centered = false
+metadata/module_id = "cap_e"
+metadata/pack = "retro"
+
+[node name="Foreground" type="Node2D" parent="." unique_id=1120461770]
+z_index = 4
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@Sprite2D@185" type="Sprite2D" parent="Foreground" unique_id=2091803529]
+texture_filter = 1
+position = Vector2(16, 176)
+texture = SubResource("AtlasTexture_vsjow")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@189" type="Sprite2D" parent="Foreground" unique_id=1945409448]
+texture_filter = 1
+position = Vector2(32, 176)
+texture = SubResource("AtlasTexture_v8pxd")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@193" type="Sprite2D" parent="Foreground" unique_id=1350403209]
+texture_filter = 1
+position = Vector2(48, 176)
+texture = SubResource("AtlasTexture_pxicm")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@197" type="Sprite2D" parent="Foreground" unique_id=1589346454]
+texture_filter = 1
+position = Vector2(64, 176)
+texture = SubResource("AtlasTexture_4i3j4")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@201" type="Sprite2D" parent="Foreground" unique_id=174366232]
+texture_filter = 1
+position = Vector2(80, 176)
+texture = SubResource("AtlasTexture_v5xv3")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@205" type="Sprite2D" parent="Foreground" unique_id=1445007836]
+texture_filter = 1
+position = Vector2(96, 176)
+texture = SubResource("AtlasTexture_2rwn3")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@209" type="Sprite2D" parent="Foreground" unique_id=306795017]
+texture_filter = 1
+position = Vector2(112, 176)
+texture = SubResource("AtlasTexture_stjlq")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@213" type="Sprite2D" parent="Foreground" unique_id=1443258738]
+texture_filter = 1
+position = Vector2(128, 176)
+texture = SubResource("AtlasTexture_lek6t")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@229" type="Sprite2D" parent="Foreground" unique_id=1513906282]
+texture_filter = 1
+position = Vector2(208, 176)
+texture = SubResource("AtlasTexture_0muly")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@233" type="Sprite2D" parent="Foreground" unique_id=1727235470]
+texture_filter = 1
+position = Vector2(224, 176)
+texture = SubResource("AtlasTexture_nyvsm")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@237" type="Sprite2D" parent="Foreground" unique_id=153746331]
+texture_filter = 1
+position = Vector2(240, 176)
+texture = SubResource("AtlasTexture_dn0gs")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@241" type="Sprite2D" parent="Foreground" unique_id=1878629751]
+texture_filter = 1
+position = Vector2(256, 176)
+texture = SubResource("AtlasTexture_q0thp")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@245" type="Sprite2D" parent="Foreground" unique_id=1698836725]
+texture_filter = 1
+position = Vector2(272, 176)
+texture = SubResource("AtlasTexture_66uqx")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@249" type="Sprite2D" parent="Foreground" unique_id=948201786]
+texture_filter = 1
+position = Vector2(288, 176)
+texture = SubResource("AtlasTexture_ibm5c")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@253" type="Sprite2D" parent="Foreground" unique_id=2114906374]
+texture_filter = 1
+position = Vector2(304, 176)
+texture = SubResource("AtlasTexture_x826m")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@257" type="Sprite2D" parent="Foreground" unique_id=421010093]
+texture_filter = 1
+position = Vector2(320, 176)
+texture = SubResource("AtlasTexture_o61q4")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@280" type="Sprite2D" parent="Foreground" unique_id=1329261502]
+texture_filter = 1
+position = Vector2(0, 176)
+texture = SubResource("AtlasTexture_v7oel")
+centered = false
+metadata/module_id = "corner_sw"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@281" type="Sprite2D" parent="Foreground" unique_id=662381412]
+texture_filter = 1
+position = Vector2(336, 176)
+texture = SubResource("AtlasTexture_surh7")
+centered = false
+metadata/module_id = "corner_se"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@282" type="Sprite2D" parent="Foreground" unique_id=2109293910]
+texture_filter = 1
+position = Vector2(144, 176)
+texture = SubResource("AtlasTexture_r15h1")
+centered = false
+metadata/module_id = "opening_left"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@283" type="Sprite2D" parent="Foreground" unique_id=342942145]
+texture_filter = 1
+position = Vector2(192, 176)
+texture = SubResource("AtlasTexture_m56pa")
+centered = false
+metadata/module_id = "opening_right"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@284" type="Sprite2D" parent="Foreground" unique_id=666266783]
+texture_filter = 1
+position = Vector2(160, 192)
+texture = SubResource("AtlasTexture_bwwhd")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@285" type="Sprite2D" parent="Foreground" unique_id=1593551765]
+texture_filter = 1
+position = Vector2(176, 192)
+texture = SubResource("AtlasTexture_jspv1")
+centered = false
+metadata/module_id = "cap_s"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@286" type="Sprite2D" parent="Foreground" unique_id=755190859]
+texture_filter = 1
+position = Vector2(144, 192)
+texture = SubResource("AtlasTexture_qg5wi")
+centered = false
+metadata/module_id = "corner_sw"
+metadata/pack = "retro"
+
+[node name="@Sprite2D@287" type="Sprite2D" parent="Foreground" unique_id=1974563563]
+texture_filter = 1
+position = Vector2(192, 192)
+texture = SubResource("AtlasTexture_ppsq0")
+centered = false
+metadata/module_id = "corner_se"
+metadata/pack = "retro"
+
+[node name="NorthBoundary" type="StaticBody2D" parent="." unique_id=405523046]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@288" type="CollisionShape2D" parent="NorthBoundary" unique_id=7096658]
+position = Vector2(176, 24)
+shape = SubResource("RectangleShape2D_861u8")
+
+[node name="WestBoundary" type="StaticBody2D" parent="." unique_id=1039312536]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@289" type="CollisionShape2D" parent="WestBoundary" unique_id=1143355033]
+position = Vector2(8, 120)
+shape = SubResource("RectangleShape2D_c0eqd")
+
+[node name="EastBoundary" type="StaticBody2D" parent="." unique_id=708380244]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@290" type="CollisionShape2D" parent="EastBoundary" unique_id=2037258967]
+position = Vector2(344, 120)
+shape = SubResource("RectangleShape2D_dg02k")
+
+[node name="SouthWallSegment" type="StaticBody2D" parent="." unique_id=2013082480]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@291" type="CollisionShape2D" parent="SouthWallSegment" unique_id=89434358]
+position = Vector2(88, 184)
+shape = SubResource("RectangleShape2D_5n0nk")
+
+[node name="DoorLimit" type="StaticBody2D" parent="." unique_id=1772207711]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@292" type="CollisionShape2D" parent="DoorLimit" unique_id=1226879229]
+position = Vector2(176, 196)
+shape = SubResource("RectangleShape2D_6rbkl")
+
+[node name="@StaticBody2D@293" type="StaticBody2D" parent="." unique_id=808992548]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@294" type="CollisionShape2D" parent="@StaticBody2D@293" unique_id=196016400]
+position = Vector2(264, 184)
+shape = SubResource("RectangleShape2D_gm2uq")
+
+[node name="WestWingNorth" type="StaticBody2D" parent="." unique_id=650833102]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@383" type="CollisionShape2D" parent="WestWingNorth" unique_id=648963190]
+position = Vector2(64, 40)
+shape = SubResource("RectangleShape2D_43603")
+
+[node name="EastWingNorth" type="StaticBody2D" parent="." unique_id=1156139693]
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@CollisionShape2D@384" type="CollisionShape2D" parent="EastWingNorth" unique_id=2059287152]
+position = Vector2(288, 40)
+shape = SubResource("RectangleShape2D_mc0gj")
+
+[node name="GroundDecoration" type="Node2D" parent="." unique_id=414162278]
+z_index = -16
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@Sprite2D@385" type="Sprite2D" parent="GroundDecoration" unique_id=78519910]
+texture_filter = 1
+position = Vector2(160, 168)
+texture = SubResource("AtlasTexture_vijf4")
+centered = false
+metadata/module_id = "entrance_mat"
+metadata/pack = "retro"
+
+[node name="ReturnMarker" type="Sprite2D" parent="GroundDecoration" unique_id=207315624]
+texture_filter = 1
+position = Vector2(152, 74)
+texture = SubResource("AtlasTexture_nds3c")
+centered = false
+metadata/module_id = "return_mat"
+metadata/pack = "retro"
+
+[node name="WallDecoration" type="Node2D" parent="." unique_id=1530129465]
+z_index = -9
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="@Sprite2D@386" type="Sprite2D" parent="WallDecoration" unique_id=258116161]
+texture_filter = 1
+position = Vector2(160, 8)
+texture = SubResource("AtlasTexture_adi3j")
+centered = false
+metadata/module_id = "window"
+metadata/pack = "retro"
+
+[node name="Fixtures" type="Node2D" parent="." unique_id=857755641]
+z_as_relative = false
+y_sort_enabled = true
+
+[node name="NorthShelf352" type="Sprite2D" parent="Fixtures" unique_id=1099538667 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(352, 216)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="NorthShelf416" type="Sprite2D" parent="Fixtures" unique_id=1343385207 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(416, 216)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="NorthShelf480" type="Sprite2D" parent="Fixtures" unique_id=164672917 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(480, 216)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="NorthShelf576" type="Sprite2D" parent="Fixtures" unique_id=1748143709 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(576, 176)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="NorthShelf704" type="Sprite2D" parent="Fixtures" unique_id=604657428 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(704, 176)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="NorthShelf832" type="Sprite2D" parent="Fixtures" unique_id=278422261 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(832, 216)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="NorthShelf896" type="Sprite2D" parent="Fixtures" unique_id=719879217 instance=ExtResource("3_mthgp")]
+texture_filter = 1
+position = Vector2(896, 216)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_0yqq0")
+centered = false
+offset = Vector2(-16, -31)
+metadata/module_id = "bookshelf"
+metadata/pack = "retro"
+
+[node name="ArchivistsDesk" type="Sprite2D" parent="Fixtures" unique_id=530896796 instance=ExtResource("4_ero74")]
+texture_filter = 1
+position = Vector2(432, 328)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_s2pbu")
+centered = false
+offset = Vector2(-24, -40)
+metadata/module_id = "desk"
+metadata/pack = "retro"
+
+[node name="ReadingChair" type="Sprite2D" parent="Fixtures" unique_id=795136058 instance=ExtResource("5_ys06x")]
+texture_filter = 1
+position = Vector2(432, 368)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_bunk5")
+centered = false
+offset = Vector2(-8, -13)
+metadata/module_id = "chair"
+metadata/pack = "retro"
+
+[node name="ResearchDesk" type="Sprite2D" parent="Fixtures" unique_id=1456829368 instance=ExtResource("4_ero74")]
+texture_filter = 1
+position = Vector2(864, 288)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_s2pbu")
+centered = false
+offset = Vector2(-24, -40)
+metadata/module_id = "desk"
+metadata/pack = "retro"
+
+[node name="ResearchChair" type="Sprite2D" parent="Fixtures" unique_id=1071004682 instance=ExtResource("5_ys06x")]
+texture_filter = 1
+position = Vector2(864, 328)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_bunk5")
+centered = false
+offset = Vector2(-8, -13)
+metadata/module_id = "chair"
+metadata/pack = "retro"
+
+[node name="ReturnCounter" type="Sprite2D" parent="Fixtures" unique_id=1478395719 instance=ExtResource("6_64nim")]
+texture_filter = 1
+position = Vector2(640, 208)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_6d7uw")
+centered = false
+offset = Vector2(-16, -30)
+metadata/module_id = "return_counter"
+metadata/pack = "retro"
+
+[node name="WindowPlant" type="Sprite2D" parent="Fixtures" unique_id=505953135 instance=ExtResource("7_nqm0v")]
+texture_filter = 1
+position = Vector2(336, 272)
+scale = Vector2(2, 2)
+texture = SubResource("AtlasTexture_hjuam")
+centered = false
+offset = Vector2(-8, -31)
+metadata/module_id = "plant_round"
+metadata/pack = "retro"
+
+[node name="Mentor" type="Sprite2D" parent="Fixtures" unique_id=451816025]
+position = Vector2(784, 300)
+scale = Vector2(2, 2)
+texture = ExtResource("8_f3ift")
+centered = false
+offset = Vector2(-18, -35)
+hframes = 2
+vframes = 4
+
+[node name="MezzanineDoor" type="Sprite2D" parent="Fixtures" unique_id=339349409]
+position = Vector2(640, 432)
+scale = Vector2(2, 2)
+metadata/construction = "boundary opening, no door sprite"
+metadata/pack = "retro"
+
+[node name="Practice" type="Node2D" parent="." unique_id=1803621727]
+z_as_relative = false
+
+[node name="LooseStone" type="Marker2D" parent="Practice" unique_id=1173480385]
+position = Vector2(832, 368)
+scale = Vector2(2, 2)
+
+[node name="MountedStone" type="Marker2D" parent="Practice" unique_id=428753877]
+position = Vector2(928, 368)
+scale = Vector2(2, 2)
+
+[node name="Layout" type="Node2D" parent="." unique_id=775260107]
+z_as_relative = false
+position = Vector2(288, 48)
+scale = Vector2(2, 2)
+
+[node name="Spawn" type="Marker2D" parent="Layout" unique_id=376213293]
+position = Vector2(176, 160)
+
+[node name="Book" type="Marker2D" parent="Layout" unique_id=220905858]
+position = Vector2(152, 136)
+
+[node name="Return" type="Marker2D" parent="Layout" unique_id=754138011]
+position = Vector2(176, 98)

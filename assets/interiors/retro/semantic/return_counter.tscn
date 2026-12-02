@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/interiors/retro/atlas_16x.png" id="1_a4jdq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6d7uw"]
+atlas = ExtResource("1_a4jdq")
+region = Rect2(304, 64, 32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p0c6u"]
+size = Vector2(28, 11)
+
+[node name="ReturnCounter" type="Sprite2D" unique_id=1478395719]
+texture_filter = 1
+texture = SubResource("AtlasTexture_6d7uw")
+centered = false
+offset = Vector2(-16, -30)
+metadata/module_id = "return_counter"
+metadata/pack = "retro"
+
+[node name="Footprint" type="StaticBody2D" parent="." unique_id=2004487326]
+
+[node name="_CollisionShape2D_176" type="CollisionShape2D" parent="Footprint" unique_id=1346392928]
+position = Vector2(0, -4.5)
+shape = SubResource("RectangleShape2D_p0c6u")

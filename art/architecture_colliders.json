@@ -1,0 +1,197 @@
+[
+  {
+    "name": "North_Wall_Under_Sill",
+    "center": [
+      0,
+      4,
+      0.66
+    ],
+    "size": [
+      10.4,
+      0.4,
+      1.32
+    ]
+  },
+  {
+    "name": "North_Masonry_Pier_0",
+    "center": [
+      -4.355,
+      4,
+      2.52
+    ],
+    "size": [
+      1.69,
+      0.4,
+      2.4000000000000004
+    ]
+  },
+  {
+    "name": "North_Masonry_Pier_1",
+    "center": [
+      -1.35,
+      4,
+      2.52
+    ],
+    "size": [
+      1.08,
+      0.4,
+      2.4000000000000004
+    ]
+  },
+  {
+    "name": "North_Masonry_Pier_2",
+    "center": [
+      1.35,
+      4,
+      2.52
+    ],
+    "size": [
+      1.08,
+      0.4,
+      2.4000000000000004
+    ]
+  },
+  {
+    "name": "North_Masonry_Pier_3",
+    "center": [
+      4.355,
+      4,
+      2.52
+    ],
+    "size": [
+      1.69,
+      0.4,
+      2.4000000000000004
+    ]
+  },
+  {
+    "name": "West_Full_Wall",
+    "center": [
+      -5.05,
+      2.35,
+      1.86
+    ],
+    "size": [
+      0.4,
+      3.7,
+      3.72
+    ]
+  },
+  {
+    "name": "West_Cutaway_Wall",
+    "center": [
+      -5.05,
+      -1.75,
+      0.34
+    ],
+    "size": [
+      0.4,
+      4.5,
+      0.68
+    ]
+  },
+  {
+    "name": "East_Full_Wall",
+    "center": [
+      5.05,
+      2.35,
+      1.86
+    ],
+    "size": [
+      0.4,
+      3.7,
+      3.72
+    ]
+  },
+  {
+    "name": "East_Cutaway_Wall",
+    "center": [
+      5.05,
+      -1.75,
+      0.34
+    ],
+    "size": [
+      0.4,
+      4.5,
+      0.68
+    ]
+  },
+  {
+    "name": "South_Entrance_Wall",
+    "center": [
+      -3.03,
+      -4.04,
+      0.3
+    ],
+    "size": [
+      4.24,
+      0.36,
+      0.6
+    ]
+  },
+  {
+    "name": "Entrance_Jamb_Base",
+    "center": [
+      -1.0,
+      -4.02,
+      0.25
+    ],
+    "size": [
+      0.34,
+      0.48,
+      0.48
+    ]
+  },
+  {
+    "name": "Entrance_Cut_Jamb",
+    "center": [
+      -1.0,
+      -4.02,
+      0.72
+    ],
+    "size": [
+      0.24,
+      0.37,
+      0.5
+    ]
+  },
+  {
+    "name": "South_Entrance_Wall.001",
+    "center": [
+      3.03,
+      -4.04,
+      0.3
+    ],
+    "size": [
+      4.24,
+      0.36,
+      0.6
+    ]
+  },
+  {
+    "name": "Entrance_Jamb_Base.001",
+    "center": [
+      1.0,
+      -4.02,
+      0.25
+    ],
+    "size": [
+      0.34,
+      0.48,
+      0.48
+    ]
+  },
+  {
+    "name": "Entrance_Cut_Jamb.001",
+    "center": [
+      1.0,
+      -4.02,
+      0.72
+    ],
+    "size": [
+      0.24,
+      0.37,
+      0.5
+    ]
+  }
+]

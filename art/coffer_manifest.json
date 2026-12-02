@@ -1,0 +1,116 @@
+{
+  "source": "art/coffer_build.py",
+  "blend": "art/coffer_assets.blend",
+  "glb": "assets/models/coffer_assets.glb",
+  "units": "metres",
+  "material_source": "art/academy_props.blend; originals appended unchanged",
+  "iron_metallic": 0.75,
+  "iron_roughness": 0.47999998927116394,
+  "roots": {
+    "WoodCoffer": {
+      "bbox_min_blender_xyz": [
+        -0.25,
+        -0.25,
+        0.0
+      ],
+      "bbox_max_blender_xyz": [
+        0.25,
+        0.25,
+        0.22500000894069672
+      ],
+      "size_blender_xyz": [
+        0.5,
+        0.5,
+        0.22500000894069672
+      ],
+      "size_godot_xyz": [
+        0.5,
+        0.22500000894069672,
+        0.5
+      ],
+      "triangles": 4156,
+      "root_identity": true,
+      "floor": 0,
+      "editable_parts": 39
+    },
+    "IronCoffer": {
+      "bbox_min_blender_xyz": [
+        -0.25,
+        -0.25,
+        0.0
+      ],
+      "bbox_max_blender_xyz": [
+        0.25,
+        0.25,
+        0.22500000894069672
+      ],
+      "size_blender_xyz": [
+        0.5,
+        0.5,
+        0.22500000894069672
+      ],
+      "size_godot_xyz": [
+        0.5,
+        0.22500000894069672,
+        0.5
+      ],
+      "triangles": 4048,
+      "root_identity": true,
+      "floor": 0,
+      "editable_parts": 38
+    }
+  },
+  "runtime_material_batches": 7,
+  "roundtrip": {
+    "WoodCoffer": {
+      "bbox_min_blender_xyz": [
+        -0.25,
+        -0.25,
+        0.0
+      ],
+      "bbox_max_blender_xyz": [
+        0.25,
+        0.25,
+        0.22500000894069672
+      ],
+      "size_blender_xyz": [
+        0.5,
+        0.5,
+        0.22500000894069672
+      ],
+      "size_godot_xyz": [
+        0.5,
+        0.22500000894069672,
+        0.5
+      ],
+      "triangles": 4156,
+      "root_identity": true,
+      "floor": 0
+    },
+    "IronCoffer": {
+      "bbox_min_blender_xyz": [
+        -0.25,
+        -0.25,
+        0.0
+      ],
+      "bbox_max_blender_xyz": [
+        0.25,
+        0.25,
+        0.22500000894069672
+      ],
+      "size_blender_xyz": [
+        0.5,
+        0.5,
+        0.22500000894069672
+      ],
+      "size_godot_xyz": [
+        0.5,
+        0.22500000894069672,
+        0.5
+      ],
+      "triangles": 4048,
+      "root_identity": true,
+      "floor": 0
+    }
+  }
+}

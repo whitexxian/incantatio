@@ -1,0 +1,7 @@
+{
+  "skill": "pixel-art-ui",
+  "backend": "native",
+  "spec": "pixel-art/benchmark-ui/spec.json",
+  "source_sha256": "083078e27063bd35f1906d7d6bd2ec292aa2ddf64d41185d8cf19b65808715f7",
+  "scale": 2
+}
